@@ -1,7 +1,7 @@
-# 📘 Guía de Uso Oficial & Manual del Cliente — Trebond Inmobiliaria
+# 📘 Guía de Uso Oficial & Manual Operativo — Trebond Inmobiliaria
 
 **Plataforma Integral de Gestión Inmobiliaria**  
-**Versión:** 2.0.0 (Producción Hardened) | **Fecha:** Septiembre 2026  
+**Versión:** 3.0.0 (Producción Verificada — Datos Reales en Vivo) | **Fecha:** Noviembre 2026  
 **Portal Web en Vivo:** [https://trebond-frontend.vercel.app](https://trebond-frontend.vercel.app)  
 **Guía Renderizada (GitHub Pages):** [https://franbondino.github.io/doc-trebond/](https://franbondino.github.io/doc-trebond/)
 
@@ -9,59 +9,60 @@
 
 ## 📋 Contenido del Documento
 
-1. [💡 Recomendaciones para Probar la Plataforma (Flujo Rápido de Negocio)](#-recomendaciones-para-probar-la-plataforma-flujo-rápido-de-negocio)
+1. [💡 Circuito Rápido de Operación en Producción (7 Minutos)](#-circuito-rápido-de-operación-en-producción-7-minutos)
 2. [Enlaces Oficiales de Acceso a Producción](#1-enlaces-oficiales-de-acceso-a-producción)
-3. [Cuentas de Prueba Precargadas](#2-cuentas-de-prueba-precargadas)
-4. [Módulos Estrella & Nuevas Capacidades](#3-módulos-estrella--nuevas-capacidades)
-   - 🧾 [Facturación Electrónica AFIP Oficial (CAE & QR)](#-facturación-electrónica-afip-oficial-adminfacturacion)
-   - 🏦 [Caja, Arqueo Diario y Tesorería](#-caja-arqueo-diario-y-tesorería-admincaja)
-   - 📖 [Cuentas Corrientes y Cálculo de Mora](#-cuentas-corrientes-y-cálculo-de-mora-admincuenta-corriente)
-   - 💵 [Liquidaciones a Propietarios](#-liquidaciones-a-propietarios-adminliquidaciones)
-   - 📊 [CRM Comercial y Pipeline Kanban de 8 Etapas](#-crm-comercial-y-pipeline-kanban-de-8-etapas-admincrm)
-   - 🌐 [Sindicación Multi-Portal (ZonaProp & ArgenProp)](#-sindicación-multi-portal-zonaprop--argenprop-adminpropiedades)
-   - 🤳 [Firma de Contratos con Validación Biométrica Facial y OTP](#-firma-de-contratos-con-validación-biométrica-facial-y-otp-portalcontratos)
+3. [Cuentas de Acceso y Cierre de Sesión](#2-cuentas-de-acceso-y-cierre-de-sesión)
+4. [Módulos Estrella & Capacidades Actualizadas (v3.0)](#3-módulos-estrella--capacidades-actualizadas-v30)
+   - 🧭 [Barra Operativa Superior (`+ Nuevo`, USD en Vivo y `Cerrar sesión`)](#-barra-operativa-superior-nuevo-usd-en-vivo-y-cerrar-sesión)
+   - 🎯 [Resumen Cliente 360° (`/admin/clientes/resumen`)](#-resumen-cliente-360-adminclientesresumen)
+   - 📝 [Alta Directa de Contratos: Presenciales (con PDF) o Digitales (`/admin/contratos`)](#-alta-directa-de-contratos-presenciales-con-pdf-o-digitales-admincontratos)
+   - 🏦 [Caja, Cobro Multi-Concepto con WhatsApp y Arqueo por Billetes (`/admin/caja`)](#-caja-cobro-multi-concepto-con-whatsapp-y-arqueo-por-billetes-admincaja)
+   - 📖 [Cuentas Corrientes, Cargos Manuales e Intereses (`/admin/cuenta-corriente`)](#-cuentas-corrientes-cargos-manuales-e-intereses-admincuenta-corriente)
+   - 💵 [Liquidaciones a Propietarios (`/admin/liquidaciones`)](#-liquidaciones-a-propietarios-adminliquidaciones)
+   - 🧾 [Facturación Electrónica ARCA / AFIP Oficial (CAE & QR)](#-facturación-electrónica-arca--afip-oficial-cae--qr-adminfacturacion)
+   - 💡 [Control Mensual de Servicios, Impuestos y Bonificaciones (`/admin/servicios-inquilinos`)](#-control-mensual-de-servicios-impuestos-y-bonificaciones-adminservicios-inquilinos)
+   - 📊 [CRM Comercial y Pipeline Kanban de 8 Etapas (`/admin/crm`)](#-crm-comercial-y-pipeline-kanban-de-8-etapas-admincrm)
+   - 🌐 [Catálogo Dual (Venta U$S / Alquiler ARS) & Sindicación Multi-Portal](#-catálogo-dual-venta-us--alquiler-ars--sindicación-multi-portal-adminpropiedades)
+   - 🤳 [Firma Digital Segura con Biometría Facial, OTP y Sello SHA-256 (`SafeSign`)](#-firma-digital-segura-con-biometría-facial-otp-y-sello-sha-256-safesign)
    - 📱 [Portales de Inquilino y Propietario Mobile-First](#-portales-de-inquilino-y-propietario-mobile-first)
-5. [Panel de Administración (Los 27 Módulos Operativos)](#4-panel-de-administración-los-27-módulos-operativos)
+5. [Panel de Administración (Módulos Operativos)](#4-panel-de-administración-módulos-operativos)
 6. [Guía de Uso: Portal del Inquilino y Postulantes](#5-guía-de-uso-portal-del-inquilino-y-postulantes)
 7. [Guía de Uso: Portal del Propietario](#6-guía-de-uso-portal-del-propietario)
 8. [Mapa Interactivo & Integración GPS Google Maps](#7-mapa-interactivo--integración-gps-google-maps)
 
 ---
 
-## 💡 Recomendaciones para Probar la Plataforma (Flujo Rápido de Negocio)
+## 💡 Circuito Rápido de Operación en Producción (7 Minutos)
 
-Para validar la plataforma de punta a punta en aproximadamente 7 minutos, le sugerimos seguir este circuito guiado:
+Toda la plataforma opera 100% con registros reales en base de datos (sin datos ficticios ni botones de simulación en producción). Para validar el circuito operativo completo:
 
-### 1️⃣ Paso 1: Explorar Propiedades y Postularse
-- Ingrese a [https://trebond-frontend.vercel.app/propiedades](https://trebond-frontend.vercel.app/propiedades) o al mapa en `/mapa`.
-- Seleccione un departamento y presione **"Postularse para Alquilar"**.
-- Suba 3 documentos de prueba (DNI, recibo de sueldo y garantía) y envíe la postulación.
+### 1️⃣ Paso 1: Ingresar como Administrador y Cargar Propiedad / Inquilino
+- Ingrese a [https://trebond-frontend.vercel.app/login](https://trebond-frontend.vercel.app/login) con `admin@trebond.com` / `admin123`.
+- En **Propiedades (`/admin/propiedades`)** o desde **`+ Nuevo -> Propiedad`**, registre el inmueble (Alquiler en ARS/USD o Venta en USD) y vincule a su propietario.
+- Desde **Usuarios (`/admin/usuarios`)** (*"Agregar Usuario"*) o aprobando una postulación en **`/admin/solicitudes`**, registre al inquilino.
 
-### 2️⃣ Paso 2: Aprobación y Conversión en Inquilino
-- Inicie sesión como Administrador (`admin@trebond.com` / `admin123`).
-- Ingrese a **Solicitudes (`/admin/solicitudes`)**, revise la postulación y presione **"Aprobar y Convertir en Inquilino"**.
-- En `/admin/contratos`, genere el contrato de alquiler confirmando monto, plazos y comisiones.
+### 2️⃣ Paso 2: Alta Directa de Contrato (Presencial con PDF o Firma Digital)
+- Presione **`+ Nuevo -> Contrato`** (disponible en toda la barra superior administrativa) o **"+ NUEVO CONTRATO"** en `/admin` y `/admin/contratos`.
+- Al seleccionar un propietario con 1 propiedad disponible, el sistema la selecciona y precarga el canon automáticamente.
+- Elija **Firma Presencial** (activa el contrato en el acto y permite subir el PDF escaneado hasta 10 MB) o **Firma Digital** (reserva el inmueble y envía aviso al inquilino y propietario).
 
-### 3️⃣ Paso 3: Firma con Validación Biométrica Facial y Clave OTP
-- Inicie sesión con el Inquilino recién creado: en `/portal/contratos` el sistema solicitará una captura selfie con detección de vida (anti-spoofing) cotejada al 90% contra el DNI.
-- Solicite el código OTP de 6 dígitos e ingréselo para firmar digitalmente.
-- Inicie sesión como el Propietario (`marcelo.rodriguez@owner.com` / `admin123`) y confirme la firma con su clave OTP. El contrato pasa a estado **Activo**.
+### 3️⃣ Paso 3: Firma Digital SafeSign (Biometría Facial, OTP y SHA-256)
+- Si eligió Firma Digital, el inquilino ingresa a `/portal/contratos`, acepta las cláusulas (Step 1), valida su código OTP de 6 dígitos (Step 2, recuperable también desde notificaciones), captura selfie en vivo + foto del frente del DNI (Step 3) y obtiene su certificado con validación AWS Rekognition (≥90%) y sello SHA-256 (Step 4).
+- El propietario (`marcelo.rodriguez@owner.com` / `admin123`) ratifica desde `/dashboard/owner` y el contrato queda **Activo**.
 
-### 4️⃣ Paso 4: Cobranza y Emisión de Factura AFIP con CAE
-- Como Admin, ingrese a **Facturación AFIP (`/admin/facturacion`)**.
-- Emita la Factura (A, B o C) correspondiente al alquiler o comisión: el sistema asigna el **CAE oficial (14 dígitos)**, genera el **Código QR RG 5003** y permite descargar el **PDF Oficial de AFIP**.
+### 4️⃣ Paso 4: Cobro Multi-Concepto con WhatsApp y Cierre de Caja por Billetes
+- Ingrese a **Caja (`/admin/caja`)** y presione **"Cobrar Alquiler"** (o el botón **`$ Cobrar`** en `/admin/contratos`).
+- El sistema calcula días e importe de mora, desglosa alquiler, gastos administrativos y servicios reales cargados (**TGI, Aguas, API**), admite retenciones (*Ganancias, IIBB, SUSS*) y medios de pago combinados (*Efectivo, Transferencia, Cheque, Depósito*), con envío de recibo por **WhatsApp y Email**.
+- Al finalizar la jornada, presione **"Cierre de Caja"** para realizar el arqueo físico por denominación de billetes en **ARS** o **U$S**.
 
-### 5️⃣ Paso 5: Asiento en Caja y Cuenta Corriente
-- Verifique en **Caja (`/admin/caja`)** el ingreso asentado de fondos (Efectivo, Transferencia o Cheque).
-- Compruebe en **Cuenta Corriente (`/admin/cuenta-corriente`)** el saldo del inquilino actualizado y el historial de débitos/créditos inmutable.
+### 5️⃣ Paso 5: Cuentas Corrientes, Resumen Cliente 360° y Facturación AFIP
+- En **Cuentas Corrientes (`/admin/cuenta-corriente`)**, use **`+ Cargo Manual`** o **`% Aplicar Interés`** y descargue el PDF correlativo (`REC-AAAAMM-XXXX`).
+- Presione **"Resumen cliente"** en la barra superior (`/admin/clientes/resumen`) para consultar la ficha 360°, saldos vencidos, cupones a vencer y doble tabla de comprobantes vs. recibos.
+- En **Facturación AFIP (`/admin/facturacion`)**, emita facturas A, B o C (asociadas a un pago validado o por emisión manual directa) con **CAE oficial** y **Código QR**.
 
-### 6️⃣ Paso 6: Liquidación Neta al Dueño
-- Ingrese a **Liquidaciones (`/admin/liquidaciones`)** y emita la liquidación mensual.
-- El sistema descuenta de forma automática el % de comisión de administración pactado y genera el comprobante de liquidación neta bancaria en PDF.
-
-### 7️⃣ Paso 7: Verificación en CRM y Portales Móviles
-- Ingrese a **CRM (`/admin/crm`)**: compruebe que el prospecto avanzó automáticamente en el Kanban hasta la columna **"Cerrado Ganado"**.
-- Abra el portal desde su teléfono móvil para comprobar la experiencia táctil con Bottom Nav y tarjetas colapsables.
+### 6️⃣ Paso 6: Liquidación Neta al Dueño y Cierre de Sesión Seguro
+- En **Liquidaciones (`/admin/liquidaciones`)**, emita la liquidación mensual descontando comisión y gastos autorizados.
+- Presione el botón rojo **"Cerrar sesión"** en la barra operativa superior (junto a `+ Nuevo`) o al pie del menú lateral izquierdo para salir e ingresar con `carlos@tenant.com` / `admin123` y verificar el portal del inquilino.
 
 ---
 
@@ -71,128 +72,136 @@ Para validar la plataforma de punta a punta en aproximadamente 7 minutos, le sug
 |---|---|---|
 | **Portal Web Público** | [https://trebond-frontend.vercel.app](https://trebond-frontend.vercel.app) | Catálogo de inmuebles, landing y accesos. |
 | **Mapa Interactivo Fullscreen** | [https://trebond-frontend.vercel.app/mapa](https://trebond-frontend.vercel.app/mapa) | Mapa panorámico con todos los inmuebles y GPS. |
-| **Facturación AFIP** | [https://trebond-frontend.vercel.app/admin/facturacion](https://trebond-frontend.vercel.app/admin/facturacion) | Emisión de Facturas con CAE, QR y descarga PDF. |
-| **Caja & Tesorería** | [https://trebond-frontend.vercel.app/admin/caja](https://trebond-frontend.vercel.app/admin/caja) | Libro de ingresos/egresos y arqueo diario. |
-| **Cuentas Corrientes** | [https://trebond-frontend.vercel.app/admin/cuenta-corriente](https://trebond-frontend.vercel.app/admin/cuenta-corriente) | Balance por cliente, cobranzas y mora. |
-| **Liquidaciones a Dueños** | [https://trebond-frontend.vercel.app/admin/liquidaciones](https://trebond-frontend.vercel.app/admin/liquidaciones) | Liquidación mensual neta con comisión descontada. |
-| **CRM Comercial** | [https://trebond-frontend.vercel.app/admin/crm](https://trebond-frontend.vercel.app/admin/crm) | Pipeline Kanban de leads e interacciones. |
-| **Portal Inquilino (Mobile)** | [https://trebond-frontend.vercel.app/portal/pagos](https://trebond-frontend.vercel.app/portal/pagos) | Pagos, recibos, facturas PDF y tickets de arreglos. |
-| **Portal Propietario** | [https://trebond-frontend.vercel.app/dashboard/owner](https://trebond-frontend.vercel.app/dashboard/owner) | Inmuebles, contratos y liquidaciones netas. |
+| **Panel General Admin** | [https://trebond-frontend.vercel.app/admin](https://trebond-frontend.vercel.app/admin) | Métricas de cartera, alertas 60 días y barra `+ Nuevo`. |
+| **Resumen Cliente 360°** | [https://trebond-frontend.vercel.app/admin/clientes/resumen](https://trebond-frontend.vercel.app/admin/clientes/resumen) | Ficha integral, saldos vencidos, tablas A/B e impresión CC. |
+| **Caja & Tesorería** | [https://trebond-frontend.vercel.app/admin/caja](https://trebond-frontend.vercel.app/admin/caja) | Caja diaria, cheques en cartera, cobro multi-concepto, CSV y arqueo por billetes. |
+| **Cuentas Corrientes** | [https://trebond-frontend.vercel.app/admin/cuenta-corriente](https://trebond-frontend.vercel.app/admin/cuenta-corriente) | Libro mayor por cliente, `+ Cargo Manual`, `% Aplicar Interés` y PDF. |
+| **Contratos de Alquiler** | [https://trebond-frontend.vercel.app/admin/contratos](https://trebond-frontend.vercel.app/admin/contratos) | Alta presencial/PDF o digital, visor dual `[Prop.]/[Inq.]` y cobro directo. |
+| **Ajuste por Inflación (ICL/IPC)** | [https://trebond-frontend.vercel.app/admin/indexacion](https://trebond-frontend.vercel.app/admin/indexacion) | Simulador y aplicación de aumentos con 1.901 índices oficiales. |
+| **Control de Servicios** | [https://trebond-frontend.vercel.app/admin/servicios-inquilinos](https://trebond-frontend.vercel.app/admin/servicios-inquilinos) | Seguimiento mensual de TGI, Aguas, API, luz, gas y expensas. |
+| **Bonificaciones** | [https://trebond-frontend.vercel.app/admin/bonificaciones](https://trebond-frontend.vercel.app/admin/bonificaciones) | Seguimiento de rachas de cumplimiento y descuentos a inquilinos. |
+| **Liquidaciones a Dueños** | [https://trebond-frontend.vercel.app/admin/liquidaciones](https://trebond-frontend.vercel.app/admin/liquidaciones) | Liquidación mensual neta con comisión y gastos descontados. |
+| **Facturación ARCA / AFIP** | [https://trebond-frontend.vercel.app/admin/facturacion](https://trebond-frontend.vercel.app/admin/facturacion) | Emisión de Facturas A, B y C con CAE, QR y descarga PDF. |
+| **CRM Comercial** | [https://trebond-frontend.vercel.app/admin/crm](https://trebond-frontend.vercel.app/admin/crm) | Pipeline Kanban de leads, analítica e interacciones. |
+| **Gestión de Usuarios** | [https://trebond-frontend.vercel.app/admin/usuarios](https://trebond-frontend.vercel.app/admin/usuarios) | Alta y edición de propietarios, inquilinos, vendedores y administradores. |
+| **Portal Inquilino (Mobile)** | [https://trebond-frontend.vercel.app/portal/pagos](https://trebond-frontend.vercel.app/portal/pagos) | Pagos, recibos, contratos digitales y tickets de arreglos. |
+| **Portal Propietario** | [https://trebond-frontend.vercel.app/dashboard/owner](https://trebond-frontend.vercel.app/dashboard/owner) | Inmuebles, contratos, firma OTP y liquidaciones netas. |
 | **Inicio de Sesión** | [https://trebond-frontend.vercel.app/login](https://trebond-frontend.vercel.app/login) | Formulario de acceso universal. |
 | **Registro de Cuentas** | [https://trebond-frontend.vercel.app/signup](https://trebond-frontend.vercel.app/signup) | Registro de nuevas cuentas. |
 
 ---
 
-## 2. Cuentas de Prueba Precargadas
+## 2. Cuentas de Acceso y Cierre de Sesión
 
 | Rol de Usuario | Email de Acceso | Contraseña | Alcance de Permisos |
 |---|---|---|---|
-| 🔴 **Administrador** | `admin@trebond.com` | `admin123` | Control global: Facturación AFIP, Caja, Liquidaciones, CRM, Sindicación, Contratos y Configuración. |
+| 🔴 **Administrador** | `admin@trebond.com` | `admin123` | Control global: Facturación AFIP, Caja, Contratos, Liquidaciones, CRM, Sindicación, Usuarios y Configuración. |
 | 🟠 **Propietario** | `marcelo.rodriguez@owner.com` | `admin123` | Consulta de inmuebles propios, firma digital de alquileres con OTP y recibos de liquidación mensual. |
-| 🟢 **Inquilino** | `carlos@tenant.com` | `admin123` | Firma digital de contrato, pago de cuotas, descarga de Facturas Oficiales con CAE y tickets de mantenimiento. |
+| 🟢 **Inquilino** | `carlos@tenant.com` | `admin123` | Firma digital de contrato, descarga de PDF, pagos, facturas con CAE y tickets de mantenimiento. |
+
+- **Cierre de Sesión Explícito:** el panel de administración cuenta con botones visibles de **"Cerrar sesión"** en la barra operativa superior (junto a `+ Nuevo`), al pie del menú lateral izquierdo (`Sidebar`), en la barra superior (`Salir`) y en el menú móvil. Al cerrar sesión, se revoca el token previo y se redirige a `/login` sin bloqueos al volver a ingresar.
+- **Nuevos Administradores:** pueden crearse en cualquier momento desde `/admin/usuarios` presionando **"Agregar Usuario"** y seleccionando el rol *Administrador (Admin)*.
 
 ---
 
-## 3. Módulos Estrella & Nuevas Capacidades
+## 3. Módulos Estrella & Capacidades Actualizadas (v3.0)
 
-### 🧾 Facturación Electrónica AFIP Oficial (`/admin/facturacion`)
-- **Obtención Automática de CAE:** Código de Autorización Electrónico oficial de 14 dígitos con fecha de vencimiento y número correlativo de comprobante.
-- **Código QR AFIP RG 5003:** Código QR con payload oficial verificado por la AFIP.
-- **Comprobante PDF Oficial:** Factura en formato A4 con membrete inmobiliario, datos completos de emisor y receptor y desglose fiscal.
-- **Modo Sandbox / Producción:** Permite probar emisiones sin generar pasivos impositivos mediante simulador de alta fidelidad, o conectar certificados reales (`.crt` y `.key`) desde el modal "Configuración AFIP".
+### 🧭 Barra Operativa Superior (`+ Nuevo`, USD en Vivo y `Cerrar sesión`)
+- **Cotización USD en Vivo:** widget reactivo con cotización actualizada y enlace rápido a **Resumen cliente**.
+- **Buscador Global y `+ Nuevo`:** menú unificado de 7 accesos directos (*Cobro / Pago a cliente, Confección comprobantes, Concepto a cliente, Movimiento de fondos, Propiedad, Cliente, Contrato*) más botón dedicado **Cerrar sesión**.
 
-### 🏦 Caja, Arqueo Diario y Tesorería (`/admin/caja`)
-- **Multi-Moneda:** Movimientos en Pesos Argentinos (ARS) y Dólares Estadounidenses (USD).
-- **Medios de Pago Diversificados:** Efectivo, transferencias bancarias y cheques diferidos.
-- **Arqueo y Cierre Diario:** Conciliación del dinero físico en caja versus el saldo asentado en el sistema con reporte de cierre inmutable.
-- **Transaccionalidad Atómica:** Todo cobro impacta simultáneamente en caja y en la cuenta corriente del cliente.
+### 🎯 Resumen Cliente 360° (`/admin/clientes/resumen`)
+- **Buscador Predictivo:** búsqueda por nombre, DNI, CUIT o dirección de propiedad.
+- **KPIs y Tablas Enfrentadas:** *Saldo Vencido al Día*, *Saldo al Fin de Mes*, *Próximos Cupones a Vencer*, filtro por período y comparación entre *Tabla A: Comprobantes Devengados* y *Tabla B: Recibos y Pagos Acreditados*, con botones **Imprimir CC** y **Descargar resumen**.
 
-### 📖 Cuentas Corrientes y Cálculo de Mora (`/admin/cuenta-corriente`)
-- **Libro Mayor por Cliente:** Trazabilidad completa de cuotas devengadas y pagos recibidos.
-- **Punitorios Diarios por Mora:** Cálculo de intereses automáticos por mora tras superarse los días de gracia estipulados en el contrato.
-- **Inmutabilidad Financiera:** Prohibición de borrado directo de asientos fiscales; se auditan mediante contra-asientos trazables.
+### 📝 Alta Directa de Contratos: Presenciales (con PDF) o Digitales (`/admin/contratos`)
+- **Asistente Nuevo Contrato:** accesible desde `+ Nuevo -> Contrato`, `/admin`, `/admin/contratos`, `/admin/propiedades`, `/admin/usuarios` (*"Crear Contrato"*) y `/admin/clientes/resumen`.
+- **Auto-selección & Vinculación Automática:** si el dueño elegido posee una propiedad disponible la preselecciona con su canon; si la propiedad no tenía dueño, los vincula al crear el contrato.
+- **Modalidad Dual de Firma:** *Firma Presencial* (contrato activo en el acto + subida opcional de PDF firmado hasta 10 MB) o *Firma Digital* (`pending_signature` con reserva de unidad y envío de notificaciones).
+
+### 🏦 Caja, Cobro Multi-Concepto con WhatsApp y Arqueo por Billetes (`/admin/caja`)
+- **Multi-Moneda & Cheques:** tabs de *Caja Diaria* y *Cheques en Cartera*, alternancia ARS / U$S y botón **Exportar CSV** para contaduría.
+- **Cobrar Alquiler:** calcula automáticamente días e importe de mora, consulta servicios reales cargados para la unidad (TGI, Aguas, API), aplica retenciones (*Ganancias, IIBB, SUSS*), admite medios de pago mixtos y envía el recibo por Email y **WhatsApp** en 1 clic.
+- **Cierre de Caja por Denominación:** tabla contable canónica y planilla física de conteo billete por billete en ARS (`$20.000` a `$100`) o U$S (`100` a `10`).
+
+### 📖 Cuentas Corrientes, Cargos Manuales e Intereses (`/admin/cuenta-corriente`)
+- **Selector Inquilino / Propietario:** pestañas *TODOS*, *DEVENGADOS A COBRAR (DÉBITOS)* y *ACREDITADOS Y A PAGAR (CRÉDITOS)*.
+- **Acciones Directas:** botones **`+ Cargo Manual`**, **`% Aplicar Interés`** y descarga PDF con numeración correlativa `REC-AAAAMM-XXXX`.
 
 ### 💵 Liquidaciones a Propietarios (`/admin/liquidaciones`)
-- **Rendición Mensual Automática:** Desglose claro de alquiler bruto (+) menos comisión Trebond (-) menos reparaciones y retenciones (-).
-- **Neto Bancario:** Determinación del monto exacto a transferir a la cuenta bancaria del dueño con comprobante PDF adjunto.
+- **Rendición Mensual Transparente:** desglose de alquiler bruto (+) menos comisión Trebond (-) menos reparaciones y retenciones (-) = neto bancario con comprobante PDF para el propietario.
+
+### 🧾 Facturación Electrónica ARCA / AFIP Oficial (CAE & QR) (`/admin/facturacion`)
+- **Doble Modo de Emisión:** *Asociar a Pago Validado* o *Emisión Manual Directa* (Facturas A, B y C, validando CUIT de 11 dígitos en Factura A).
+- **CAE y QR Reglamentarios:** validación real del estado de certificados en *Configuración AFIP*, asignación de CAE de 14 dígitos, QR RG 5003 y descarga en PDF.
+
+### 💡 Control Mensual de Servicios, Impuestos y Bonificaciones (`/admin/servicios-inquilinos`)
+- **Seguimiento por Unidad:** fiscalización mensual de TGI, Aguas, API, luz, gas y expensas conectada con el modal de cobro en Caja.
+- **Bonificaciones (`/admin/bonificaciones`):** control de racha de meses consecutivos cumplidos y cálculo de descuentos.
 
 ### 📊 CRM Comercial y Pipeline Kanban de 8 Etapas (`/admin/crm`)
-- **Pipeline Visual:** Tablero Kanban con etapas: *Nuevo Lead &rarr; Contactado &rarr; Visita Agendada &rarr; Visita Realizada &rarr; Oferta Hecha &rarr; En Negociación &rarr; Cerrado Ganado &rarr; Cerrado Perdido*.
-- **Drag & Drop:** Desplazamiento fluido de tarjetas de prospectos entre etapas.
-- **Captura Automática de Leads:** Se generan prospectos automáticamente a partir de solicitudes de alquiler o visitas agendadas desde la web.
-- **Bitácora de Interacciones:** Registro cronológico de llamadas, mensajes de WhatsApp, correos y notas internas.
+- **Pipeline Visual & Analítica:** seguimiento desde *Nuevo Lead* hasta *Cerrado Ganado / Perdido*, historial de interacciones y tablero de métricas de conversión en `/admin/crm/analytics`.
 
-### 🌐 Sindicación Multi-Portal (ZonaProp & ArgenProp) (`/admin/propiedades`)
-- **Publicación Simultánea:** Exportación y sincronización de inmuebles hacia ZonaProp y ArgenProp.
-- **Toggles Granulares:** Posibilidad de activar o desactivar la sindicación por portal en cada ficha de propiedad.
-- **Despublicación Automática:** Al cerrarse el alquiler o venta, el sistema despublica el inmueble en los portales externos automáticamente.
+### 🌐 Catálogo Dual (Venta U$S / Alquiler ARS) & Sindicación Multi-Portal (`/admin/propiedades`)
+- **Operación Dual y Expensas:** publicación diferenciada de propiedades en *Alquiler* (ARS/USD, con detalle de expensas incluidas o aparte) y *Venta* (USD), con sincronización hacia **ZonaProp** y **Argenprop**.
 
-### 🤳 Firma de Contratos con Validación Biométrica Facial y OTP (`/portal/contratos`)
-- **Reconocimiento Facial en Tiempo Real:** Captura de selfie frontal con cámara de celular o webcam.
-- **Detección de Vida (Liveness):** Previene fraudes por suplantación con fotos impresas o videos en pantallas.
-- **Cotejo Facial AWS Rekognition:** Validación biométrica contra el DNI frontal con un umbral mínimo de coincidencia del 90%.
-- **Sellado con OTP:** Clave de 6 dígitos de un solo uso para ratificar la firma con constancia legal grabada en el contrato.
+### 🤳 Firma Digital Segura con Biometría Facial, OTP y Sello SHA-256 (`SafeSign`)
+- **4 Pasos Verificados:** (1) Términos y visualización de PDF adjunto, (2) OTP de 6 dígitos con vigencia de 10 min y recuperación in-app, (3) Captura biométrica dual obligatoria (selfie en vivo con control de luminancia + frente de DNI, con fallback de subida de archivo), (4) Validación AWS Rekognition (umbral configurable, 90% por defecto) y certificado con **sello criptográfico SHA-256** e idempotencia por parte firmante.
 
 ### 📱 Portales de Inquilino y Propietario Mobile-First
-- **Navegación Táctil con Barra Inferior (Bottom Nav):** Accesos rápidos para el pulgar en celulares (*Inicio, Pagos, Contratos, Arreglos, Perfil*).
-- **Cajón Deslizable (Drawer):** Menú lateral fluido para navegación completa en pantallas pequeñas.
-- **Tarjetas Colapsables de Cuotas:** Visualización optimizada de vencimientos y estados de pago sin barras de desplazamiento horizontal.
-- **Descarga Móvil de Facturas:** Descarga directa de comprobantes y facturas con CAE al celular en un toque.
+- **Navegación Táctil (Bottom Nav & Drawer):** acceso directo en celulares a inicio, pagos, contratos, tickets de mantenimiento y descarga de comprobantes PDF.
 
 ---
 
-## 4. Panel de Administración (Los 27 Módulos Operativos)
+## 4. Panel de Administración (Módulos Operativos)
 
-Al iniciar sesión con `admin@trebond.com`, la barra lateral le otorga acceso al panel integral:
+Al iniciar sesión con una cuenta `admin`, el menú lateral otorga acceso a todos los módulos operativos:
 
-1. **Dashboard & Métricas (`/admin/dashboard`):** KPIs ejecutivos, recaudación mensual y tendencias.
-2. **Facturación Electrónica AFIP (`/admin/facturacion`):** Comprobantes fiscales con CAE, QR RG 5003 y PDF oficial.
-3. **Caja & Tesorería (`/admin/caja`):** Libro de caja diario, efectivo, transferencias, cheques y arqueo de fin de jornada.
-4. **Cuentas Corrientes (`/admin/cuenta-corriente`):** Balance por cliente con cálculo automático de mora.
-5. **Liquidaciones a Propietarios (`/admin/liquidaciones`):** Rendición mensual con descuento de honorarios y gastos.
-6. **CRM Inmobiliario (`/admin/crm`):** Pipeline Kanban de prospectos, historial de llamadas y analítica comercial.
-7. **Catálogo de Propiedades & Sindicación (`/admin/propiedades`):** Gestión de inmuebles con publicación en ZonaProp y ArgenProp.
-8. **Configuración de Agencia (`/admin/config-agencia`):** Comisiones, tasas de interés moratorio y datos de la empresa.
-9. **Gestión de Usuarios (`/admin/usuarios`):** Asignación de roles, activación/desactivación y force logout remoto.
-10. **Aprobación de Propiedades (`/admin/property-approvals`):** Moderación de publicaciones externas.
-11. **Solicitudes de Alquiler (`/admin/solicitudes`):** Evaluación de documentación y conversión a Inquilino.
-12. **Gestión de Visitas & Turnos (`/admin/turnos`):** Agenda de visitas guiadas a inmuebles.
-13. **Horarios de Citas (`/admin/turnos/config`):** Días hábiles y franjas de turnos disponibles.
-14. **Tasaciones (`/admin/tasaciones`):** Pedidos de cotización de inmuebles.
-15. **Contratos Activos (`/admin/contratos`):** Redacción, firma biométrica y seguimiento de estados.
-16. **Indexación por Inflación (`/admin/indexacion`):** Reajuste automático por ICL, IPC o IPIM.
-17. **Depósitos en Garantía (`/admin/depositos`):** Custodia y restitución de depósitos.
-18. **Cobranzas & Validación (`/admin/pagos`):** Aprobación de transferencias y emisión de recibos.
-19. **Control de Expensas (`/admin/expensas`):** Liquidaciones de expensas de edificios.
-20. **Control de Servicios (`/admin/servicios-inquilinos`):** Boletas de luz, gas y agua con libre deuda.
-21. **Bonificaciones & Descuentos (`/admin/bonificaciones`):** Quitas o compensaciones especiales sobre alquileres.
-22. **Tickets de Mantenimiento (`/admin/mantenimiento`):** Reclamos de desperfectos y asignación de técnicos.
-23. **Gestión de Proveedores (`/admin/proveedores`):** Directorio de profesionales (plomería, electricidad, gas).
-24. **Reportes de Vacancia (`/admin/reportes`):** Análisis de ocupación y rendimiento por zona.
-25. **Auditoría & Seguridad (`/admin/seguridad`):** Registro inalterable de eventos y accesos.
-26. **Centro de Notificaciones (`/admin/notificaciones`):** Avisos de vencimientos, firmas y pagos.
-27. **Mensajería Interna (`/admin/mensajes`):** Comunicación directa con inquilinos y propietarios.
+1. **Dashboard & Métricas (`/admin`):** KPIs de cartera Particular/Comercial, alertas a 60 días y volumen proyectado.
+2. **Resumen Cliente 360° (`/admin/clientes/resumen`):** Ficha integral con saldos, contratos, incidencias y doble tabla contable.
+3. **Facturación Electrónica AFIP (`/admin/facturacion`):** Comprobantes A, B y C con CAE, QR RG 5003 y PDF oficial.
+4. **Caja & Tesorería (`/admin/caja`):** Libro diario, cheques en cartera, cobro multi-concepto, CSV y arqueo por billetes.
+5. **Cuentas Corrientes (`/admin/cuenta-corriente`):** Libro mayor Inquilino/Propietario, `+ Cargo Manual` y `% Aplicar Interés`.
+6. **Liquidaciones a Propietarios (`/admin/liquidaciones`):** Rendición mensual con descuento de honorarios y gastos.
+7. **CRM Inmobiliario (`/admin/crm` y `/admin/crm/analytics`):** Pipeline Kanban de prospectos y analítica comercial.
+8. **Catálogo de Propiedades & Sindicación (`/admin/propiedades`):** Venta USD / Alquiler ARS y publicación en ZonaProp y Argenprop.
+9. **Configuración de Agencia (`/admin/config-agencia`):** Comisiones, tasas de mora y umbral de confianza biométrica.
+10. **Gestión de Usuarios (`/admin/usuarios`):** Alta y edición de roles (incluyendo nuevos Administradores) y acceso directo a *Crear Contrato*.
+11. **Aprobación de Propiedades (`/admin/property-approvals`):** Moderación de publicaciones externas.
+12. **Solicitudes de Alquiler (`/admin/solicitudes`):** Evaluación documental y conversión a Inquilino.
+13. **Gestión de Visitas & Horarios (`/admin/turnos` y `/admin/turnos/config`):** Agenda de visitas y franjas horarias.
+14. **Tasaciones (`/admin/tasaciones`):** Pedidos de cotización con contacto directo por WhatsApp.
+15. **Contratos Activos (`/admin/contratos`):** Alta presencial/PDF o digital, visor dual y cobro directo.
+16. **Indexación por Inflación (`/admin/indexacion`):** Simulador y ajuste por IPC/ICL sobre 1.901 registros históricos reales.
+17. **Depósitos en Garantía (`/admin/depositos`):** Custodia en ARS/USD y actas de restitución.
+18. **Gestión de Pagos (`/admin/pagos`):** Validación de transferencias y comprobantes bancarios.
+19. **Control de Expensas (`/admin/gastos`):** Gastos operativos y expensas imputables en ARS/USD.
+20. **Control de Servicios (`/admin/servicios-inquilinos`):** Boletas de TGI, Aguas, API, luz, gas y expensas por unidad.
+21. **Bonificaciones (`/admin/bonificaciones`):** Seguimiento de cumplimiento y descuentos por pronto pago.
+22. **Tickets de Mantenimiento (`/admin/mantenimiento`):** Reclamos con presupuestos en ARS/USD y asignación de técnicos.
+23. **Gestión de Proveedores (`/admin/proveedores`):** Directorio de gremios (plomería, electricidad, gas).
+24. **Reportes de Vacancia (`/admin/reportes`):** Análisis de ocupación y rendimiento.
 
 ---
 
 ## 5. Guía de Uso: Portal del Inquilino y Postulantes
 
 1. **Exploración:** Ingrese a `/propiedades` o al mapa panorámico `/mapa`.
-2. **Visor de Fotos & GPS:** Galería HD a pantalla completa con navegación por teclado y botón `📍 Ver en Google Maps`.
+2. **Visor de Fotos & GPS:** Galería HD a pantalla completa y botón `📍 Ver en Google Maps`.
 3. **Postulación Digital:** Suba DNI frontal y dorso, últimos 3 recibos de sueldo y comprobante de garantía.
-4. **Firma Biométrica del Contrato:** En `/portal/contratos` capture su selfie en vivo, apruebe el cotejo facial y confirme con su clave OTP.
-5. **Pago de Alquiler:** En `/portal/pagos` reporte transferencias bancarias y descargue sus Facturas Oficiales con CAE.
-6. **Tickets de Arreglos:** En `/portal/mantenimiento/nuevo` reporte averías con fotografías del daño para que la inmobiliaria envíe un técnico.
-7. **Perfil:** Gestione sus datos personales y preferencias de notificación.
+4. **Firma Biométrica SafeSign:** En `/portal/contratos` descargue el PDF si fue adjuntado, valide su código OTP, capture selfie + DNI y obtenga su certificado SHA-256.
+5. **Pago de Alquiler y Cuenta Corriente:** En `/portal/pagos` y `/portal/cuenta-corriente` consulte su saldo, informe transferencias y descargue recibos y facturas con CAE.
+6. **Tickets de Arreglos:** En `/portal/mantenimiento/nuevo` reporte averías con fotografías del daño.
+7. **Perfil:** Gestione sus datos personales desde `/portal/perfil`.
 
 ---
 
 ## 6. Guía de Uso: Portal del Propietario
 
-1. **Mis Inmuebles:** Monitoree el estado de ocupación, inquilino actual y canon locativo de sus propiedades.
-2. **Firma de Alquileres:** Valide los contratos de sus inmuebles mediante firma digital segura con OTP.
-3. **Liquidaciones Mensuales:** Consulte la liquidación con el desglose del alquiler cobrado menos comisiones y descargue el recibo oficial PDF.
-4. **Mantenimiento Aprobado:** Supervise las reparaciones efectuadas sobre su inmueble y las facturas de proveedores deducidas.
+1. **Mis Inmuebles:** Monitoree ocupación, inquilino actual y canon locativo en `/dashboard/owner`.
+2. **Firma de Alquileres:** Valide contratos digitales mediante OTP y biometría o descargue el PDF del contrato presencial.
+3. **Liquidaciones Mensuales:** Consulte el detalle del alquiler cobrado menos comisiones y gastos, y descargue el comprobante PDF neto.
+4. **Mantenimiento Aprobado:** Supervise las reparaciones efectuadas sobre sus inmuebles.
 
 ---
 
@@ -200,4 +209,4 @@ Al iniciar sesión con `admin@trebond.com`, la barra lateral le otorga acceso al
 
 - **Vista Panorama `/mapa`:** Mapa interactivo de pantalla completa con todas las propiedades de la inmobiliaria.
 - **Sincronización Panel-Mapa:** Al tocar cualquier propiedad en el listado, el mapa centra de inmediato las coordenadas GPS.
-- **Botón `📍 Ver en Google Maps`:** En cada pin de propiedad, abre la ubicación exacta en la aplicación móvil de Google Maps para navegación giro a giro o visualización en Street View.
+- **Botón `📍 Ver en Google Maps`:** Abre la ubicación exacta en Google Maps para navegación o Street View.
