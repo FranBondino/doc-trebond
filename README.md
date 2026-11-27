@@ -1,7 +1,7 @@
 # Guía de Uso Oficial & Manual Operativo — Trebond Inmobiliaria
 
 **Versión:** 4.1 (Edición Editorial Limpia & Capturas Renovadas — Noviembre 2026)  
-**Dirección de Trebond:** Sofía Bondino (Corredora Inmobiliaria Matriculada · COCIR N° 2184) & Andrés Trevisán (Dirección & Gestión Inmobiliaria)  
+**Dirección de Trebond:** Sofía Bondino & Andrés Trevisán  
 **Sistema en Vivo:** [https://trebond-frontend.vercel.app](https://trebond-frontend.vercel.app)  
 **Guía Interactiva (GitHub Pages):** [https://franbondino.github.io/doc-trebond/](https://franbondino.github.io/doc-trebond/)
 
@@ -17,7 +17,7 @@
 - **Liquidaciones vs. Facturación AFIP diferenciadas:** avisos superiores claros con enlace directo entre ambos módulos y botón **Emisión en Lote**.
 - **Firma Digital y OTP más claros:** advertencia amarilla si un Administrador abre el enlace de firma de un cliente, avisos en amarillo/rojo explicando el botón **"Obtener de Notificación"** mientras el correo opere en modo prueba, y acceso directo al certificado digital SHA-256 una vez firmado.
 - **Portales 100% reales y menú Propietario reordenado:** Portafolio → Liquidaciones → Agenda de Visitas → Servicios y Mantenimiento → Garantías / Depósitos, con cifras y contratos reales.
-- **Web Pública transparente:** `/nosotros` con **Sofía Bondino** (COCIR N° 2184) y **Andrés Trevisán**, y textos sin menciones a *"Tasación Algorítmica"* en `/`, `/tasaciones`, `/servicios` y `/guia`.
+- **Web Pública transparente:** `/nosotros` con **Sofía Bondino** y **Andrés Trevisán**, y textos sin menciones a *"Tasación Algorítmica"* en `/`, `/tasaciones`, `/servicios` y `/guia`.
 
 ---
 
