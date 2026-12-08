@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Guía de Uso y Manual Operativo v4.2 — Trebond Inmobiliaria</title>
+  <title>Guía de Uso y Manual Operativo v4.3 — Trebond Inmobiliaria</title>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap');
@@ -921,10 +921,10 @@
       <div class="brand-group">
         <img src="logo.svg" alt="Trebond Inmobiliaria" class="brand-logo-img">
         <h1 class="brand-title">Manual Operativo Trebond</h1>
-        <p class="brand-subtitle">Guía de uso diario — Edición v4.2</p>
+        <p class="brand-subtitle">Guía de uso diario — Edición v4.3</p>
       </div>
       <div class="doc-meta">
-        <div><strong>Versión:</strong> 4.2 (Modelos, Libro IVA, Seguros, Legajos y Cierre)</div>
+        <div><strong>Versión:</strong> 4.3 (Manual Integral: Alquileres, Ventas, Legajos y Producción)</div>
         <div><strong>Fecha:</strong> Diciembre 2026</div>
         <div><strong>Dirección:</strong> Sofía Bondino &amp; Andrés Trevisán</div>
         <div><strong>Entorno:</strong> Activo en producción</div>
@@ -943,12 +943,71 @@
     <!-- Highlights of Recent Changes (User Requests Resolved) -->
     <section id="novedades" class="updates-panel" aria-labelledby="novedades-heading">
       <div class="updates-panel-header">
-        <h2 id="novedades-heading">Novedades v4.2 — Sumado según sus modelos, capturas y aclaraciones</h2>
-        <span class="updates-status">Todo activo en producción</span>
+        <h2 id="novedades-heading">Novedades v4.3 — Guía integral 100% completa (Alquileres, Ventas y Administración)</h2>
+        <span class="updates-status">Activo en producción</span>
       </div>
       <p style="margin: 0; font-size: 0.88rem; color: var(--ink-body);">
-        Además de todo lo incorporado en la v4.1, esta edición suma el pack operativo completo pedido en sus modelos Word y capturas de referencia:
+        Reúne todas las funcionalidades pedidas en sus notas subrayadas, los 5 modelos de Word, las capturas de Libro IVA y el circuito completo de <strong>Alquileres</strong> y <strong>Ventas</strong>:
       </p>
+
+      <div class="table-responsive" style="margin: 0.75rem 0;">
+        <table>
+          <thead>
+            <tr>
+              <th>Pedido / Flujo</th>
+              <th>Qué hace el sistema hoy</th>
+              <th>Ver en Guía</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Carpeta de Legajos + 5 Modelos Word/PDF</strong></td>
+              <td>Solapa <code>/admin/legajos</code> + descarga en <code>.docx</code> y <code>.pdf</code> con identidad <em>Trebond Inmobiliaria</em> y oficina/corredor editables.</td>
+              <td><a href="#sec-7b">Sección 07B</a></td>
+            </tr>
+            <tr>
+              <td><strong>Reservas / Señas con descuento al ingreso</strong></td>
+              <td>Calcula <code>Alquiler + Honorarios + Sellado + Informes − Seña</code> y descuenta la seña en 1 clic desde Caja.</td>
+              <td><a href="#sec-4">Sección 04</a> · <a href="#sec-7b">07B</a></td>
+            </tr>
+            <tr>
+              <td><strong>Puente Cobro &rarr; Pre-liquidación al Dueño</strong></td>
+              <td>Al cobrar al inquilino, botón directo para abrir la liquidación del dueño ya precargada.</td>
+              <td><a href="#sec-6">Sección 06</a></td>
+            </tr>
+            <tr>
+              <td><strong>Circuito Completo de Ventas + Vistas + Aprobaciones</strong></td>
+              <td>Autorización con alertas, legajo de escritura/informes, contador de vistas para el dueño y aprobación previa de cambios (<em>Antes &rarr; Después</em>).</td>
+              <td><a href="#sec-7">Sección 07</a> · <a href="#sec-7c">07C</a></td>
+            </tr>
+            <tr>
+              <td><strong>Cierre Integral de Contrato + Recibo de Llaves</strong></td>
+              <td>Emite Recibo de Llaves, Liberación de Garantías, liquidación de depósito, nueva autorización y mail automático al dueño.</td>
+              <td><a href="#sec-8">Sección 08D</a></td>
+            </tr>
+            <tr>
+              <td><strong>Seguros de Incendio y Mora (+2m · Legales Manual)</strong></td>
+              <td>Nómina con endoso al propietario y CSV en <code>/admin/seguros</code>; alerta diaria de mora con activación manual y cartel rojo en <code>/portal</code>.</td>
+              <td><a href="#sec-8b">Sección 08B</a></td>
+            </tr>
+            <tr>
+              <td><strong>Check-in con 10 días de ventana</strong></td>
+              <td>El inquilino carga observaciones/fotos en los primeros 10 días corridos desde el inicio del contrato.</td>
+              <td><a href="#sec-16">Sección 16</a></td>
+            </tr>
+            <tr>
+              <td><strong>Libro de IVA Ventas formato Gexion</strong></td>
+              <td>Sello <code>✔ ARCA</code> + CAE, alícuotas <code>21% / 10,5% / 27%</code>, doble tabla de totales y descarga Excel/CSV.</td>
+              <td><a href="#sec-11">Sección 11A</a></td>
+            </tr>
+            <tr>
+              <td><strong>Correo <code>@trebond.com.ar</code>, AFIP y Bot Fase 2</strong></td>
+              <td>Membretes ya configurados con <code>administracion@trebond.com.ar</code>; envíos automáticos reales al delegar DNS y cargar certificados AFIP; bot comercial en Fase 2.</td>
+              <td><a href="#faq">Preguntas 11 y 12</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
 
       <div class="updates-grid">
         <div class="update-card">
@@ -1102,17 +1161,18 @@
         Índice Completo de la Guía
       </div>
       <div class="toc-grid">
-        <a href="#novedades" class="toc-link">00. Novedades v4.2 y v4.1</a>
+        <a href="#novedades" class="toc-link">00. Novedades v4.3 y Resumen Completo</a>
         <a href="#sec-1" class="toc-link">01. Enlaces y Accesos a la Plataforma</a>
         <a href="#sec-2" class="toc-link">02. Cuentas de Prueba, Roles y Cierre de Sesión</a>
         <a href="#sec-3" class="toc-link">03. Panel Central, Submenús, "+ Nuevo" y Resumen 360°</a>
         <a href="#sec-4" class="toc-link">04. Caja Diaria, Cajas Operativas, Cobro y Descuento de Seña</a>
         <a href="#sec-5" class="toc-link">05. Cuentas Corrientes, Conceptos a Favor/Cargo y PDF</a>
-        <a href="#sec-6" class="toc-link">06. Liquidaciones a Propietarios (Individual y en Lote)</a>
-        <a href="#sec-7" class="toc-link">07. Propiedades (Fotos, Mapa, Venta/Alquiler y Dueños)</a>
-        <a href="#sec-7b" class="toc-link">07B. Legajos, 5 Modelos (Word/PDF) y Reservas / Señas</a>
+        <a href="#sec-6" class="toc-link">06. Liquidaciones (Puente desde Cobro, Individual y Lote)</a>
+        <a href="#sec-7" class="toc-link">07. Propiedades, Vistas, Legajo Directo y Cambios Moderados</a>
+        <a href="#sec-7b" class="toc-link">07B. Legajos, 5 Modelos (Word/PDF), Señas y Config. Agencia</a>
+        <a href="#sec-7c" class="toc-link">07C. Circuito Completo de Ventas (Paso a Paso "de Librito")</a>
         <a href="#sec-8" class="toc-link">08. Contratos, Cierre Integral (Llaves), Check-in e IPC/ICL</a>
-        <a href="#sec-8b" class="toc-link">08B. Seguros de Incendio y Mora +2m (Legales Manual)</a>
+        <a href="#sec-8b" class="toc-link">08B. Seguros de Incendio y Mora +2m (Legales y Cartel Rojo)</a>
         <a href="#sec-9" class="toc-link">09. Postulaciones, Documentación y Aprobación</a>
         <a href="#sec-10" class="toc-link">10. Mantenimiento, Proveedores y Servicios Mensuales</a>
         <a href="#sec-11" class="toc-link">11. Facturación AFIP y Libro de IVA Ventas (Gexion)</a>
@@ -1402,6 +1462,7 @@
 
     <ul>
       <li><strong>Aplica la comisión pactada en el contrato:</strong> si el contrato tiene comisión personalizada (por ejemplo <code>8%</code> o <code>0%</code>), el formulario la toma solo con la leyenda <em>"Personalizada del contrato"</em>. Si no tiene excepción, aplica el porcentaje global.</li>
+      <li><strong>Puente directo Cobro al Inquilino &rarr; Pre-liquidación al Dueño:</strong> apenas asentás un alquiler en <strong>Cobrar Alquiler</strong> (<code>/admin/caja</code>), aparece el botón <strong>"Pre-liquidar a Propietario"</strong>; te abre <code>/admin/liquidaciones</code> con dueño, propiedad, período y monto bruto precargados para que revises honorarios/expensas y confirmes sin cargar datos dos veces.</li>
       <li><strong>Emisión en Lote:</strong> con <strong>"Emisión en Lote"</strong> generás juntas las liquidaciones de varios contratos del mes respetando automáticamente el porcentaje de cada contrato.</li>
       <li><strong>Privacidad frente al inquilino:</strong> el inquilino nunca ve la liquidación ni los honorarios acordados con el dueño; solo accede a su recibo de alquiler.</li>
     </ul>
@@ -1414,6 +1475,11 @@
     <figure class="doc-figure">
       <img class="figure-img" loading="lazy" decoding="async" src="screenshots/15b_admin_liquidacion_comision_modal.png" alt="Modal Emitir Liquidación aplicando comisión personalizada del contrato">
       <figcaption><strong>Figura 6.2</strong> — Al elegir el contrato, el modal detecta si tiene comisión personalizada (ej. <em>8% — Personalizada del contrato</em>) y calcula el neto automáticamente.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/33_admin_preliquidacion_puente_modal.png" alt="Modal Emitir Liquidación precargado automáticamente desde el puente de Cobrar Alquiler">
+      <figcaption><strong>Figura 6.3</strong> — Puente directo desde <em>Cobrar Alquiler</em>: el modal de liquidación se abre con el propietario, inmueble, mes, año y canon bruto ya completos para revisar y aprobar.</figcaption>
     </figure>
 
     <!-- Section 7: Property-Owner Linking -->
@@ -1435,6 +1501,25 @@
     <figure class="doc-figure">
       <img class="figure-img" loading="lazy" decoding="async" src="screenshots/14_admin_catalogo_propiedades.png" alt="Catálogo Maestro de Propiedades en Admin">
       <figcaption><strong>Figura 7.2</strong> — Inventario de Propiedades (<code>/admin/propiedades</code>) con propietario vinculado, estado de disponibilidad, sincronización de portales y accesos a Contrato y Editar.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/39_admin_propiedades_boton_legajo_vistas.png" alt="Listado actual de Propiedades mostrando contador de vistas y botón directo Legajo en cada unidad">
+      <figcaption><strong>Figura 7.3</strong> — Cada unidad muestra su contador real de <em>vistas</em> y el botón directo <strong>"Legajo"</strong> para abrir al instante su carpeta de documentos y autorizaciones.</figcaption>
+    </figure>
+
+    <h3>A. Cambios pedidos por el Propietario con aprobación previa de Trebond</h3>
+    <p class="section-meta">Rutas en el sistema: <code>/dashboard/owner/propiedades</code> (Dueño) &rarr; <code>/admin/property-approvals</code> (Trebond)</p>
+    <p>Si un propietario quiere ajustar el precio, subir fotos nuevas o cambiar la descripción de su propiedad ya publicada, toca <strong>"Modificar Publicación"</strong> desde su portal. El aviso en la web pública <strong>no cambia automáticamente</strong>: ingresa a <strong>Aprobaciones de Deptos</strong> con un comparador claro <em>Antes &rarr; Después</em> para que Trebond decida <strong>Aprobar</strong> o <strong>Rechazar</strong>.</p>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/31_owner_modificar_publicacion_modal.png" alt="Ventana Modificar Publicación en Portal del Propietario con aviso de revisión previa">
+      <figcaption><strong>Figura 7.4</strong> — Ventana <em>Modificar Publicación</em> en el Portal del Propietario avisando que todo cambio queda pendiente de aprobación de Trebond sin ocultar el aviso vigente.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/31b_admin_aprobacion_cambios_diff.png" alt="Bandeja Aprobaciones de Deptos mostrando edición pendiente con comparador Antes vs Después">
+      <figcaption><strong>Figura 7.5</strong> — Bandeja de <em>Aprobaciones de Deptos</em> (<code>/admin/property-approvals</code>) mostrando el detalle exacto del cambio propuesto antes de impactar en la web.</figcaption>
     </figure>
 
     <div class="page-break"></div>
@@ -1474,6 +1559,58 @@
       <img class="figure-img" loading="lazy" decoding="async" src="screenshots/27_admin_modelos_word_pdf.png" alt="Generador de los 5 Modelos Oficiales editables en Word docx y PDF con domicilio y corredor editables">
       <figcaption><strong>Figura 7B.2</strong> — Generador de los 5 modelos oficiales en Word (<code>.docx</code>) o <code>.pdf</code> con precarga desde propiedad/contrato y edición libre de oficina, corredor y cláusulas.</figcaption>
     </figure>
+
+    <div class="step-card">
+      <div class="step-title"><span class="step-number">Solapa 3</span> Reservas y Señas (con devolución 100% o descuento al ingreso)</div>
+      Registrá las reservas recibidas vinculadas a una propiedad (generando su <em>Recibo de Seña</em>) y controlá el <strong>Saldo Neto al Ingreso</strong>. Si el postulante finalmente ingresa al contrato, la seña se descuenta con un clic en <em>Cobrar Alquiler</em>; si no se concreta, podés registrar la devolución o anulación.
+    </div>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/36_admin_legajos_reservas_sena.png" alt="Solapa Reservas y Señas en Legajos mostrando señas activas, saldo neto al ingreso y acciones">
+      <figcaption><strong>Figura 7B.3</strong> — Solapa <em>Reservas y Señas</em> (<code>/admin/legajos</code>) con conteo de señas activas, saldo pendiente al ingresar y estado de aplicación.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/37_admin_config_institucional_corredor.png" alt="Configuración Agencia con Datos Institucionales y Corredor para modelos legales">
+      <figcaption><strong>Figura 7B.4</strong> — Tarjeta <em>Datos Institucionales &amp; Corredor</em> en <code>/admin/config-agencia</code> para fijar por defecto nombre, email, domicilio de oficina, corredor y matrícula COCIR.</figcaption>
+    </figure>
+
+    <div class="page-break"></div>
+
+    <!-- Section 7C: Complete Sales Workflow -->
+    <h2 id="sec-7c"><span class="sec-num">07C</span> Circuito Completo de Ventas (Paso a Paso "de Librito")</h2>
+    <p class="section-meta">Rutas en el sistema: <code>/dashboard/owner/autorizaciones</code> · <code>/admin/legajos</code> · <code>/admin/propiedades</code> · <code>/admin/crm</code></p>
+    <p>Para operar una <strong>Venta</strong> de punta a punta de forma ordenada y transparente frente al propietario vendedor:</p>
+
+    <div class="step-card">
+      <div class="step-title"><span class="step-number">1</span> Autorización de Venta + Alertas de Vencimiento</div>
+      Emití el modelo editable <strong>Autorización de Venta Exclusiva</strong> desde <code>/admin/legajos</code> (Solapa 2) en Word o PDF, y cargá su vigencia digital en el detalle del inmueble o en el Portal del Propietario (<code>/dashboard/owner/autorizaciones</code>). Cuando esté próxima a vencer, el sistema te avisa automáticamente y permite renovarla en 1 clic.
+    </div>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/32_owner_autorizaciones_venta_alquiler.png" alt="Pantalla de Autorizaciones de Alquiler y Venta con plazo en días y renovación automática">
+      <figcaption><strong>Figura 7C.1</strong> — Gestión de <em>Autorizaciones de Alquiler y Venta</em> con plazo de vigencia, renovación y firma digital.</figcaption>
+    </figure>
+
+    <div class="step-card">
+      <div class="step-title"><span class="step-number">2</span> Carpeta Documental de Venta (Escritura e Informes)</div>
+      En <code>/admin/legajos</code> (filtrando operación <em>Venta</em>) subís y guardás la escritura, plano, informe de dominio, informe de inhibición y cualquier comprobante previo para tener todo listo al recibir un comprador.
+    </div>
+
+    <div class="step-card">
+      <div class="step-title"><span class="step-number">3</span> Publicación en Web/Portales y Contador de Visitas en Vivo</div>
+      Cargás la unidad en USD en <code>/admin/propiedades</code> y la publicás en la web, mapa interactivo y portales. Desde <strong>Portafolio</strong> (<code>/dashboard/owner/propiedades</code>), el dueño ve exactamente <strong>cuántas visitas recibió su publicación</strong> y cómo evoluciona el interés comercial.
+    </div>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/30_owner_portafolio_contador_vistas.png" alt="Portal del Propietario mostrando tarjetas de propiedades con contador real de vistas y botón Modificar Publicación">
+      <figcaption><strong>Figura 7C.2</strong> — Vista del Propietario en <code>/dashboard/owner/propiedades</code>: muestra el contador real de <em>vistas</em> por unidad y el botón <em>Modificar Publicación</em> (moderado por Trebond).</figcaption>
+    </figure>
+
+    <div class="step-card">
+      <div class="step-title"><span class="step-number">4</span> Seguimiento de Consultas y Visitas en CRM</div>
+      Toda consulta de compradores ingresa al tablero <strong>CRM</strong> (<code>/admin/crm</code>) y se coordina con agenda de visitas en <code>/admin/turnos</code> hasta cerrar la seña/boleto.
+    </div>
 
     <div class="page-break"></div>
 
@@ -1552,11 +1689,25 @@
     </figure>
 
     <h3>B. Mora (+2 Meses) con Aviso Automático y Activación Manual en Legales</h3>
-    <p>Tal como pidieron, el sistema revisa diariamente los pagos vencidos y te envía una <strong>notificación automática</strong> cuando un contrato acumula <strong>2 o más meses impagos</strong>, pero <strong>nunca pasa el caso a Legales por su cuenta</strong>: Sofía o Andrés evalúan la situación y activan el pase a Legales manualmente con el botón correspondiente (o mediante <em>"Notificar Mora (+2m)"</em>).</p>
+    <p>Tal como pidieron, el sistema revisa diariamente los pagos vencidos y te envía una <strong>notificación automática</strong> cuando un contrato acumula <strong>2 o más meses impagos</strong>, pero <strong>nunca pasa el caso a Legales por su cuenta</strong>: Sofía o Andrés evalúan la situación y activan el pase a Legales manualmente con el botón correspondiente (o mediante <em>"Notificar Mora (+2m)"</em>). Recién cuando ustedes lo activan:</p>
+    <ol>
+      <li>El caso queda registrado en la cartera de <code>/admin/legales</code> con su estado (<em>Intimación Pre-legal</em>, <em>En Legales</em>, <em>Plan de Pagos</em> o <em>Resuelto</em>) y los datos del estudio jurídico designado.</li>
+      <li>Al inquilino le aparece automáticamente en su portal (<code>/portal</code>) el <strong>cartel rojo de aviso legal</strong> con los meses adeudados y el contacto del estudio, que se oculta en cuanto pasan el caso a <em>Resuelto</em>.</li>
+    </ol>
 
     <figure class="doc-figure">
       <img class="figure-img" loading="lazy" decoding="async" src="screenshots/24_admin_legales_mora.png" alt="Módulo Legales y Mora con banner de activación manual y alertas de más de 2 meses">
-      <figcaption><strong>Figura 8B.2</strong> — Módulo Legales (<code>/admin/legales</code>) con aviso automático de mora (+2 meses) y activación siempre manual por el equipo.</figcaption>
+      <figcaption><strong>Figura 8B.2</strong> — Bandeja <code>/admin/legales</code> con aviso automático de mora (+2 meses) y activación siempre manual por parte de Trebond.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/34_admin_legales_caso_activo.png" alt="Cartera activa en Legales con estudio jurídico asignado, estado de mora y control de alerta en portal">
+      <figcaption><strong>Figura 8B.3</strong> — Seguimiento del caso activo en Legales con deuda estimada, estudio jurídico, estado procesal y estado del cartel en el portal del inquilino.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/35_portal_inquilino_cartel_rojo_legales.png" alt="Portal del Inquilino mostrando cartel rojo destacado cuando el contrato fue derivado a Legales">
+      <figcaption><strong>Figura 8B.4</strong> — Cartel rojo que ve el inquilino en <code>/portal</code> una vez que ustedes activan el pase a Legales, con el acceso directo a <em>Regularizar Pagos</em>.</figcaption>
     </figure>
 
     <!-- Section 9: Tenant Applications & Scoring -->
@@ -1626,6 +1777,11 @@
       <figcaption><strong>Figura 11.2</strong> — Elección entre Asociar a Pago Validado o Emisión Manual Directa para comprobantes Factura A, B o C.</figcaption>
     </figure>
 
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/38_admin_facturacion_acceso_libro_iva.png" alt="Pantalla Facturación mostrando el bloque Reporte Contable Mensual con acceso directo al Libro de IVA Ventas completo">
+      <figcaption><strong>Figura 11.3</strong> — Desde la misma pantalla de <em>Facturación</em> podés exportar el mes o abrir con un clic <strong>"Ver Libro Completo &rarr;"</strong> (<code>/admin/libro-iva</code>).</figcaption>
+    </figure>
+
     <h3>A. Libro de IVA Ventas completo (formato Gexion)</h3>
     <p class="section-meta">Ruta en el sistema: <code>/admin/libro-iva</code></p>
     <p>Replicamos exactamente la estructura y columnas de su sistema anterior para trabajar cómodos con su estudio contable:</p>
@@ -1637,7 +1793,7 @@
 
     <figure class="doc-figure">
       <img class="figure-img" loading="lazy" decoding="async" src="screenshots/22_admin_libro_iva_gexion.png" alt="Libro de IVA Ventas formato Gexion con sello ARCA, columnas por alícuota y doble tabla de totales">
-      <figcaption><strong>Figura 11.3</strong> — Libro de IVA Ventas (<code>/admin/libro-iva</code>) con diseño replicado de Gexion, badges <em>✔ ARCA</em> y totales discriminados al pie.</figcaption>
+      <figcaption><strong>Figura 11.4</strong> — Libro de IVA Ventas (<code>/admin/libro-iva</code>) con diseño replicado de Gexion, badges <em>✔ ARCA</em> y totales discriminados al pie.</figcaption>
     </figure>
 
     <!-- Section 12: Security Deposits -->
@@ -1888,6 +2044,20 @@
           Sí. Al confirmar el cierre desde <strong>Cierre / Recibo de Llaves</strong> (en <code>/admin/contratos</code> o <code>/admin/depositos</code>), si está tildada la casilla de aviso, el sistema le manda al propietario una notificación y correo indicando la fecha de devolución de llaves y que desde ese día servicios (EPE, Gas, Agua), impuestos (API, TGI) y expensas vuelven a estar a su cargo.
         </div>
       </details>
+
+      <details class="faq-item">
+        <summary>11. ¿Cómo se usa el correo @trebond.com.ar y qué falta para que los mails y AFIP salgan reales?</summary>
+        <div class="faq-body">
+          La dirección institucional <code>administracion@trebond.com.ar</code> ya figura en todos los membretes y modelos Word/PDF. Para que los correos humanos lleguen directo a sus Gmails y la plataforma envíe códigos OTP y avisos automáticos reales, solo falta completar la delegación DNS de <code>trebond.com.ar</code> en NIC.ar hacia Cloudflare (enrutamiento gratuito + envío por API HTTPS). Del mismo modo, para emitir facturas A/B/C reales ante ARCA se cargan el <code>.crt</code>, <code>.key</code> y Punto de Venta en <code>/admin/facturacion</code>.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>12. ¿Hay algo del documento que quedó separado para más adelante (Fase 2)?</summary>
+        <div class="faq-body">
+          Únicamente el <strong>bot de respuestas automáticas a consultas</strong> de Alquiler y Venta, que ustedes mismos propusieron evaluar más adelante. Hoy todas las consultas ingresan al tablero <strong>CRM</strong> (<code>/admin/crm</code>) con contacto directo por WhatsApp.
+        </div>
+      </details>
     </div>
 
     <!-- Section 21: Quick 7-Minute Test Circuit -->
@@ -1921,7 +2091,7 @@
 
     <footer class="doc-footer">
       <strong>Trebond Inmobiliaria</strong> &copy; 2026 — Rosario, Santa Fe · Dirección: Sofía Bondino &amp; Andrés Trevisán.<br>
-      Guía Operativa v4.2 publicada en <a href="https://franbondino.github.io/doc-trebond/" target="_blank" rel="noopener">https://franbondino.github.io/doc-trebond/</a>.
+      Guía Operativa v4.3 publicada en <a href="https://franbondino.github.io/doc-trebond/" target="_blank" rel="noopener">https://franbondino.github.io/doc-trebond/</a>.
     </footer>
 
   </main>

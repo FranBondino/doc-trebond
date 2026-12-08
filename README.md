@@ -1,12 +1,19 @@
 # Guía de Uso Oficial & Manual Operativo — Trebond Inmobiliaria
 
-**Versión:** 4.2 (Modelos Oficiales, Libro de IVA Gexion, Seguros, Legales, Check-in 10d y Cierre Integral — Diciembre 2026)  
+**Versión:** 4.3 (Manual Integral: Alquileres, Ventas, Legajos, Libro IVA Gexion, Seguros, Legales, Check-in 10d y Cierre — Diciembre 2026)  
 **Dirección de Trebond:** Sofía Bondino & Andrés Trevisán  
 **Email Institucional:** `administracion@trebond.com.ar`  
 **Sistema en Vivo:** [https://trebond-frontend.vercel.app](https://trebond-frontend.vercel.app)  
 **Guía Interactiva (GitHub Pages):** [https://franbondino.github.io/doc-trebond/](https://franbondino.github.io/doc-trebond/)
 
 ---
+
+## Novedades en v4.3 (Cobertura 100% con todas las capturas reales de producción)
+
+- **Circuito Completo de Ventas (Sección 07C) + Vistas + Aprobación de Cambios:** flujo paso a paso (*Autorización con vencimiento y renovación → Legajo de escritura e informes → Publicación en USD y contador real de vistas para el propietario → Moderación `Antes → Después` en `/admin/property-approvals` → CRM y Turnos*).
+- **Puente Cobro → Pre-liquidación al Dueño:** al cobrar un alquiler en Caja (`/admin/caja`), botón directo para pre-cargar la liquidación en `/admin/liquidaciones`.
+- **Seguimiento completo de Legales +2m:** detección diaria con pase manual en `/admin/legales` y vista real del cartel rojo de mora en `/portal`.
+- **Estado de Correo `@trebond.com.ar`, AFIP y Bot Fase 2:** documentado en Preguntas Frecuentes 11 y 12 junto con la configuración global de oficina y corredor en `/admin/config-agencia`.
 
 ## Novedades en v4.2 (Modelos oficiales, capturas de referencia y aclaraciones)
 
