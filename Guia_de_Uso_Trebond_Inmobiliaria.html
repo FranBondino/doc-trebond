@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Guía de Uso y Manual Operativo v4.3 — Trebond Inmobiliaria</title>
+  <title>Guía de Uso y Manual Operativo v4.4 — Trebond Inmobiliaria</title>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap');
@@ -921,10 +921,10 @@
       <div class="brand-group">
         <img src="logo.svg" alt="Trebond Inmobiliaria" class="brand-logo-img">
         <h1 class="brand-title">Manual Operativo Trebond</h1>
-        <p class="brand-subtitle">Guía de uso diario — Edición v4.3</p>
+        <p class="brand-subtitle">Guía de uso diario — Edición v4.4</p>
       </div>
       <div class="doc-meta">
-        <div><strong>Versión:</strong> 4.3 (Manual Integral: Alquileres, Ventas, Legajos y Producción)</div>
+        <div><strong>Versión:</strong> 4.4 (Correo @trebond.com.ar en Vivo, Avisos + PDFs y Experiencia Móvil)</div>
         <div><strong>Fecha:</strong> Diciembre 2026</div>
         <div><strong>Dirección:</strong> Sofía Bondino &amp; Andrés Trevisán</div>
         <div><strong>Entorno:</strong> Activo en producción</div>
@@ -943,11 +943,11 @@
     <!-- Highlights of Recent Changes (User Requests Resolved) -->
     <section id="novedades" class="updates-panel" aria-labelledby="novedades-heading">
       <div class="updates-panel-header">
-        <h2 id="novedades-heading">Novedades v4.3 — Guía integral 100% completa (Alquileres, Ventas y Administración)</h2>
+        <h2 id="novedades-heading">Novedades v4.4 — Correo @trebond.com.ar en Vivo, Avisos Integrales y Experiencia Móvil</h2>
         <span class="updates-status">Activo en producción</span>
       </div>
       <p style="margin: 0; font-size: 0.88rem; color: var(--ink-body);">
-        Reúne todas las funcionalidades pedidas en sus notas subrayadas, los 5 modelos de Word, las capturas de Libro IVA y el circuito completo de <strong>Alquileres</strong> y <strong>Ventas</strong>:
+        Incorpora el correo institucional real <code>@trebond.com.ar</code> con diseño oficial y adjuntos PDF automáticos, la cobertura integral de notificaciones sin duplicados, las mejoras visuales en PDFs/catálogo/mapa y la validación móvil de todos los perfiles de clientes:
       </p>
 
       <div class="table-responsive" style="margin: 0.75rem 0;">
@@ -961,9 +961,24 @@
           </thead>
           <tbody>
             <tr>
-              <td><strong>Carpeta de Legajos + 5 Modelos Word/PDF</strong></td>
-              <td>Solapa <code>/admin/legajos</code> + descarga en <code>.docx</code> y <code>.pdf</code> con identidad <em>Trebond Inmobiliaria</em> y oficina/corredor editables.</td>
-              <td><a href="#sec-7b">Sección 07B</a></td>
+              <td><strong>Correo <code>@trebond.com.ar</code> en Vivo (Cloudflare + Resend)</strong></td>
+              <td>Casillas <code>administracion@</code>, <code>contacto@</code>, <code>sofia@</code> y <code>andres@trebond.com.ar</code> activas con reenvío a Gmail, DKIM/SPF/DMARC y plantilla HTML oficial.</td>
+              <td><a href="#sec-18b">Sección 18B</a></td>
+            </tr>
+            <tr>
+              <td><strong>Notificaciones Integrales + PDFs Adjuntos Automáticos</strong></td>
+              <td>Avisos sin duplicados ni rebotes en firmas, descargos, pagos, liquidaciones, consultas web, tasaciones, propiedades, autorizaciones y tickets; adjunta Recibo, Liquidación y Acta en PDF.</td>
+              <td><a href="#sec-18b">Sección 18B</a></td>
+            </tr>
+            <tr>
+              <td><strong>Auditoría Móvil Multi-Rol + Catálogo/Mapa + PDFs</strong></td>
+              <td>Todos los flujos no-admin (<code>Visitante</code>, <code>Inquilino</code>, <code>Propietario</code>, <code>Vendedor</code>, <code>Comprador</code>) probados en 360–390 px, mapa lateral fijo en escritorio y PDFs A4 sin solapamientos.</td>
+              <td><a href="#sec-18">Sección 18</a> · <a href="#sec-19">19</a></td>
+            </tr>
+            <tr>
+              <td><strong>Carpeta de Legajos + 5 Modelos Editables (Word/PDF)</strong></td>
+              <td>Solapa <code>/admin/legajos</code>: editás datos, oficina, corredor e inventario en la app y descargás en <code>.docx</code> (editable) o <code>.pdf</code> con identidad <em>Trebond Inmobiliaria</em>.</td>
+              <td><a href="#sec-7b">Sección 07B</a> · <a href="#faq">FAQ 13</a></td>
             </tr>
             <tr>
               <td><strong>Reservas / Señas con descuento al ingreso</strong></td>
@@ -986,24 +1001,14 @@
               <td><a href="#sec-8">Sección 08D</a></td>
             </tr>
             <tr>
-              <td><strong>Seguros de Incendio y Mora (+2m · Legales Manual)</strong></td>
-              <td>Nómina con endoso al propietario y CSV en <code>/admin/seguros</code>; alerta diaria de mora con activación manual y cartel rojo en <code>/portal</code>.</td>
-              <td><a href="#sec-8b">Sección 08B</a></td>
+              <td><strong>Seguros de Incendio, Mora +2m y Check-in 10 días</strong></td>
+              <td>Nómina con endoso en <code>/admin/seguros</code>, alerta diaria de mora con pase manual en <code>/admin/legales</code> y descargos de check-in 10 días con aviso a Admin y Propietario.</td>
+              <td><a href="#sec-8b">Sección 08B</a> · <a href="#sec-16">16</a></td>
             </tr>
             <tr>
-              <td><strong>Check-in con 10 días de ventana</strong></td>
-              <td>El inquilino carga observaciones/fotos en los primeros 10 días corridos desde el inicio del contrato.</td>
-              <td><a href="#sec-16">Sección 16</a></td>
-            </tr>
-            <tr>
-              <td><strong>Libro de IVA Ventas formato Gexion</strong></td>
-              <td>Sello <code>✔ ARCA</code> + CAE, alícuotas <code>21% / 10,5% / 27%</code>, doble tabla de totales y descarga Excel/CSV.</td>
-              <td><a href="#sec-11">Sección 11A</a></td>
-            </tr>
-            <tr>
-              <td><strong>Correo <code>@trebond.com.ar</code>, AFIP y Bot Fase 2</strong></td>
-              <td>Membretes ya configurados con <code>administracion@trebond.com.ar</code>; envíos automáticos reales al delegar DNS y cargar certificados AFIP; bot comercial en Fase 2.</td>
-              <td><a href="#faq">Preguntas 11 y 12</a></td>
+              <td><strong>Libro de IVA Ventas formato Gexion y Estado AFIP</strong></td>
+              <td>Sello <code>✔ ARCA</code> + CAE, alícuotas <code>21% / 10,5% / 27%</code>, totales y Excel/CSV; listo para activar con certificado ARCA real en <code>/admin/facturacion</code>.</td>
+              <td><a href="#sec-11">Sección 11A</a> · <a href="#faq">FAQ 11</a></td>
             </tr>
           </tbody>
         </table>
@@ -1012,56 +1017,56 @@
       <div class="updates-grid">
         <div class="update-card">
           <div>
+            <span class="card-kicker">Correos en Vivo</span>
+            <h3>@trebond.com.ar con Plantilla HTML y PDFs Adjuntos</h3>
+            <p>Todos los avisos salen desde <code>administracion@trebond.com.ar</code> con diseño oficial Trebond, reenvío directo a los Gmails de Sofía y Andrés y PDF adjunto automático en recibos, liquidaciones y actas.</p>
+          </div>
+          <a href="#sec-18b" class="update-link">Ver Correos y Notificaciones &rarr;</a>
+        </div>
+
+        <div class="update-card">
+          <div>
+            <span class="card-kicker">Móvil y Catálogo</span>
+            <h3>Experiencia Móvil Multi-Rol, Mapa Fijo y PDFs Limpios</h3>
+            <p>Catálogo con mapa fijo en escritorio, mapa móvil compacto centrado en Rosario, tarjetas sin recortes, modal de pagos legible en celular y Estados de Cuenta en A4 sin solapamientos.</p>
+          </div>
+          <a href="#sec-18" class="update-link">Ver Capturas Móvil y Catálogo &rarr;</a>
+        </div>
+
+        <div class="update-card">
+          <div>
             <span class="card-kicker">Legajos &amp; Contratos</span>
             <h3>Carpeta de Legajos y 5 Modelos Editables (Word / PDF)</h3>
-            <p>Nueva solapa <strong>Legajos &amp; Modelos</strong> (<code>/admin/legajos</code>) para Alquileres y Ventas, con los 5 modelos oficiales editables en <code>.docx</code> y <code>.pdf</code> (<em>Trebond Inmobiliaria · administracion@trebond.com.ar</em>) y oficina/corredor editables.</p>
+            <p>Solapa <strong>Legajos &amp; Modelos</strong> (<code>/admin/legajos</code>) para Alquileres y Ventas, con los 5 modelos oficiales editables en <code>.docx</code> y <code>.pdf</code> (<em>Trebond Inmobiliaria · administracion@trebond.com.ar</em>).</p>
           </div>
           <a href="#sec-7b" class="update-link">Ver Legajos y 5 Modelos &rarr;</a>
         </div>
 
         <div class="update-card">
           <div>
-            <span class="card-kicker">Reservas y Caja</span>
-            <h3>Seña con Descuento Automático al Ingreso</h3>
-            <p>Registrás la seña con su recibo oficial y, al cobrar el ingreso en Caja, aplicás con un clic la fórmula <code>Alquiler + Honorarios + Sellado + Informes − Seña</code> sin cálculos manuales.</p>
-          </div>
-          <a href="#sec-4" class="update-link">Ver Señas y Descuento en Caja &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Fin de Locación</span>
-            <h3>Cierre Integral de Contrato y Recibo de Llaves</h3>
-            <p>En un solo paso generás el <strong>Recibo de Llaves</strong>, la <strong>Liberación de Garantías</strong>, la liquidación del depósito, una nueva autorización y el <strong>mail automático al propietario</strong> por servicios, impuestos y expensas.</p>
-          </div>
-          <a href="#sec-8" class="update-link">Ver Cierre Integral &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
             <span class="card-kicker">Fiscal ARCA / AFIP</span>
             <h3>Libro de IVA Ventas idéntico a Gexion</h3>
-            <p>Nueva pantalla <code>/admin/libro-iva</code> con sello <code>✔ ARCA</code> + CAE, filtros por fecha/punto de venta/condición IVA, columnas por alícuota (<code>21%</code>, <code>10,5%</code>, <code>27%</code>), doble tabla de totales al pie y bajada a Excel/CSV.</p>
+            <p>Pantalla <code>/admin/libro-iva</code> con sello <code>✔ ARCA</code> + CAE, filtros por fecha/punto de venta/condición IVA, columnas por alícuota (<code>21%</code>, <code>10,5%</code>, <code>27%</code>), totales al pie y bajada a Excel/CSV.</p>
           </div>
           <a href="#sec-11" class="update-link">Ver Libro de IVA Ventas &rarr;</a>
         </div>
 
         <div class="update-card">
           <div>
-            <span class="card-kicker">Respaldo Contractual</span>
-            <h3>Seguros de Incendio endosados al Propietario</h3>
-            <p>Tablero <code>/admin/seguros</code> para controlar aseguradora, póliza, vigencia, tasación, endoso a favor del dueño, contratos activos sin póliza, envío de nómina por mail y exportación CSV.</p>
+            <span class="card-kicker">Fin de Locación</span>
+            <h3>Cierre Integral de Contrato y Recibo de Llaves</h3>
+            <p>En un solo paso generás el <strong>Recibo de Llaves</strong>, la <strong>Liberación de Garantías</strong>, la liquidación del depósito, una nueva autorización y el <strong>mail automático al propietario</strong>.</p>
           </div>
-          <a href="#sec-8b" class="update-link">Ver Seguros de Incendio &rarr;</a>
+          <a href="#sec-8" class="update-link">Ver Cierre Integral &rarr;</a>
         </div>
 
         <div class="update-card">
           <div>
             <span class="card-kicker">Cobranzas &amp; Portal</span>
-            <h3>Mora +2 Meses (Pase Manual) y Check-in 10 Días</h3>
-            <p>El sistema avisa diariamente cuando una mora supera 2 meses pero espera tu <strong>activación manual</strong> en <code>/admin/legales</code>. En <code>/portal</code>, el inquilino tiene <strong>10 días corridos</strong> para su check-in con fotos.</p>
+            <h3>Seguros, Mora +2 Meses y Check-in 10 Días</h3>
+            <p>Nómina de incendios en <code>/admin/seguros</code>, aviso diario de mora con pase manual en <code>/admin/legales</code> y descargos de 10 días con alerta instantánea a Administración y Propietario.</p>
           </div>
-          <a href="#sec-8b" class="update-link">Ver Legales y Check-in 10 días &rarr;</a>
+          <a href="#sec-8b" class="update-link">Ver Seguros, Legales y Check-in &rarr;</a>
         </div>
       </div>
 
@@ -1127,7 +1132,7 @@
           <div>
             <span class="card-kicker">SafeSign OTP</span>
             <h3>Firma Digital y código OTP mucho más claros</h3>
-            <p>Si un Administrador abre el link de firma muestra un aviso claro. Mientras el correo opere en modo prueba, indica en amarillo/rojo recuperar el código con <strong>"Obtener de Notificación"</strong>.</p>
+            <p>Si un Administrador abre el link de firma muestra un aviso claro, y además quedó incorporado el botón de respaldo <strong>"Obtener de Notificación"</strong> en la pantalla de OTP.</p>
           </div>
           <a href="#sec-15" class="update-link">Ver Firma Digital &rarr;</a>
         </div>
@@ -1161,7 +1166,7 @@
         Índice Completo de la Guía
       </div>
       <div class="toc-grid">
-        <a href="#novedades" class="toc-link">00. Novedades v4.3 y Resumen Completo</a>
+        <a href="#novedades" class="toc-link">00. Novedades v4.4 y Resumen Completo</a>
         <a href="#sec-1" class="toc-link">01. Enlaces y Accesos a la Plataforma</a>
         <a href="#sec-2" class="toc-link">02. Cuentas de Prueba, Roles y Cierre de Sesión</a>
         <a href="#sec-3" class="toc-link">03. Panel Central, Submenús, "+ Nuevo" y Resumen 360°</a>
@@ -1182,8 +1187,9 @@
         <a href="#sec-15" class="toc-link">15. Firma Digital Segura con OTP y Biometría (SafeSign)</a>
         <a href="#sec-16" class="toc-link">16. Portal del Inquilino y Portal del Propietario</a>
         <a href="#sec-17" class="toc-link">17. Puesta en Marcha: Alta de un Alquiler Real en 3 Pasos</a>
-        <a href="#sec-18" class="toc-link">18. Acceso desde Celulares (Inquilinos y Propietarios)</a>
-        <a href="#sec-19" class="toc-link">19. Web Pública: Nosotros, Tasaciones, Servicios y Guía</a>
+        <a href="#sec-18" class="toc-link">18. Acceso Móvil Multi-Rol, Mapa y Pagos en Celular</a>
+        <a href="#sec-18b" class="toc-link">18B. Correo @trebond.com.ar, Avisos y PDFs Adjuntos</a>
+        <a href="#sec-19" class="toc-link">19. Web Pública: Catálogo, Nosotros, Tasaciones y Guía</a>
         <a href="#faq" class="toc-link">20. Preguntas Frecuentes del Día a Día</a>
         <a href="#sec-20" class="toc-link">21. Circuito Rápido de Verificación (7 Minutos)</a>
       </div>
@@ -1830,7 +1836,7 @@
       </div>
       <ol style="margin-bottom: 0;">
         <li><strong>Cada parte firma con su propia cuenta (nunca como Administrador):</strong> si abrís el enlace de firma conectado como Administrador, se muestra un <strong>aviso amarillo</strong> y se bloquean los botones de OTP para no emitir códigos a otra casilla por error. Para probar o firmar, iniciá sesión como el inquilino o propietario de ese contrato.</li>
-        <li><strong>Si el mail del OTP no llega y aparece "Obtener de Notificación":</strong> mientras el envío de correos opere en modo prueba (sin SMTP propio conectado), el sistema avisa claramente en amarillo/rojo cuando no encuentra un código reciente e indica recuperarlo tocando <strong>"Obtener de Notificación"</strong> o desde la campanita arriba a la derecha.</li>
+        <li><strong>Código OTP por correo real + respaldo instantáneo en la app:</strong> al solicitar el OTP, el código de 6 dígitos sale en vivo desde <code>administracion@trebond.com.ar</code> hacia la casilla del firmante. Si demora o entra en spam, siempre queda disponible como respaldo inmediato tocando <strong>"Obtener de Notificación"</strong> o desde la campanita arriba a la derecha.</li>
         <li><strong>Contrato ya firmado = acceso directo al Certificado:</strong> una vez completada la firma, al volver a entrar al contrato el usuario ve directamente el <strong>Detalle y Certificado de Contrato</strong> listo para descargar en PDF.</li>
       </ol>
     </div>
@@ -1841,7 +1847,7 @@
     </div>
     <div class="step-card">
       <div class="step-title"><span class="step-number">Paso 2</span> Código de verificación de 6 dígitos (OTP)</div>
-      Presiona <strong>"Solicitar Código OTP"</strong> e ingresa el código de 6 dígitos (enviado por mail o recuperado mediante <strong>"Obtener de Notificación"</strong> / campanita mientras el correo esté en modo prueba).
+      Presiona <strong>"Solicitar Código OTP"</strong> e ingresa el código de 6 dígitos enviado a su correo electrónico desde <code>administracion@trebond.com.ar</code> (con respaldo instantáneo desde <strong>"Obtener de Notificación"</strong> o la campanita de la app).
     </div>
     <div class="step-card">
       <div class="step-title"><span class="step-number">Paso 3</span> Selfie en vivo + Foto del frente del DNI</div>
@@ -1906,19 +1912,88 @@
     </div>
 
     <!-- Section 18: Mobile-First Portals -->
-    <h2 id="sec-18"><span class="sec-num">18</span> Acceso desde Celulares (Inquilinos y Propietarios)</h2>
-    <p>El portal se adapta automáticamente a pantallas de teléfono con barra inferior para llegar con un toque a <em>Inicio, Contratos, Pagos, Arreglos y Perfil</em>, sin tener que hacer zoom:</p>
+    <h2 id="sec-18"><span class="sec-num">18</span> Acceso desde Celulares (Todos los Roles, Mapa y Pagos)</h2>
+    <p>Toda la plataforma fue auditada en pantallas móviles reales (<code>360 px</code> y <code>390 px</code>) para <strong>Visitantes, Inquilinos, Propietarios, Vendedores y Compradores</strong>: sin desbordes horizontales, con barra inferior táctil, filtros simétricos y mapas centrados en Rosario:</p>
 
     <figure class="doc-figure">
       <img class="figure-img figure-img-mobile" loading="lazy" decoding="async" src="screenshots/07_portal_mobile.png" alt="Portal del Inquilino adaptado a celular (390 px)">
-      <figcaption><strong>Figura 18.1</strong> — Vista en smartphone (390 px) sin desbordes laterales, tarjetas claras y barra inferior de acceso directo.</figcaption>
+      <figcaption><strong>Figura 18.1</strong> — Vista en smartphone (390 px) del Portal del Inquilino sin desbordes laterales, tarjetas claras y barra inferior de acceso directo.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img figure-img-mobile" loading="lazy" decoding="async" src="screenshots/44_portal_pagos_mobile_modal.png" alt="Modal Reportar Pago de Alquiler en celular con selector legible de contrato">
+      <figcaption><strong>Figura 18.2</strong> — Modal <em>Reportar Pago de Alquiler</em> en celular (<code>/portal/pagos</code>) con selector claro de propiedad, carga de comprobante y botones cómodos de 44 px.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img figure-img-mobile" loading="lazy" decoding="async" src="screenshots/43_mapa_mobile_rosario.png" alt="Mapa interactivo de propiedades en Rosario en vista móvil (390 px)">
+      <figcaption><strong>Figura 18.3</strong> — Mapa interactivo (<code>/mapa</code>) en smartphone: cabecera compacta, conmutador Mapa / Lista, 3 filtros alineados y encuadre automático sobre las propiedades de Rosario.</figcaption>
+    </figure>
+
+    <figure class="doc-figure">
+      <img class="figure-img figure-img-mobile" loading="lazy" decoding="async" src="screenshots/41_catalogo_mobile_propiedades.png" alt="Catálogo público de propiedades en celular (360 px) con filtros simétricos">
+      <figcaption><strong>Figura 18.4</strong> — Catálogo público (<code>/propiedades</code>) en celular compacto (360 px): buscador, barra de operación, moneda y filtros completamente alineados con acceso directo <em>Ver Mapa</em>.</figcaption>
+    </figure>
+
+    <div class="page-break"></div>
+
+    <!-- Section 18B: Live Institutional Email & Automated Notifications -->
+    <h2 id="sec-18b"><span class="sec-num">18B</span> Correo Institucional <code>@trebond.com.ar</code>, Notificaciones y PDFs Adjuntos</h2>
+    <p class="section-meta">Infraestructura en vivo: Cloudflare Email Routing (entrante) · Resend HTTPS API con DKIM/SPF/DMARC (saliente)</p>
+    <p>El dominio oficial <strong><code>trebond.com.ar</code></strong> ya opera en producción tanto para recibir correos humanos como para los avisos automáticos de la plataforma, con diseño institucional Trebond (encabezado Azul Navy y detalle Menta) y comprobantes PDF adjuntos:</p>
+
+    <div class="table-responsive">
+      <table>
+        <thead>
+          <tr>
+            <th>Casilla oficial</th>
+            <th>Destino automático en Gmail</th>
+            <th>Uso diario</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>administracion@trebond.com.ar</code></td>
+            <td>Sofía Bondino y Andrés Trevisán (en simultáneo)</td>
+            <td>Remitente oficial del sistema, respuestas de clientes y alertas administrativas consolidadas.</td>
+          </tr>
+          <tr>
+            <td><code>contacto@trebond.com.ar</code></td>
+            <td>Sofía Bondino y Andrés Trevisán (en simultáneo)</td>
+            <td>Consultas comerciales públicas, web institucional y papelería.</td>
+          </tr>
+          <tr>
+            <td><code>sofia@trebond.com.ar</code></td>
+            <td>Gmail personal de Sofía</td>
+            <td>Contacto directo individual de Sofía Bondino.</td>
+          </tr>
+          <tr>
+            <td><code>andres@trebond.com.ar</code></td>
+            <td>Gmail personal de Andrés</td>
+            <td>Contacto directo individual de Andrés Trevisán.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Qué eventos envían correo y notificación automáticamente (sin duplicados)</h3>
+    <ul>
+      <li><strong>Contratos y Firma Digital:</strong> alta de contrato, envío de código OTP de 6 dígitos, aviso cuando firma la primera parte (notificando a la contraparte y a Administración) y confirmación cuando el contrato queda firmado y activo.</li>
+      <li><strong>Pagos, Caja y Liquidaciones (con PDF adjunto):</strong> al validar un pago o cobrar alquiler por Caja el inquilino recibe su <strong>Recibo Oficial PDF adjunto</strong>; al acreditar una liquidación el propietario recibe su <strong>Liquidación PDF adjunta</strong>.</li>
+      <li><strong>Check-in y Descargos:</strong> al compartir un acta por correo se adjunta el <strong>Acta PDF</strong>; cuando un inquilino registra un descargo dentro de los 10 días se avisa a Administración y al Propietario.</li>
+      <li><strong>Gestión Comercial y Operativa:</strong> nuevas consultas web (CRM), solicitudes y actualizaciones de tasaciones, alta/aprobación/rechazo de propiedades, autorizaciones de venta/alquiler, visitas/turnos, comprobantes de servicios, novedades/cierre de tickets de mantenimiento, cierre con llaves y alertas legales.</li>
+    </ul>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/40_email_institucional_trebond_pdf.png" alt="Correo institucional HTML de Trebond desde administracion@trebond.com.ar con comprobante PDF adjunto">
+      <figcaption><strong>Figura 18B.1</strong> — Modelo real del correo institucional enviado desde <code>administracion@trebond.com.ar</code> con identidad Trebond, verificación DKIM/SPF/DMARC, acceso al portal y PDF oficial adjunto.</figcaption>
     </figure>
 
     <div class="page-break"></div>
 
     <!-- Section 19: Public UX & Leadership -->
-    <h2 id="sec-19"><span class="sec-num">19</span> Web Pública: Nosotros, Tasaciones, Servicios y Guía</h2>
-    <p>Se limpió la comunicación pública para que refleje fielmente cómo trabaja <strong>Trebond Inmobiliaria</strong> hoy, sin textos engañosos ni métricas inventadas:</p>
+    <h2 id="sec-19"><span class="sec-num">19</span> Web Pública: Catálogo, Nosotros, Tasaciones, Servicios y Guía</h2>
+    <p>Se limpió la comunicación pública y se optimizó el catálogo con mapa fijo para que refleje fielmente cómo trabaja <strong>Trebond Inmobiliaria</strong> hoy, sin textos engañosos ni recortes en tarjetas:</p>
 
     <h3>A. "Nosotros": Sofía Bondino y Andrés Trevisán al frente de Trebond</h3>
     <p class="section-meta">Ruta en el sistema: <code>/nosotros</code></p>
@@ -1956,6 +2031,15 @@
       <figcaption><strong>Figura 19.5</strong> — Barra superior al iniciar sesión como Administrador: logo recortado al ras, oculta botones de visitante y muestra acceso directo a Panel Admin.</figcaption>
     </figure>
 
+    <h3>D. Catálogo público con mapa lateral fijo en escritorio</h3>
+    <p class="section-meta">Ruta en el sistema: <code>/propiedades</code></p>
+    <p>En pantallas de escritorio, las tarjetas muestran siempre precios, características (sin mostrar <code>0 m²</code>) y botones completos sin recortes, mientras el mapa lateral permanece fijo acompañando el recorrido.</p>
+
+    <figure class="doc-figure">
+      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/42_catalogo_desktop_mapa_fijo.png" alt="Catálogo público de propiedades en escritorio con tarjetas completas y mapa lateral fijo">
+      <figcaption><strong>Figura 19.6</strong> — Vista escritorio de <code>/propiedades</code> al desplazarse: tarjetas completas con WhatsApp y <em>Ver Detalle</em> visibles y mapa lateral de Rosario fijo.</figcaption>
+    </figure>
+
     <div class="page-break"></div>
 
     <!-- Section 20: FAQ (Plain-Language Answers to PDF Observations) -->
@@ -1964,13 +2048,9 @@
 
     <div class="faq-list">
       <details class="faq-item" open>
-        <summary>1. ¿Por qué al inquilino no le llega el código OTP al mail o veo un aviso amarillo al entrar?</summary>
+        <summary>1. ¿Cómo le llega el código OTP al inquilino o propietario para firmar un contrato?</summary>
         <div class="faq-body">
-          Pueden pasar dos cosas:
-          <ul style="margin-bottom: 0;">
-            <li><strong>Están entrando con la sesión de Administrador abierta:</strong> si abrís el enlace de firma siendo Administrador, el sistema muestra un aviso amarillo indicando cerrar sesión e ingresar con el usuario del inquilino (o propietario) correspondiente.</li>
-            <li><strong>El correo de la inmobiliaria todavía opera en modo prueba:</strong> mientras no esté conectado el servidor SMTP definitivo, el código de 6 dígitos se genera igual y se recupera tocando <strong>"Obtener de Notificación"</strong> (o desde la campanita arriba a la derecha). Al conectar el correo real en producción, llega directo a la casilla del cliente.</li>
-          </ul>
+          El código de 6 dígitos se envía <strong>directamente al correo electrónico del firmante</strong> desde <code>administracion@trebond.com.ar</code> (en formato HTML oficial Trebond) y también queda disponible como respaldo en la campanita de notificaciones internas. Si ves un aviso amarillo al abrir el enlace de firma, verificá que no hayas quedado logueado con la cuenta de Administrador: cerrá sesión e ingresá con la cuenta del firmante correspondiente.
         </div>
       </details>
 
@@ -2046,16 +2126,23 @@
       </details>
 
       <details class="faq-item">
-        <summary>11. ¿Cómo se usa el correo @trebond.com.ar y qué falta para que los mails y AFIP salgan reales?</summary>
+        <summary>11. ¿Cómo funciona hoy el correo @trebond.com.ar y qué resta para la salida 100% pública?</summary>
         <div class="faq-body">
-          La dirección institucional <code>administracion@trebond.com.ar</code> ya figura en todos los membretes y modelos Word/PDF. Para que los correos humanos lleguen directo a sus Gmails y la plataforma envíe códigos OTP y avisos automáticos reales, solo falta completar la delegación DNS de <code>trebond.com.ar</code> en NIC.ar hacia Cloudflare (enrutamiento gratuito + envío por API HTTPS). Del mismo modo, para emitir facturas A/B/C reales ante ARCA se cargan el <code>.crt</code>, <code>.key</code> y Punto de Venta en <code>/admin/facturacion</code>.
+          El correo <strong><code>@trebond.com.ar</code> ya está 100% activo en producción</strong> (Cloudflare Email Routing hacia los Gmails de Sofía y Andrés + envío automático vía Resend HTTPS API con DKIM/SPF/DMARC verificados, plantilla HTML Trebond y PDFs adjuntos). Para la salida pública final solo restan: cargar los certificados digitales reales de ARCA/AFIP (<code>.crt</code>, <code>.key</code>, CUIT y Punto de Venta) en <code>/admin/facturacion</code>, conectar el dominio web <code>trebond.com.ar</code> cuando decidan abrirlo al público (o con clave privada para pruebas) y vincular el Google Calendar real en <code>/admin/turnos/config</code>.
         </div>
       </details>
 
       <details class="faq-item">
         <summary>12. ¿Hay algo del documento que quedó separado para más adelante (Fase 2)?</summary>
         <div class="faq-body">
-          Únicamente el <strong>bot de respuestas automáticas a consultas</strong> de Alquiler y Venta, que ustedes mismos propusieron evaluar más adelante. Hoy todas las consultas ingresan al tablero <strong>CRM</strong> (<code>/admin/crm</code>) con contacto directo por WhatsApp.
+          Únicamente el <strong>bot de respuestas automáticas a consultas</strong> de Alquiler y Venta y la conexión directa por API/XML con <strong>ZonaProp / Argenprop</strong> (cuando cuenten con cuenta integradora). Hoy todas las consultas web ingresan al tablero <strong>CRM</strong> (<code>/admin/crm</code>) y disparan alerta automática por correo a <code>administracion@trebond.com.ar</code>.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>13. ¿Podemos generar y editar desde la app todos los documentos que necesitamos?</summary>
+        <div class="faq-body">
+          Sí. Desde <strong>Legajos &amp; Modelos</strong> (<code>/admin/legajos</code>, Solapa 2) generás los <strong>5 documentos legales principales</strong> (<em>Contrato de Locación 24m IPC</em>, <em>Recibo de Seña</em>, <em>Recibo de Llaves</em>, <em>Liberación de Garantías</em> y <em>Autorización de Venta Exclusiva</em>) precargados desde la propiedad o contrato, editando en pantalla todos sus campos (oficina, corredor, matrícula, partes, importes, inventario, fiadores, deducciones y condiciones) para bajarlos en <strong>PDF</strong> o en <strong>Word editable (<code>.docx</code>)</strong> si necesitás ajustar alguna cláusula puntual y volver a guardarlo en el legajo. Además, en <code>/admin/contratos</code> el texto de términos/cláusulas del contrato digital también se edita directamente en pantalla, y todos los recibos, estados de cuenta, liquidaciones y actas de check-in se generan automáticamente en PDF A4.
         </div>
       </details>
     </div>
@@ -2091,7 +2178,7 @@
 
     <footer class="doc-footer">
       <strong>Trebond Inmobiliaria</strong> &copy; 2026 — Rosario, Santa Fe · Dirección: Sofía Bondino &amp; Andrés Trevisán.<br>
-      Guía Operativa v4.3 publicada en <a href="https://franbondino.github.io/doc-trebond/" target="_blank" rel="noopener">https://franbondino.github.io/doc-trebond/</a>.
+      Guía Operativa v4.4 publicada en <a href="https://franbondino.github.io/doc-trebond/" target="_blank" rel="noopener">https://franbondino.github.io/doc-trebond/</a>.
     </footer>
 
   </main>
