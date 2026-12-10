@@ -3,11 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Guía de Uso y Manual Operativo v4.4 — Trebond Inmobiliaria</title>
+  <title>Guía de Uso y Manual Operativo v5.0 — Trebond Inmobiliaria</title>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap');
-
     :root {
       --brand-navy: #262960;
       --brand-navy-hover: #1b1e4b;
@@ -32,7 +30,7 @@
 
     @page {
       size: A4;
-      margin: 15mm 12mm;
+      margin: 14mm 12mm;
     }
 
     *, *::before, *::after {
@@ -43,11 +41,10 @@
 
     html {
       scroll-behavior: smooth;
-      container-type: scroll-state;
     }
 
     body {
-      font-family: 'Lato', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       color: var(--ink-body);
       background-color: var(--bg-page);
       margin: 0;
@@ -61,7 +58,7 @@
       scroll-margin-top: 4.5rem;
     }
 
-    /* Minimalist Auto-Hiding Top Bar */
+    /* Sticky Top Bar */
     .top-bar {
       position: sticky;
       top: 0;
@@ -73,12 +70,6 @@
       transition: transform 0.22s ease;
     }
 
-    @container scroll-state((scrolled: bottom) and (scrollable: top)) {
-      .top-bar {
-        transform: translateY(-100%);
-      }
-    }
-
     .top-bar.is-hidden:not(:focus-within) {
       transform: translateY(-100%);
     }
@@ -88,14 +79,14 @@
     }
 
     .top-bar-inner {
-      max-width: 1020px;
+      max-width: 1040px;
       margin: 0 auto;
-      min-height: 3.25rem;
+      min-height: 3.35rem;
       padding: 0.5rem 1.25rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 1rem;
+      gap: 0.85rem;
       flex-wrap: wrap;
     }
 
@@ -121,16 +112,16 @@
     .top-nav {
       display: flex;
       align-items: center;
-      gap: 1rem;
+      gap: 0.95rem;
       flex-wrap: wrap;
     }
 
     .top-nav-link {
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 700;
       color: var(--ink-body);
       text-decoration: none;
-      padding: 0.25rem 0;
+      padding: 0.2rem 0;
       border-bottom: 2px solid transparent;
       transition: color 0.15s ease, border-color 0.15s ease;
     }
@@ -151,11 +142,11 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 0.45rem;
+      gap: 0.4rem;
       min-height: 2.35rem;
       padding: 0.45rem 0.95rem;
       font-family: inherit;
-      font-size: 0.825rem;
+      font-size: 0.82rem;
       font-weight: 700;
       border-radius: 0.5rem;
       cursor: pointer;
@@ -185,25 +176,24 @@
     .btn-outline:hover {
       background-color: var(--surface-muted);
       border-color: var(--brand-navy);
-      color: var(--brand-navy);
     }
 
-    /* Editorial Document Container */
+    /* Main Container */
     .document-container {
-      max-width: 1020px;
-      margin: 1.75rem auto 3rem auto;
+      max-width: 1040px;
+      margin: 1.65rem auto 3rem auto;
       background-color: var(--surface);
-      padding: 3rem 3.5rem;
+      padding: 2.75rem 3.25rem;
       border-radius: 1rem;
       border: 1px solid var(--border);
       box-shadow: 0 12px 32px -12px rgba(15, 23, 42, 0.07);
     }
 
-    /* Cover Header */
+    /* Hero / Cover Header */
     .cover-header {
       border-bottom: 2px solid var(--brand-navy);
-      padding-bottom: 1.5rem;
-      margin-bottom: 1.75rem;
+      padding-bottom: 1.4rem;
+      margin-bottom: 1.5rem;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
@@ -214,41 +204,39 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 0.4rem;
+      gap: 0.35rem;
     }
 
     .brand-logo-img {
-      height: 2.5rem;
+      height: 2.4rem;
       width: auto;
-      align-self: flex-start;
-      margin-bottom: 0.25rem;
       display: block;
+      margin-bottom: 0.25rem;
     }
 
     .brand-title {
-      font-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.25rem);
+      font-size: clamp(1.65rem, 1.3rem + 1.4vw, 2.2rem);
       font-weight: 900;
       color: var(--brand-navy);
       letter-spacing: -0.025em;
       margin: 0;
       line-height: 1.15;
-      text-wrap: balance;
     }
 
     .brand-subtitle {
-      font-size: 0.8125rem;
+      font-size: 0.8rem;
       color: var(--ink-muted);
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.09em;
       margin: 0;
     }
 
     .doc-meta {
       text-align: right;
-      font-size: 0.8125rem;
+      font-size: 0.81rem;
       color: var(--ink-muted);
-      line-height: 1.65;
+      line-height: 1.6;
       flex-shrink: 0;
     }
 
@@ -256,212 +244,138 @@
       color: var(--ink);
     }
 
-    /* Typography & Section Hierarchy */
-    h2 {
-      font-size: clamp(1.1875rem, 1.05rem + 0.45vw, 1.375rem);
-      font-weight: 900;
-      color: var(--brand-navy);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.55rem;
-      margin-top: 3rem;
-      margin-bottom: 0.75rem;
-      letter-spacing: -0.015em;
-      display: flex;
-      align-items: baseline;
-      gap: 0.65rem;
-      text-wrap: balance;
-      page-break-after: avoid;
-    }
-
-    .sec-num {
-      font-size: 0.78rem;
-      font-weight: 900;
-      color: var(--brand-mint-ink);
-      background-color: var(--brand-mint-soft);
-      padding: 0.15rem 0.45rem;
-      border-radius: 0.35rem;
-      letter-spacing: 0.04em;
-      flex-shrink: 0;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .section-meta {
-      margin: -0.25rem 0 1rem 0;
-      font-size: 0.8125rem;
-      color: var(--ink-muted);
-      font-weight: 400;
-    }
-
-    h3 {
-      font-size: 1.02rem;
-      font-weight: 700;
-      color: var(--ink);
-      margin-top: 1.75rem;
-      margin-bottom: 0.55rem;
-      text-wrap: balance;
-      page-break-after: avoid;
-    }
-
-    p {
-      margin-top: 0;
-      margin-bottom: 0.9rem;
-      color: var(--ink-body);
-      max-width: 74ch;
-      text-wrap: pretty;
-      overflow-wrap: break-word;
-    }
-
-    ul, ol {
-      color: var(--ink-body);
-      padding-left: 1.3rem;
-      margin-top: 0.35rem;
-      margin-bottom: 1rem;
-      max-width: 74ch;
-    }
-
-    li {
-      margin-bottom: 0.45rem;
-      text-wrap: pretty;
-      overflow-wrap: break-word;
-    }
-
-    a {
-      color: var(--brand-navy);
-      font-weight: 700;
-      text-decoration: underline;
-      text-decoration-color: var(--border-strong);
-      text-underline-offset: 2px;
-      overflow-wrap: break-word;
-      transition: color 0.15s ease, text-decoration-color 0.15s ease;
-    }
-
-    a:hover {
-      color: var(--brand-navy-hover);
-      text-decoration-color: var(--brand-navy);
-    }
-
-    code {
-      background-color: var(--surface-muted);
-      color: var(--ink);
-      border: 1px solid var(--border);
-      padding: 0.1rem 0.38rem;
-      border-radius: 0.3rem;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.82rem;
-    }
-
-    /* Changelog / Novedades Section */
-    .updates-panel {
-      background-color: var(--surface-muted);
-      border: 1px solid var(--border);
-      border-radius: 0.875rem;
-      padding: 1.5rem 1.75rem;
-      margin: 1.75rem 0 2rem 0;
-    }
-
-    .updates-panel-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      gap: 0.5rem 1rem;
-      margin-bottom: 0.5rem;
-    }
-
-    .updates-panel-header h2 {
-      margin: 0;
-      padding: 0;
-      border: none;
-      font-size: 1.15rem;
-    }
-
-    .updates-status {
-      font-size: 0.78rem;
-      color: var(--brand-mint-ink);
-      font-weight: 700;
-    }
-
-    .updates-grid {
+    /* Quick Access & Live Status */
+    .quick-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.875rem;
-      margin-top: 1rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-bottom: 1rem;
     }
 
-    .update-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      padding: 1rem 1.15rem;
+    .quick-card {
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      gap: 0.5rem;
+      gap: 0.25rem;
+      padding: 0.95rem 1.1rem;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
     }
 
-    .card-kicker {
-      display: block;
+    .quick-card:hover {
+      border-color: var(--brand-navy);
+      background: #ffffff;
+    }
+
+    .quick-kicker {
       font-size: 0.7rem;
       font-weight: 900;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--ink-muted);
-      margin-bottom: 0.25rem;
+      color: var(--brand-mint-ink);
     }
 
-    .update-card h3 {
-      margin: 0;
-      font-size: 0.92rem;
+    .quick-title {
+      font-size: 0.96rem;
       font-weight: 900;
       color: var(--brand-navy);
-      line-height: 1.3;
     }
 
-    .update-card p {
-      margin: 0;
-      font-size: 0.84rem;
-      color: var(--ink-body);
-      line-height: 1.5;
+    .quick-desc {
+      font-size: 0.82rem;
+      color: var(--ink-muted);
+      font-weight: 400;
+      line-height: 1.45;
     }
 
-    .update-link {
-      font-size: 0.8rem;
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.35rem 0.75rem;
+      background: var(--brand-mint-soft);
+      border: 1px solid #c5ddce;
+      border-radius: 999px;
+      font-size: 0.78rem;
       font-weight: 700;
-      color: var(--brand-navy);
-      text-decoration: none;
-      align-self: flex-start;
-      margin-top: 0.15rem;
+      color: var(--brand-mint-ink);
     }
 
-    .update-link:hover {
-      text-decoration: underline;
+    /* Audience Filter Bar */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      border-radius: 0.875rem;
+      padding: 0.85rem 1.15rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .filter-label {
+      font-size: 0.82rem;
+      font-weight: 900;
+      color: var(--brand-navy);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .filter-btn {
+      min-height: 2.25rem;
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-body);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--brand-navy);
+      color: var(--brand-navy);
+    }
+
+    .filter-btn[aria-pressed="true"] {
+      background: var(--brand-navy);
+      border-color: var(--brand-navy);
+      color: #ffffff;
     }
 
     /* Table of Contents */
     .toc-box {
-      background: var(--surface-muted);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 0.875rem;
-      padding: 1.35rem 1.6rem;
+      padding: 1.1rem 1.35rem;
       margin-bottom: 2rem;
-    }
-
-    .toc-title {
-      font-weight: 900;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--brand-navy);
-      margin-bottom: 0.9rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
     }
 
     .toc-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.5rem 1.5rem;
+      gap: 0.45rem 1.5rem;
       font-size: 0.86rem;
     }
 
@@ -477,23 +391,101 @@
       text-decoration: underline;
     }
 
-    /* Clean Tables */
+    [hidden] {
+      display: none !important;
+    }
+
+    /* Typography */
+    .chapter {
+      margin-top: 2.5rem;
+    }
+
+    h2 {
+      font-size: clamp(1.18rem, 1.04rem + 0.45vw, 1.38rem);
+      font-weight: 900;
+      color: var(--brand-navy);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin: 0 0 0.75rem 0;
+      letter-spacing: -0.015em;
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+      page-break-after: avoid;
+    }
+
+    .sec-num {
+      font-size: 0.78rem;
+      font-weight: 900;
+      color: var(--brand-mint-ink);
+      background-color: var(--brand-mint-soft);
+      padding: 0.15rem 0.45rem;
+      border-radius: 0.35rem;
+      letter-spacing: 0.04em;
+      flex-shrink: 0;
+    }
+
+    .section-lead {
+      margin: 0 0 1.15rem 0;
+      font-size: 0.94rem;
+      color: var(--ink-body);
+      max-width: 78ch;
+    }
+
+    h3 {
+      font-size: 1rem;
+      font-weight: 900;
+      color: var(--brand-navy);
+      margin: 1.4rem 0 0.5rem 0;
+    }
+
+    p {
+      margin: 0 0 0.85rem 0;
+      max-width: 76ch;
+    }
+
+    ul, ol {
+      padding-left: 1.25rem;
+      margin: 0.25rem 0 1rem 0;
+      max-width: 76ch;
+    }
+
+    li {
+      margin-bottom: 0.4rem;
+    }
+
+    a {
+      color: var(--brand-navy);
+      font-weight: 700;
+      text-decoration-color: var(--border-strong);
+      text-underline-offset: 2px;
+    }
+
+    code {
+      background-color: var(--surface-muted);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      padding: 0.1rem 0.35rem;
+      border-radius: 0.3rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.82rem;
+    }
+
+    /* Tables */
     .table-responsive {
       width: 100%;
       overflow-x: auto;
       -webkit-overflow-scrolling: touch;
-      margin: 1.15rem 0 1.75rem 0;
+      margin: 1rem 0 1.4rem 0;
       border-radius: 0.75rem;
       border: 1px solid var(--border);
-      background-color: var(--surface);
     }
 
     table {
       width: 100%;
-      min-width: 580px;
+      min-width: 560px;
       border-collapse: collapse;
-      font-size: 0.86rem;
-      margin: 0;
+      font-size: 0.85rem;
     }
 
     th {
@@ -501,19 +493,16 @@
       color: #ffffff;
       font-weight: 700;
       text-align: left;
-      padding: 0.75rem 1rem;
+      padding: 0.7rem 0.95rem;
       text-transform: uppercase;
       font-size: 0.72rem;
       letter-spacing: 0.06em;
-      text-wrap: balance;
     }
 
     td {
-      padding: 0.75rem 1rem;
+      padding: 0.7rem 0.95rem;
       border-bottom: 1px solid var(--border);
-      color: var(--ink-body);
       vertical-align: middle;
-      overflow-wrap: break-word;
     }
 
     tr:last-child td {
@@ -524,55 +513,57 @@
       background-color: var(--surface-muted);
     }
 
-    /* Sober Brand-Aligned Role Labels (Table only) */
-    .role-label {
+    .role-badge {
       display: inline-block;
-      padding: 0.2rem 0.55rem;
+      padding: 0.18rem 0.55rem;
       border-radius: 0.35rem;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 900;
-      letter-spacing: 0.02em;
       white-space: nowrap;
-    }
-
-    .role-admin {
-      background-color: #eceef7;
+      background: #eceef7;
       color: var(--brand-navy);
     }
 
-    .role-owner {
-      background-color: #f1f5f9;
-      color: var(--ink);
-      border: 1px solid var(--border);
-    }
-
-    .role-tenant {
-      background-color: var(--brand-mint-soft);
+    .role-badge-mint {
+      background: var(--brand-mint-soft);
       color: var(--brand-mint-ink);
     }
 
-    /* Subtle Callouts */
+    /* Cards & Callouts */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 1rem 0 1.25rem 0;
+    }
+
+    .feature-card {
+      border: 1px solid var(--border);
+      border-radius: 0.75rem;
+      padding: 1rem 1.15rem;
+      background: var(--surface-muted);
+    }
+
+    .feature-card h3 {
+      margin: 0 0 0.35rem 0;
+      font-size: 0.92rem;
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
     .callout {
       background-color: var(--surface-muted);
       border: 1px solid var(--border);
       border-left: 3px solid var(--brand-navy);
-      padding: 1rem 1.25rem;
+      padding: 0.95rem 1.2rem;
       border-radius: 0.625rem;
-      margin: 1.25rem 0;
-      font-size: 0.9rem;
+      margin: 1.1rem 0;
+      font-size: 0.88rem;
       page-break-inside: avoid;
-    }
-
-    .callout-title {
-      font-weight: 900;
-      color: var(--brand-navy);
-      margin-bottom: 0.4rem;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      display: flex;
-      align-items: center;
-      gap: 0.45rem;
     }
 
     .callout-mint {
@@ -581,93 +572,65 @@
       border-left-color: var(--brand-mint-ink);
     }
 
-    .callout-mint .callout-title {
-      color: var(--brand-mint-ink);
-    }
-
     .callout-warn {
       background-color: var(--warn-bg);
       border-color: #fde68a;
       border-left-color: var(--warn-border);
     }
 
-    .callout-warn .callout-title {
-      color: var(--warn-ink);
+    .callout-title {
+      font-weight: 900;
+      color: var(--brand-navy);
+      margin-bottom: 0.3rem;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
     }
 
-    /* Step Cards */
+    .callout-mint .callout-title { color: var(--brand-mint-ink); }
+    .callout-warn .callout-title { color: var(--warn-ink); }
+
     .step-card {
       background-color: var(--surface-muted);
       border: 1px solid var(--border);
       border-radius: 0.75rem;
-      padding: 1rem 1.25rem;
-      margin-bottom: 0.85rem;
+      padding: 0.95rem 1.15rem;
+      margin-bottom: 0.75rem;
       page-break-inside: avoid;
+    }
+
+    .step-title {
+      font-weight: 900;
+      font-size: 0.94rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: 0.35rem;
     }
 
     .step-number {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      min-width: 1.5rem;
-      padding: 0.1rem 0.5rem;
+      width: 1.5rem;
+      height: 1.5rem;
       background-color: var(--brand-navy);
       color: #ffffff;
       font-weight: 900;
-      font-size: 0.72rem;
+      font-size: 0.74rem;
       border-radius: 999px;
-      margin-right: 0.6rem;
       flex-shrink: 0;
     }
 
-    .step-title {
-      font-weight: 900;
-      font-size: 0.95rem;
-      color: var(--ink);
-      display: flex;
-      align-items: center;
-      margin-bottom: 0.45rem;
-      flex-wrap: wrap;
-      gap: 0.25rem;
-    }
-
-    /* Feature Grid */
-    .feature-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 0.9rem;
-      margin: 1.15rem 0;
-    }
-
-    .feature-card {
-      border: 1px solid var(--border);
-      border-radius: 0.75rem;
-      padding: 1rem 1.15rem;
-      background: var(--surface);
-    }
-
-    .feature-card h3 {
-      margin: 0 0 0.4rem 0;
-      font-size: 0.92rem;
-      font-weight: 900;
-      color: var(--brand-navy);
-    }
-
-    .feature-card p {
-      margin: 0;
-      font-size: 0.84rem;
-      color: var(--ink-body);
-      line-height: 1.55;
-    }
-
-    /* Editorial Clean Screenshot Figures (No fake browser dots) */
+    /* Figures & Compact Grids */
     .doc-figure {
-      margin: 1.35rem 0 1.85rem 0;
+      margin: 1rem 0 1.25rem 0;
       border: 1px solid var(--border);
       border-radius: 0.75rem;
       overflow: hidden;
       background: var(--surface);
-      box-shadow: 0 8px 22px -8px rgba(15, 23, 42, 0.08);
+      box-shadow: 0 6px 18px -8px rgba(15, 23, 42, 0.08);
       page-break-inside: avoid;
     }
 
@@ -684,52 +647,72 @@
       filter: brightness(0.975);
     }
 
-    .figure-img-mobile {
-      max-width: 340px;
-      margin: 1.1rem auto;
-      border-radius: 0.875rem;
-      border: 1px solid var(--border);
-      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.09);
-    }
-
     .doc-figure figcaption {
-      padding: 0.75rem 1.1rem;
-      font-size: 0.82rem;
+      padding: 0.7rem 0.95rem;
+      font-size: 0.8rem;
       color: var(--ink-body);
       background: var(--surface-muted);
       border-top: 1px solid var(--border);
-      line-height: 1.5;
-      max-width: none;
-      text-wrap: pretty;
+      line-height: 1.45;
     }
 
     .doc-figure figcaption strong {
       color: var(--brand-navy);
     }
 
-    /* Native FAQ Accordions */
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      margin: 1.15rem 0 1.75rem 0;
+    .media-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin: 1rem 0 1.25rem 0;
     }
 
+    .media-grid-2 .doc-figure {
+      margin: 0;
+    }
+
+    .mobile-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin: 1rem 0 1.25rem 0;
+    }
+
+    .mobile-grid .doc-figure {
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .mobile-grid .figure-img {
+      max-height: 360px;
+      object-fit: cover;
+      object-position: top;
+    }
+
+    /* Collapsible Drawers & FAQs */
+    details.drawer,
     details.faq-item {
       border: 1px solid var(--border);
       border-radius: 0.75rem;
       background: var(--surface);
-      padding: 0.9rem 1.15rem;
+      padding: 0.85rem 1.1rem;
+      margin: 0.85rem 0 1.15rem 0;
       transition: border-color 0.15s ease;
     }
 
-    details.faq-item[open] {
+    details.drawer {
+      background: var(--surface-muted);
+    }
+
+    details[open] {
       border-color: var(--brand-navy);
     }
 
-    details.faq-item summary {
+    details summary {
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--brand-navy);
       cursor: pointer;
       list-style: none;
@@ -739,11 +722,11 @@
       gap: 0.85rem;
     }
 
-    details.faq-item summary::-webkit-details-marker {
+    details summary::-webkit-details-marker {
       display: none;
     }
 
-    details.faq-item summary::after {
+    details summary::after {
       content: "+";
       font-size: 1.15rem;
       font-weight: 900;
@@ -751,26 +734,37 @@
       flex-shrink: 0;
     }
 
-    details.faq-item[open] summary::after {
+    details[open] summary::after {
       content: "−";
     }
 
+    .drawer-body,
     .faq-body {
-      margin-top: 0.75rem;
-      padding-top: 0.75rem;
+      margin-top: 0.85rem;
+      padding-top: 0.85rem;
       border-top: 1px solid var(--border);
-      font-size: 0.88rem;
-      color: var(--ink-body);
-      line-height: 1.6;
+      font-size: 0.87rem;
+      line-height: 1.55;
     }
 
-    /* Native Modal Lightbox */
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+      margin-top: 0.85rem;
+    }
+
+    .faq-list details.faq-item {
+      margin: 0;
+    }
+
+    /* Modal Lightbox */
     dialog#img-lightbox {
       margin: auto;
       padding: 0;
       border: 1px solid var(--border-strong);
       border-radius: 0.875rem;
-      max-width: min(94vw, 1280px);
+      max-width: min(94vw, 1240px);
       max-height: 92vh;
       width: fit-content;
       background: var(--surface);
@@ -783,13 +777,7 @@
       flex-direction: column;
     }
 
-    dialog:modal {
-      overscroll-behavior: contain;
-    }
-
     dialog::backdrop {
-      overflow: hidden;
-      overscroll-behavior: contain;
       background: rgba(15, 23, 42, 0.72);
       backdrop-filter: blur(4px);
     }
@@ -799,39 +787,37 @@
       align-items: center;
       justify-content: space-between;
       gap: 1rem;
-      padding: 0.75rem 1.15rem;
-      background: var(--surface-muted);
+      padding: 0.8rem 1.15rem;
       border-bottom: 1px solid var(--border);
+      background: var(--surface-muted);
     }
 
     .lightbox-header h2 {
       margin: 0;
       padding: 0;
       border: none;
-      font-size: 0.92rem;
-      color: var(--brand-navy);
+      font-size: 0.95rem;
     }
 
     .lightbox-body {
-      padding: 0.75rem;
+      padding: 0.9rem;
       overflow: auto;
-      background: #f1f5f9;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      text-align: center;
+      background: #0f172a;
     }
 
     .lightbox-body img {
       max-width: 100%;
-      max-height: 75vh;
+      max-height: 76vh;
+      width: auto;
       height: auto;
-      border-radius: 0.5rem;
+      border-radius: 0.35rem;
       display: block;
+      margin: 0 auto;
     }
 
     .lightbox-caption {
       margin: 0;
-      max-width: none;
       padding: 0.7rem 1.15rem;
       font-size: 0.82rem;
       color: var(--ink-body);
@@ -839,1354 +825,619 @@
       border-top: 1px solid var(--border);
     }
 
-    .icon-svg {
-      width: 1rem;
-      height: 1rem;
-      flex-shrink: 0;
-      display: inline-block;
-    }
-
     .doc-footer {
-      margin-top: 3rem;
-      padding-top: 1.5rem;
+      margin-top: 2.75rem;
+      padding-top: 1.25rem;
       border-top: 1px solid var(--border);
       text-align: center;
+      font-size: 0.82rem;
       color: var(--ink-muted);
-      font-size: 0.8rem;
-      line-height: 1.6;
     }
 
-    @media print {
-      body { background-color: #ffffff; font-size: 11px; }
-      .top-bar { display: none !important; }
-      .document-container { max-width: 100%; margin: 0; padding: 0; border: none; box-shadow: none; border-radius: 0; }
-      .page-break { page-break-after: always; }
-      a { text-decoration: none; color: #0f172a; }
-    }
-
-    @media (max-width: 768px) {
+    @media (max-width: 820px) {
       .document-container {
-        padding: 1.5rem 1.15rem;
-        margin: 0.75rem 0.625rem 2rem 0.625rem;
-        border-radius: 0.75rem;
+        margin: 0;
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+        padding: 1.5rem 1.1rem;
       }
-      .top-bar-inner {
-        padding: 0.5rem 0.85rem;
-        gap: 0.5rem;
-      }
-      .top-nav {
-        gap: 0.75rem;
-      }
+
       .cover-header {
         flex-direction: column;
         align-items: flex-start;
-        gap: 0.9rem;
       }
-      .doc-meta { text-align: left; }
-      .toc-grid, .feature-grid, .updates-grid { grid-template-columns: 1fr; }
+
+      .doc-meta {
+        text-align: left;
+      }
+
+      .quick-grid,
+      .toc-grid,
+      .feature-grid,
+      .media-grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .mobile-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 480px) {
+      .top-nav {
+        display: none;
+      }
+
+      .mobile-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      .top-bar,
+      .filter-bar,
+      dialog#img-lightbox {
+        display: none !important;
+      }
+
+      body {
+        background: #ffffff;
+      }
+
+      .document-container {
+        margin: 0;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+        max-width: 100%;
+      }
     }
   </style>
 </head>
-<body id="top">
+<body>
 
-  <!-- Minimalist Sticky Top Bar -->
   <header class="top-bar">
     <div class="top-bar-inner">
       <div class="top-brand-group">
-        <a href="#top" class="top-brand" aria-label="Inicio de la Guía Trebond">
+        <a href="#top" class="top-brand" aria-label="Trebond Inmobiliaria Inicio">
           <img src="logo.svg" alt="Trebond Inmobiliaria">
         </a>
-        <nav class="top-nav" aria-label="Accesos rápidos de la guía">
-          <a href="#novedades" class="top-nav-link">Novedades</a>
-          <a href="#faq" class="top-nav-link">Preguntas frecuentes</a>
-          <a href="#sec-20" class="top-nav-link">Recorrido 7 min</a>
+        <nav class="top-nav" aria-label="Navegación rápida">
+          <a href="#accesos" class="top-nav-link" data-audience="all">Accesos</a>
+          <a href="#web-movil" class="top-nav-link" data-audience="public">Web y Móvil</a>
+          <a href="#portales" class="top-nav-link" data-audience="public">Portales</a>
+          <a href="#operacion-admin" class="top-nav-link" data-audience="admin">Administración</a>
+          <a href="#finanzas" class="top-nav-link" data-audience="admin">Caja y AFIP</a>
+          <a href="#integraciones" class="top-nav-link" data-audience="admin">Emails y Agenda</a>
+          <a href="#faq" class="top-nav-link" data-audience="all">FAQ</a>
         </nav>
       </div>
       <div class="top-actions">
-        <button type="button" class="btn btn-outline" onclick="window.print()">
-          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-          Imprimir / PDF
-        </button>
-        <a href="https://trebond-frontend.vercel.app" target="_blank" rel="noopener" class="btn btn-primary">
-          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          Abrir sistema
-        </a>
+        <a href="https://trebond-frontend.vercel.app" target="_blank" rel="noopener" class="btn btn-outline">Abrir App</a>
+        <button type="button" onclick="window.print()" class="btn btn-primary">Guardar PDF</button>
       </div>
     </div>
   </header>
 
-  <main class="document-container">
-    <!-- Cover Header -->
-    <div class="cover-header">
+  <main id="top" class="document-container">
+
+    <header class="cover-header">
       <div class="brand-group">
         <img src="logo.svg" alt="Trebond Inmobiliaria" class="brand-logo-img">
-        <h1 class="brand-title">Manual Operativo Trebond</h1>
-        <p class="brand-subtitle">Guía de uso diario — Edición v4.4</p>
+        <p class="brand-subtitle">Manual Operativo v5.0 &middot; Rosario</p>
+        <h1 class="brand-title">Guía de Uso de la Plataforma</h1>
       </div>
       <div class="doc-meta">
-        <div><strong>Versión:</strong> 4.4 (Correo @trebond.com.ar en Vivo, Avisos + PDFs y Experiencia Móvil)</div>
-        <div><strong>Fecha:</strong> Diciembre 2026</div>
-        <div><strong>Dirección:</strong> Sofía Bondino &amp; Andrés Trevisán</div>
-        <div><strong>Entorno:</strong> Activo en producción</div>
+        <strong>Versión 5.0</strong> (Diciembre 2026)<br>
+        <strong>Dirección:</strong> Sofía Bondino &amp; Andrés Trevisán<br>
+        <strong>Email:</strong> <code>administracion@trebond.com.ar</code>
+      </div>
+    </header>
+
+    <div class="quick-grid">
+      <a href="https://trebond-frontend.vercel.app" target="_blank" rel="noopener" class="quick-card">
+        <span class="quick-kicker">Web y Celular</span>
+        <span class="quick-title">Sitio Público y Catálogo</span>
+        <span class="quick-desc">Nuevo diseño editorial, búsqueda móvil inmediata y mapa interactivo.</span>
+      </a>
+      <a href="https://trebond-frontend.vercel.app/dashboard/guest" target="_blank" rel="noopener" class="quick-card">
+        <span class="quick-kicker">Sin Registro</span>
+        <span class="quick-title">Modo Invitado (/dashboard/guest)</span>
+        <span class="quick-desc">Ideal para compartir con familiares y probar la app desde el celular.</span>
+      </a>
+      <a href="https://trebond-frontend.vercel.app/login" target="_blank" rel="noopener" class="quick-card">
+        <span class="quick-kicker">Gestión Interna</span>
+        <span class="quick-title">Ingresar / Panel Admin</span>
+        <span class="quick-desc">Acceso de administración, inquilinos, propietarios, compradores y vendedores.</span>
+      </a>
+    </div>
+
+    <div class="status-strip" aria-label="Servicios activos en producción">
+      <span class="status-pill">Correo @trebond.com.ar activo</span>
+      <span class="status-pill">Google Calendar compartido conectado</span>
+      <span class="status-pill">AFIP Homologación en vivo (ARCA)</span>
+      <span class="status-pill">5 Modelos Word/PDF editables</span>
+    </div>
+
+    <div class="filter-bar">
+      <span class="filter-label">Filtrar guía por perfil</span>
+      <div class="filter-pills" role="group" aria-label="Filtrar capítulos por audiencia">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">Todo el Manual (8 capítulos)</button>
+        <button type="button" class="filter-btn" data-filter="public" aria-pressed="false">Visitantes y Clientes</button>
+        <button type="button" class="filter-btn" data-filter="admin" aria-pressed="false">Solo Administración</button>
       </div>
     </div>
 
-    <!-- Intro Box -->
-    <div class="callout callout-mint">
-      <div class="callout-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-        Cómo usar esta guía
+    <nav class="toc-box" aria-label="Índice de capítulos">
+      <div class="toc-grid">
+        <a href="#accesos" class="toc-link" data-audience="all">01 &middot; Accesos, Roles y Cuentas</a>
+        <a href="#web-movil" class="toc-link" data-audience="public">02 &middot; Web Pública y Experiencia Móvil (Nuevo Diseño)</a>
+        <a href="#portales" class="toc-link" data-audience="public">03 &middot; Portales de Inquilino, Propietario, Comprador y Vendedor</a>
+        <a href="#operacion-admin" class="toc-link" data-audience="admin">04 &middot; Operación Admin: Legajos, Ventas y Contratos</a>
+        <a href="#finanzas" class="toc-link" data-audience="admin">05 &middot; Finanzas, Caja, AFIP y Libro IVA</a>
+        <a href="#integraciones" class="toc-link" data-audience="admin">06 &middot; Correos @trebond.com.ar y Google Calendar</a>
+        <a href="#alta-rapida" class="toc-link" data-audience="admin">07 &middot; Alta de un Alquiler Real en 3 Pasos</a>
+        <a href="#faq" class="toc-link" data-audience="all">08 &middot; Preguntas Frecuentes</a>
       </div>
-      Este manual resume paso a paso y con capturas actuales el uso diario de la plataforma <strong>Trebond</strong>, incorporando los ajustes definidos durante las pruebas. Para ampliar cualquier pantalla, hacé clic sobre su imagen.
-    </div>
+    </nav>
 
-    <!-- Highlights of Recent Changes (User Requests Resolved) -->
-    <section id="novedades" class="updates-panel" aria-labelledby="novedades-heading">
-      <div class="updates-panel-header">
-        <h2 id="novedades-heading">Novedades v4.4 — Correo @trebond.com.ar en Vivo, Avisos Integrales y Experiencia Móvil</h2>
-        <span class="updates-status">Activo en producción</span>
-      </div>
-      <p style="margin: 0; font-size: 0.88rem; color: var(--ink-body);">
-        Incorpora el correo institucional real <code>@trebond.com.ar</code> con diseño oficial y adjuntos PDF automáticos, la cobertura integral de notificaciones sin duplicados, las mejoras visuales en PDFs/catálogo/mapa y la validación móvil de todos los perfiles de clientes:
-      </p>
+    <!-- 01 -->
+    <section id="accesos" class="chapter" data-audience="all">
+      <h2><span class="sec-num">01</span> Accesos, Roles y Cuentas</h2>
+      <p class="section-lead">Cada persona accede según su rol con la misma aplicación web, optimizada para abrirse desde el navegador del celular o desde escritorio.</p>
 
-      <div class="table-responsive" style="margin: 0.75rem 0;">
+      <div class="table-responsive">
         <table>
           <thead>
             <tr>
-              <th>Pedido / Flujo</th>
-              <th>Qué hace el sistema hoy</th>
-              <th>Ver en Guía</th>
+              <th>Perfil</th>
+              <th>Qué puede hacer</th>
+              <th>Ruta principal</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Correo <code>@trebond.com.ar</code> en Vivo (Cloudflare + Resend)</strong></td>
-              <td>Casillas <code>administracion@</code>, <code>contacto@</code>, <code>sofia@</code> y <code>andres@trebond.com.ar</code> activas con reenvío a Gmail, DKIM/SPF/DMARC y plantilla HTML oficial.</td>
-              <td><a href="#sec-18b">Sección 18B</a></td>
+              <td><span class="role-badge role-badge-mint">Visitante / Invitado</span></td>
+              <td>Explorar el catálogo, filtrar en el mapa, simular tasación o navegar el resumen invitado sin registrarse.</td>
+              <td><a href="https://trebond-frontend.vercel.app/dashboard/guest" target="_blank" rel="noopener">/dashboard/guest</a></td>
             </tr>
             <tr>
-              <td><strong>Notificaciones Integrales + PDFs Adjuntos Automáticos</strong></td>
-              <td>Avisos sin duplicados ni rebotes en firmas, descargos, pagos, liquidaciones, consultas web, tasaciones, propiedades, autorizaciones y tickets; adjunta Recibo, Liquidación y Acta en PDF.</td>
-              <td><a href="#sec-18b">Sección 18B</a></td>
+              <td><span class="role-badge">Inquilino</span></td>
+              <td>Ver su alquiler, pagar o declarar comprobantes, revisar recibos PDF, check-in 10 días y abrir tickets.</td>
+              <td><a href="https://trebond-frontend.vercel.app/portal" target="_blank" rel="noopener">/portal</a></td>
             </tr>
             <tr>
-              <td><strong>Auditoría Móvil Multi-Rol + Catálogo/Mapa + PDFs</strong></td>
-              <td>Todos los flujos no-admin (<code>Visitante</code>, <code>Inquilino</code>, <code>Propietario</code>, <code>Vendedor</code>, <code>Comprador</code>) probados en 360–390 px, mapa lateral fijo en escritorio y PDFs A4 sin solapamientos.</td>
-              <td><a href="#sec-18">Sección 18</a> · <a href="#sec-19">19</a></td>
+              <td><span class="role-badge">Propietario</span></td>
+              <td>Seguir sus propiedades en alquiler/venta, ver contador de vistas, descargar liquidaciones y pedir cambios.</td>
+              <td><a href="https://trebond-frontend.vercel.app/dashboard/owner" target="_blank" rel="noopener">/dashboard/owner</a></td>
             </tr>
             <tr>
-              <td><strong>Carpeta de Legajos + 5 Modelos Editables (Word/PDF)</strong></td>
-              <td>Solapa <code>/admin/legajos</code>: editás datos, oficina, corredor e inventario en la app y descargás en <code>.docx</code> (editable) o <code>.pdf</code> con identidad <em>Trebond Inmobiliaria</em>.</td>
-              <td><a href="#sec-7b">Sección 07B</a> · <a href="#faq">FAQ 13</a></td>
+              <td><span class="role-badge">Comprador / Vendedor</span></td>
+              <td>Guardar favoritos y agendar visitas (Comprador), o seguir autorizaciones y tasaciones (Vendedor).</td>
+              <td><code>/dashboard/buyer</code> &middot; <code>/dashboard/seller</code></td>
             </tr>
             <tr>
-              <td><strong>Reservas / Señas con descuento al ingreso</strong></td>
-              <td>Calcula <code>Alquiler + Honorarios + Sellado + Informes − Seña</code> y descuenta la seña en 1 clic desde Caja.</td>
-              <td><a href="#sec-4">Sección 04</a> · <a href="#sec-7b">07B</a></td>
-            </tr>
-            <tr>
-              <td><strong>Puente Cobro &rarr; Pre-liquidación al Dueño</strong></td>
-              <td>Al cobrar al inquilino, botón directo para abrir la liquidación del dueño ya precargada.</td>
-              <td><a href="#sec-6">Sección 06</a></td>
-            </tr>
-            <tr>
-              <td><strong>Circuito Completo de Ventas + Vistas + Aprobaciones</strong></td>
-              <td>Autorización con alertas, legajo de escritura/informes, contador de vistas para el dueño y aprobación previa de cambios (<em>Antes &rarr; Después</em>).</td>
-              <td><a href="#sec-7">Sección 07</a> · <a href="#sec-7c">07C</a></td>
-            </tr>
-            <tr>
-              <td><strong>Cierre Integral de Contrato + Recibo de Llaves</strong></td>
-              <td>Emite Recibo de Llaves, Liberación de Garantías, liquidación de depósito, nueva autorización y mail automático al dueño.</td>
-              <td><a href="#sec-8">Sección 08D</a></td>
-            </tr>
-            <tr>
-              <td><strong>Seguros de Incendio, Mora +2m y Check-in 10 días</strong></td>
-              <td>Nómina con endoso en <code>/admin/seguros</code>, alerta diaria de mora con pase manual en <code>/admin/legales</code> y descargos de check-in 10 días con aviso a Admin y Propietario.</td>
-              <td><a href="#sec-8b">Sección 08B</a> · <a href="#sec-16">16</a></td>
-            </tr>
-            <tr>
-              <td><strong>Libro de IVA Ventas formato Gexion y Estado AFIP</strong></td>
-              <td>Sello <code>✔ ARCA</code> + CAE, alícuotas <code>21% / 10,5% / 27%</code>, totales y Excel/CSV; listo para activar con certificado ARCA real en <code>/admin/facturacion</code>.</td>
-              <td><a href="#sec-11">Sección 11A</a> · <a href="#faq">FAQ 11</a></td>
+              <td><span class="role-badge">Administración</span></td>
+              <td>Control total: Caja, Liquidaciones, Facturación AFIP, Libro IVA, Contratos, Legajos, CRM y Configuración.</td>
+              <td><a href="https://trebond-frontend.vercel.app/admin" target="_blank" rel="noopener">/admin</a></td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <div class="updates-grid">
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Correos en Vivo</span>
-            <h3>@trebond.com.ar con Plantilla HTML y PDFs Adjuntos</h3>
-            <p>Todos los avisos salen desde <code>administracion@trebond.com.ar</code> con diseño oficial Trebond, reenvío directo a los Gmails de Sofía y Andrés y PDF adjunto automático en recibos, liquidaciones y actas.</p>
-          </div>
-          <a href="#sec-18b" class="update-link">Ver Correos y Notificaciones &rarr;</a>
-        </div>
+      <div class="callout callout-mint">
+        <div class="callout-title">Cómo invitar a familiares o clientes a probar</div>
+        Compartí directamente el link público <a href="https://trebond-frontend.vercel.app" target="_blank" rel="noopener">trebond-frontend.vercel.app</a> (o <code>/dashboard/guest</code> para entrar sin login). Si quieren probar un portal de cliente, pueden crearse su propia cuenta en <a href="https://trebond-frontend.vercel.app/signup" target="_blank" rel="noopener">/signup</a> eligiendo <strong>Inquilino, Propietario, Comprador o Vendedor</strong>. El acceso Admin está protegido exclusivamente para las cuentas <code>@trebond.com.ar</code> de Sofía y Andrés.
+      </div>
+    </section>
 
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Móvil y Catálogo</span>
-            <h3>Experiencia Móvil Multi-Rol, Mapa Fijo y PDFs Limpios</h3>
-            <p>Catálogo con mapa fijo en escritorio, mapa móvil compacto centrado en Rosario, tarjetas sin recortes, modal de pagos legible en celular y Estados de Cuenta en A4 sin solapamientos.</p>
-          </div>
-          <a href="#sec-18" class="update-link">Ver Capturas Móvil y Catálogo &rarr;</a>
-        </div>
+    <!-- 02 -->
+    <section id="web-movil" class="chapter" data-audience="public">
+      <h2><span class="sec-num">02</span> Web Pública y Experiencia Móvil (Nuevo Diseño)</h2>
+      <p class="section-lead">Rediseñamos la portada, el buscador móvil y la navegación pública con foco arquitectónico limpio, animaciones suaves al hacer scroll y acceso directo sin registro.</p>
 
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Legajos &amp; Contratos</span>
-            <h3>Carpeta de Legajos y 5 Modelos Editables (Word / PDF)</h3>
-            <p>Solapa <strong>Legajos &amp; Modelos</strong> (<code>/admin/legajos</code>) para Alquileres y Ventas, con los 5 modelos oficiales editables en <code>.docx</code> y <code>.pdf</code> (<em>Trebond Inmobiliaria · administracion@trebond.com.ar</em>).</p>
-          </div>
-          <a href="#sec-7b" class="update-link">Ver Legajos y 5 Modelos &rarr;</a>
-        </div>
+      <ul>
+        <li><strong>Portada editorial oscura:</strong> tarjeta destacada con propiedad real en vivo y buscador visible de entrada incluso en celular (sin tener que scrollear para filtrar por <em>Alquilar / Comprar / Temporal</em>).</li>
+        <li><strong>Barrios de Rosario deslizables:</strong> en celular, las tarjetas de barrios se deslizan horizontalmente con el dedo y botones táctiles cómodos.</li>
+        <li><strong>Registro simplificado (2&times;2) y Modo Invitado abierto:</strong> elegir rol toma un toque en <code>/signup</code>, y <code>/dashboard/guest</code> carga sin pedir contraseña mientras protege el resto de rutas privadas.</li>
+      </ul>
 
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Fiscal ARCA / AFIP</span>
-            <h3>Libro de IVA Ventas idéntico a Gexion</h3>
-            <p>Pantalla <code>/admin/libro-iva</code> con sello <code>✔ ARCA</code> + CAE, filtros por fecha/punto de venta/condición IVA, columnas por alícuota (<code>21%</code>, <code>10,5%</code>, <code>27%</code>), totales al pie y bajada a Excel/CSV.</p>
-          </div>
-          <a href="#sec-11" class="update-link">Ver Libro de IVA Ventas &rarr;</a>
-        </div>
+      <figure class="doc-figure">
+        <img src="screenshots/45_home_desktop_v5.png" alt="Nueva portada de escritorio Trebond con tarjeta destacada en vivo" class="figure-img">
+        <figcaption><strong>Portada Desktop (v5.0):</strong> Hero azul arquitectónico con propiedad destacada cargada en vivo y buscador integrado. Hacé clic en cualquier captura para ampliarla.</figcaption>
+      </figure>
 
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Fin de Locación</span>
-            <h3>Cierre Integral de Contrato y Recibo de Llaves</h3>
-            <p>En un solo paso generás el <strong>Recibo de Llaves</strong>, la <strong>Liberación de Garantías</strong>, la liquidación del depósito, una nueva autorización y el <strong>mail automático al propietario</strong>.</p>
-          </div>
-          <a href="#sec-8" class="update-link">Ver Cierre Integral &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Cobranzas &amp; Portal</span>
-            <h3>Seguros, Mora +2 Meses y Check-in 10 Días</h3>
-            <p>Nómina de incendios en <code>/admin/seguros</code>, aviso diario de mora con pase manual en <code>/admin/legales</code> y descargos de 10 días con alerta instantánea a Administración y Propietario.</p>
-          </div>
-          <a href="#sec-8b" class="update-link">Ver Seguros, Legales y Check-in &rarr;</a>
-        </div>
+      <div class="mobile-grid">
+        <figure class="doc-figure">
+          <img src="screenshots/46_home_mobile_v5.png" alt="Portada móvil con buscador arriba" class="figure-img">
+          <figcaption><strong>Home Móvil:</strong> buscador visible en la primera pantalla.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/47_barrios_mobile_v5.png" alt="Carrusel horizontal de barrios en celular" class="figure-img">
+          <figcaption><strong>Barrios Deslizables:</strong> carrusel táctil y métricas 2&times;2.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/48_signup_mobile_v5.png" alt="Registro móvil en grilla 2x2 de roles" class="figure-img">
+          <figcaption><strong>Registro 2&times;2:</strong> selección clara de Inquilino, Propietario, Comprador o Vendedor.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/49_guest_mobile_v5.png" alt="Vista pública /dashboard/guest en celular" class="figure-img">
+          <figcaption><strong>Modo Invitado:</strong> resumen vivo sin necesidad de loguearse.</figcaption>
+        </figure>
       </div>
 
-      <details class="faq-item" style="margin-top: 0.75rem;">
-        <summary style="font-size: 0.86rem;">Ver también resumen v4.1 (Menús, Comisiones por contrato, Múltiples Cajas, OTP y Portales reales)</summary>
-        <div class="faq-body">
-          <div class="updates-grid" style="margin-top: 0.25rem;">
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Navegación y Botones</span>
-            <h3>Menú ordenado, logo alineado y botón Aprobar limpio</h3>
-            <p>El panel izquierdo agrupa sus secciones en <strong>5 submenús desplegables</strong>, el botón <strong>+ Nuevo</strong> muestra un único signo más, el logo encaja al ras de la barra y en Solicitudes el botón <strong>Aprobar Solicitud</strong> luce nítido en una sola línea.</p>
+      <details class="drawer">
+        <summary>Ver Catálogo, Mapa Interactivo de Rosario y Tasación Online (3 capturas)</summary>
+        <div class="drawer-body">
+          <p>El catálogo (<code>/propiedades</code>) fija el mapa lateral en escritorio para explorar con resultados simultáneos, <code>/mapa</code> centra Rosario en móvil con controles compactos, y <code>/tasaciones</code> permite solicitar valuaciones reales.</p>
+          <div class="media-grid-2">
+            <figure class="doc-figure">
+              <img src="screenshots/42_catalogo_desktop_mapa_fijo.png" alt="Catálogo escritorio con mapa fijo" class="figure-img">
+              <figcaption><strong>Catálogo Escritorio (/propiedades):</strong> lista + mapa lateral sincronizados.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/43_mapa_mobile_rosario.png" alt="Mapa móvil en Rosario" class="figure-img">
+              <figcaption><strong>Mapa Móvil (/mapa):</strong> vista centrada en Rosario y gran Rosario.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/19b_tasaciones_page.png" alt="Página de Tasaciones Online" class="figure-img">
+              <figcaption><strong>Tasaciones (/tasaciones):</strong> solicitud online enviada directo al equipo Trebond.</figcaption>
+            </figure>
           </div>
-          <a href="#sec-3" class="update-link">Ver nuevo panel y solicitudes &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Contratos</span>
-            <h3>Comisiones personalizadas por contrato</h3>
-            <p>Al crear, editar o renovar un contrato podés fijar un porcentaje distinto para el <strong>propietario</strong> y/o el <strong>inquilino</strong> (incluso <code>0%</code> para eximir), o dejarlo vacío para usar el porcentaje global de agencia.</p>
-          </div>
-          <a href="#sec-8" class="update-link">Ver cómo cargarlo y cómo impacta &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Cobranzas</span>
-            <h3>Cobrar Alquiler más rápido y sin trucos</h3>
-            <p>El selector de <strong>Mes y Año</strong> pasó arriba de todo. Precarga lo pendiente de Cuenta Corriente para ese mes, permite titular cualquier ítem manual y alternar con un clic entre <code>+ Cargo</code> y <code>− A favor</code>.</p>
-          </div>
-          <a href="#sec-4" class="update-link">Ver nuevo Cobrar Alquiler &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Tesorería</span>
-            <h3>Múltiples Cajas Operativas guardadas</h3>
-            <p>Podés crear y administrar varias cajas (por ejemplo <em>Caja 1</em> o <em>Caja Central</em>) desde el botón <strong>Administrar Cajas</strong> en Caja y quedan persistidas en la base del sistema.</p>
-          </div>
-          <a href="#sec-4" class="update-link">Ver Cajas Operativas &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Cuenta Corriente</span>
-            <h3>Conceptos a favor, cargos y fechas futuras</h3>
-            <p>Desde <strong>+ Nuevo &rarr; Concepto a cliente</strong> cargás débitos o descuentos a favor, incluso con fecha futura exacta, tildando en qué mes querés que aparezca al cobrar el alquiler.</p>
-          </div>
-          <a href="#sec-5" class="update-link">Ver Cuenta Corriente &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Rendición vs. Fiscal</span>
-            <h3>Liquidaciones y Facturación AFIP bien separadas</h3>
-            <p>Ambas pantallas explican arriba para qué sirve cada una (rendición interna al dueño vs. factura AFIP con CAE) con acceso directo entre sí y botón <strong>Emisión en Lote</strong> en Liquidaciones.</p>
-          </div>
-          <a href="#sec-6" class="update-link">Ver Liquidaciones y Facturas &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">SafeSign OTP</span>
-            <h3>Firma Digital y código OTP mucho más claros</h3>
-            <p>Si un Administrador abre el link de firma muestra un aviso claro, y además quedó incorporado el botón de respaldo <strong>"Obtener de Notificación"</strong> en la pantalla de OTP.</p>
-          </div>
-          <a href="#sec-15" class="update-link">Ver Firma Digital &rarr;</a>
-        </div>
-
-        <div class="update-card">
-          <div>
-            <span class="card-kicker">Portales de Clientes</span>
-            <h3>Portales de Inquilino y Propietario 100% reales</h3>
-            <p>El Portal del Propietario sigue el orden solicitado (<em>Portafolio &rarr; Liquidaciones &rarr; Agenda de Visitas &rarr; Servicios y Mantenimiento &rarr; Garantías</em>) y ambos portales muestran solo cifras reales.</p>
-          </div>
-          <a href="#sec-16" class="update-link">Ver Portales actualizados &rarr;</a>
-        </div>
-
-        <div class="update-card" style="grid-column: 1 / -1;">
-          <div>
-            <span class="card-kicker">Sitio Institucional</span>
-            <h3>Web Pública transparente y dirección completa de Trebond</h3>
-            <p>Se eliminaron menciones a <em>"Tasación Algorítmica"</em> y métricas ficticias en <code>/</code>, <code>/tasaciones</code>, <code>/servicios</code> y <code>/guia</code>, y en <code>/nosotros</code> figuran juntos <strong>Sofía Bondino</strong> y <strong>Andrés Trevisán</strong>.</p>
-          </div>
-          <a href="#sec-19" class="update-link">Ver Web Pública &rarr;</a>
-        </div>
-      </div>
         </div>
       </details>
     </section>
 
-    <!-- Table of Contents -->
-    <nav class="toc-box" aria-label="Índice de contenidos">
-      <div class="toc-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
-        Índice Completo de la Guía
+    <!-- 03 -->
+    <section id="portales" class="chapter" data-audience="public">
+      <h2><span class="sec-num">03</span> Portales de Inquilino, Propietario, Comprador y Vendedor</h2>
+      <p class="section-lead">Todos los paneles de clientes cuentan con botones táctiles amplios para usar desde el celular, sin tablas cortadas ni elementos encimados.</p>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Inquilino (/portal)</h3>
+          <p>Acciones rápidas para pagar alquiler o servicios, cuenta corriente, recibos PDF, inventario de ingreso (10 días corridos para observaciones) y reclamos con fotos.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Propietario (/dashboard/owner)</h3>
+          <p>Tarjetas móviles de liquidaciones sin desbordes, descarga de recibos, contador de vistas reales por propiedad, pedidos de modificación y autorizaciones vigentes.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Comprador (/dashboard/buyer)</h3>
+          <p>Propiedades guardadas, alertas y visitas agendadas con sincronización directa de horarios.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Vendedor (/dashboard/seller)</h3>
+          <p>Resumen de tasaciones en curso, publicación en USD y métricas de interés de compradores.</p>
+        </div>
       </div>
-      <div class="toc-grid">
-        <a href="#novedades" class="toc-link">00. Novedades v4.4 y Resumen Completo</a>
-        <a href="#sec-1" class="toc-link">01. Enlaces y Accesos a la Plataforma</a>
-        <a href="#sec-2" class="toc-link">02. Cuentas de Prueba, Roles y Cierre de Sesión</a>
-        <a href="#sec-3" class="toc-link">03. Panel Central, Submenús, "+ Nuevo" y Resumen 360°</a>
-        <a href="#sec-4" class="toc-link">04. Caja Diaria, Cajas Operativas, Cobro y Descuento de Seña</a>
-        <a href="#sec-5" class="toc-link">05. Cuentas Corrientes, Conceptos a Favor/Cargo y PDF</a>
-        <a href="#sec-6" class="toc-link">06. Liquidaciones (Puente desde Cobro, Individual y Lote)</a>
-        <a href="#sec-7" class="toc-link">07. Propiedades, Vistas, Legajo Directo y Cambios Moderados</a>
-        <a href="#sec-7b" class="toc-link">07B. Legajos, 5 Modelos (Word/PDF), Señas y Config. Agencia</a>
-        <a href="#sec-7c" class="toc-link">07C. Circuito Completo de Ventas (Paso a Paso "de Librito")</a>
-        <a href="#sec-8" class="toc-link">08. Contratos, Cierre Integral (Llaves), Check-in e IPC/ICL</a>
-        <a href="#sec-8b" class="toc-link">08B. Seguros de Incendio y Mora +2m (Legales y Cartel Rojo)</a>
-        <a href="#sec-9" class="toc-link">09. Postulaciones, Documentación y Aprobación</a>
-        <a href="#sec-10" class="toc-link">10. Mantenimiento, Proveedores y Servicios Mensuales</a>
-        <a href="#sec-11" class="toc-link">11. Facturación AFIP y Libro de IVA Ventas (Gexion)</a>
-        <a href="#sec-12" class="toc-link">12. Depósitos en Garantía (ARS y USD)</a>
-        <a href="#sec-13" class="toc-link">13. Seguimiento Comercial de Clientes (CRM)</a>
-        <a href="#sec-14" class="toc-link">14. Publicación en Portales (ZonaProp y Argenprop)</a>
-        <a href="#sec-15" class="toc-link">15. Firma Digital Segura con OTP y Biometría (SafeSign)</a>
-        <a href="#sec-16" class="toc-link">16. Portal del Inquilino y Portal del Propietario</a>
-        <a href="#sec-17" class="toc-link">17. Puesta en Marcha: Alta de un Alquiler Real en 3 Pasos</a>
-        <a href="#sec-18" class="toc-link">18. Acceso Móvil Multi-Rol, Mapa y Pagos en Celular</a>
-        <a href="#sec-18b" class="toc-link">18B. Correo @trebond.com.ar, Avisos y PDFs Adjuntos</a>
-        <a href="#sec-19" class="toc-link">19. Web Pública: Catálogo, Nosotros, Tasaciones y Guía</a>
-        <a href="#faq" class="toc-link">20. Preguntas Frecuentes del Día a Día</a>
-        <a href="#sec-20" class="toc-link">21. Circuito Rápido de Verificación (7 Minutos)</a>
+
+      <div class="media-grid-2">
+        <figure class="doc-figure">
+          <img src="screenshots/07_portal_desktop.png" alt="Portal del Inquilino en escritorio" class="figure-img">
+          <figcaption><strong>Portal del Inquilino (/portal):</strong> contratos, pagos, check-in y tickets en un solo lugar.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/30_owner_portafolio_contador_vistas.png" alt="Panel de Propietario con contador de vistas" class="figure-img">
+          <figcaption><strong>Panel del Propietario (/dashboard/owner):</strong> rendimiento de publicaciones y liquidaciones.</figcaption>
+        </figure>
       </div>
-    </nav>
 
-    <!-- Section 1: URLs -->
-    <h2 id="sec-1"><span class="sec-num">01</span> Enlaces y Accesos a la Plataforma</h2>
-    <p>Trebond funciona directo desde cualquier navegador web (computadora, tablet o celular), sin instalar programas:</p>
+      <details class="drawer">
+        <summary>Ver más pantallas de Clientes: Pago móvil, Check-in 10 días, Cambios, Autorizaciones y Legales (5 capturas)</summary>
+        <div class="drawer-body">
+          <div class="media-grid-2">
+            <figure class="doc-figure">
+              <img src="screenshots/44_portal_pagos_mobile_modal.png" alt="Modal de pago en celular" class="figure-img">
+              <figcaption><strong>Pago Móvil (/portal/pagos):</strong> carga de comprobante cómoda desde el teléfono.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/25_portal_checkin_10_dias.png" alt="Check-in con ventana de 10 días" class="figure-img">
+              <figcaption><strong>Check-in 10 Días:</strong> contador visible y formulario de inventario para el inquilino.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/31_owner_modificar_publicacion_modal.png" alt="Solicitud de modificación de publicación" class="figure-img">
+              <figcaption><strong>Pedir Cambio en Publicación:</strong> el propietario propone precio o descripción para aprobar.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/32_owner_autorizaciones_venta_alquiler.png" alt="Autorizaciones vigentes del propietario" class="figure-img">
+              <figcaption><strong>Autorizaciones:</strong> seguimiento de vigencia y renovación de autorizaciones de venta/alquiler.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/35_portal_inquilino_cartel_rojo_legales.png" alt="Aviso en portal cuando pasa a Legales" class="figure-img">
+              <figcaption><strong>Aviso de Mora / Legales:</strong> cartel visible en el portal si un contrato pasa a gestión legal.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+    </section>
 
-    <div class="table-responsive">
-      <table>
-        <thead>
-          <tr>
-            <th>Sección del Sistema</th>
-            <th>Enlace Directo</th>
-            <th>¿Para qué se usa?</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Página Web Pública</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app" target="_blank" rel="noopener">trebond-frontend.vercel.app</a></td>
-            <td>Buscador público de propiedades en venta y alquiler, mapa interactivo, tasaciones y contacto directo.</td>
-          </tr>
-          <tr>
-            <td><strong>Panel de Administración</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin" target="_blank" rel="noopener">/admin</a></td>
-            <td>Tablero general del negocio: contratos vigentes, ocupación real, alertas de vencimiento y buscador <code>Ctrl+K</code>.</td>
-          </tr>
-          <tr>
-            <td><strong>Resumen Cliente 360°</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin/clientes/resumen" target="_blank" rel="noopener">/admin/clientes/resumen</a></td>
-            <td>Ficha completa de cualquier inquilino o propietario: saldos, contratos, comprobantes y reclamos.</td>
-          </tr>
-          <tr>
-            <td><strong>Caja y Arqueo Diario</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin/caja" target="_blank" rel="noopener">/admin/caja</a></td>
-            <td>Selector de cajas operativas, cobranza multi-concepto de alquileres, ingresos/egresos (ARS/USD), cheques y arqueo de billetes.</td>
-          </tr>
-          <tr>
-            <td><strong>Cuentas Corrientes</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin/cuenta-corriente" target="_blank" rel="noopener">/admin/cuenta-corriente</a></td>
-            <td>Movimientos de inquilinos y dueños, carga manual a favor o en contra por período, intereses y PDF oficial.</td>
-          </tr>
-          <tr>
-            <td><strong>Liquidaciones a Propietarios</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin/liquidaciones" target="_blank" rel="noopener">/admin/liquidaciones</a></td>
-            <td>Rendición mensual al dueño (alquiler menos comisión pactada y gastos), emisión individual o en lote.</td>
-          </tr>
-          <tr>
-            <td><strong>Contratos e Indexación</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin/contratos" target="_blank" rel="noopener">/admin/contratos</a><br><a href="https://trebond-frontend.vercel.app/admin/indexacion" target="_blank" rel="noopener">/admin/indexacion</a></td>
-            <td>Alta presencial (PDF) o digital, comisiones personalizadas por contrato, renovaciones, actas check-in y ajuste ICL/IPC.</td>
-          </tr>
-          <tr>
-            <td><strong>Propiedades y Autorizaciones</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin/propiedades" target="_blank" rel="noopener">/admin/propiedades</a></td>
-            <td>Alta y edición de inmuebles y fotos (sincronizadas con el mapa), asignación de dueños y portales.</td>
-          </tr>
-          <tr>
-            <td><strong>Facturación AFIP / ARCA</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin/facturacion" target="_blank" rel="noopener">/admin/facturacion</a></td>
-            <td>Emisión de facturas A, B y C con CAE y QR (asociadas a pagos o manuales).</td>
-          </tr>
-          <tr>
-            <td><strong>Reportes y Auditoría</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/admin/reportes" target="_blank" rel="noopener">/admin/reportes</a><br><a href="https://trebond-frontend.vercel.app/admin/auditoria" target="_blank" rel="noopener">/admin/auditoria</a></td>
-            <td>Descarga del Reporte Ejecutivo Mensual en PDF, historial de procesos automáticos y registro de cambios.</td>
-          </tr>
-          <tr>
-            <td><strong>Portal del Inquilino</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/portal" target="_blank" rel="noopener">/portal</a></td>
-            <td>Cuenta del inquilino: ver su alquiler, pagar o bajar recibos/facturas, firmar contrato digital y pedir arreglos.</td>
-          </tr>
-          <tr>
-            <td><strong>Portal del Propietario</strong></td>
-            <td><a href="https://trebond-frontend.vercel.app/dashboard/owner" target="_blank" rel="noopener">/dashboard/owner</a></td>
-            <td>Cuenta del dueño: cartera de inmuebles, liquidaciones netas, visitas, servicios/mantenimiento y garantías.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
+    <!-- 04 -->
+    <section id="operacion-admin" class="chapter" data-audience="admin">
+      <h2><span class="sec-num">04</span> Operación Diaria de Administración</h2>
+      <p class="section-lead">Todo el equipo administrativo opera desde <code>/admin</code> usando el menú lateral agrupado, el botón universal <strong>+ Nuevo</strong> y la vista <strong>Resumen 360°</strong> de cualquier cliente.</p>
 
-    <!-- Section 2: Credentials & Roles -->
-    <h2 id="sec-2"><span class="sec-num">02</span> Cuentas de Prueba, Roles del Equipo y Cierre de Sesión</h2>
-    <p>Para probar cada vista como usuario del sistema, ingresá en <a href="https://trebond-frontend.vercel.app/login" target="_blank" rel="noopener">/login</a> con estas cuentas preparadas de prueba:</p>
-
-    <div class="table-responsive">
-      <table>
-        <thead>
-          <tr>
-            <th>Perfil / Rol</th>
-            <th>Correo</th>
-            <th>Contraseña</th>
-            <th>Qué ve y qué puede hacer</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><span class="role-label role-admin">Administrador</span></td>
-            <td><code>admin@trebond.com</code></td>
-            <td><code>admin123</code></td>
-            <td>Acceso completo: cajas, cobros, contratos, comisiones, liquidaciones, AFIP, usuarios y configuración.</td>
-          </tr>
-          <tr>
-            <td><span class="role-label role-owner">Propietario</span></td>
-            <td><code>marcelo.rodriguez@owner.com</code></td>
-            <td><code>admin123</code></td>
-            <td>Ve sus unidades reales, liquidaciones netas en PDF, visitas, servicios/mantenimiento y depósitos.</td>
-          </tr>
-          <tr>
-            <td><span class="role-label role-tenant">Inquilino</span></td>
-            <td><code>carlos@tenant.com</code></td>
-            <td><code>admin123</code></td>
-            <td>Ve su contrato real, saldo, boletas, facturas descargables, firma digital y reclamos técnicos.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="callout callout-warn">
-      <div class="callout-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
-        Roles internos del equipo y cierre rápido de sesión
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Legajos y 5 Modelos Editables (Word y PDF)</h3>
+          <p>En <code>/admin/legajos</code> podés editar en pantalla y descargar en <code>.docx</code> (Word editable) o <code>.pdf</code> oficial los 5 documentos clave: <strong>Contrato 24m IPC (25 cláusulas)</strong>, <strong>Recibo de Seña</strong>, <strong>Recibo de Llaves</strong>, <strong>Liberación de Garantías</strong> y <strong>Autorización de Venta</strong>.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Contratos, IPC y Firma Digital</h3>
+          <p>Creá alquileres nuevos, programá ajustes por IPC/ICL, editá cláusulas antes de emitir y habilitá firma digital con código OTP por email y validación biométrica DNI + selfie.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Ventas, Vistas y Aprobaciones</h3>
+          <p>Control de autorizaciones con vencimiento, legajos de escritura, moderación visual <em>Antes &rarr; Después</em> en <code>/admin/property-approvals</code> y contador real de vistas para el dueño.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Seguros, Legales +2m, Tickets y CRM</h3>
+          <p>Vencimientos de seguros de incendio endosados, alerta diaria para pase <strong>manual</strong> a Legales con +2 meses de mora, tickets con proveedores y tablero CRM de consultas.</p>
+        </div>
       </div>
+
+      <div class="media-grid-2">
+        <figure class="doc-figure">
+          <img src="screenshots/00_admin_dashboard_general.png" alt="Panel general de administración" class="figure-img">
+          <figcaption><strong>Panel Central (/admin):</strong> métricas operativas, accesos rápidos y menú lateral ordenado.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/27_admin_modelos_word_pdf.png" alt="Generador de los 5 modelos editables Word y PDF" class="figure-img">
+          <figcaption><strong>5 Modelos Editables (/admin/legajos):</strong> edición de campos y exportación inmediata a Word (.docx) o PDF.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/10_admin_contratos.png" alt="Listado y gestión de contratos" class="figure-img">
+          <figcaption><strong>Contratos (/admin/contratos):</strong> gestión de alquileres, comisiones personalizadas y renovaciones.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/17_admin_resumen_cliente_360.png" alt="Resumen 360 del cliente" class="figure-img">
+          <figcaption><strong>Resumen Cliente 360°:</strong> historial unificado de propiedades, contratos, pagos y documentos.</figcaption>
+        </figure>
+      </div>
+
+      <details class="drawer">
+        <summary>Galería Admin: Legajos, Señas, Cierre de Contrato, Aprobaciones y Propiedades (5 capturas)</summary>
+        <div class="drawer-body">
+          <div class="media-grid-2">
+            <figure class="doc-figure">
+              <img src="screenshots/26_admin_legajos_documentos.png" alt="Carpetas de legajos digitales" class="figure-img">
+              <figcaption><strong>Legajos Digitales:</strong> documentación ordenada por alquiler o venta.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/36_admin_legajos_reservas_sena.png" alt="Reservas y señas registradas" class="figure-img">
+              <figcaption><strong>Reservas y Señas:</strong> registro para descontar luego al cobrar el ingreso.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/28_admin_cierre_contrato_llaves.png" alt="Cierre de contrato y recibo de llaves" class="figure-img">
+              <figcaption><strong>Cierre Integral:</strong> genera Recibo de Llaves, Liberación y avisa al propietario por email.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/31b_admin_aprobacion_cambios_diff.png" alt="Comparación Antes y Después para aprobar cambios" class="figure-img">
+              <figcaption><strong>Aprobar Cambios:</strong> revisión visual <em>Antes &rarr; Después</em> antes de publicar.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/14_admin_catalogo_propiedades.png" alt="Catálogo administrativo de propiedades" class="figure-img">
+              <figcaption><strong>Catálogo Admin (/admin/propiedades):</strong> carga rápida, legajo y contador de vistas.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+
+      <details class="drawer">
+        <summary>Galería Admin: Indexación IPC, Firma Biométrica, Seguros, Legales, Tickets y CRM (9 capturas)</summary>
+        <div class="drawer-body">
+          <div class="media-grid-2">
+            <figure class="doc-figure">
+              <img src="screenshots/19_admin_indexacion_icl_ipc.png" alt="Actualización por IPC o ICL" class="figure-img">
+              <figcaption><strong>Indexación IPC/ICL:</strong> cálculo transparente de aumentos.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/09_validacion_biometrica.png" alt="Validación biométrica de identidad" class="figure-img">
+              <figcaption><strong>Validación Biométrica:</strong> control de DNI y selfie antes de firmar.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/21_firma_certificado_digital.png" alt="Certificado de firma digital" class="figure-img">
+              <figcaption><strong>Certificado Digital:</strong> constancia con OTP, fecha y hash de respaldo.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/23_admin_seguros_incendio.png" alt="Control de seguros de incendio" class="figure-img">
+              <figcaption><strong>Seguros de Incendio (/admin/seguros):</strong> pólizas endosadas y vencimientos.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/24_admin_legales_mora.png" alt="Alertas de mora en Legales" class="figure-img">
+              <figcaption><strong>Alertas de Mora (+2 meses):</strong> detección automática con pase siempre manual.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/34_admin_legales_caso_activo.png" alt="Gestión de caso legal activo" class="figure-img">
+              <figcaption><strong>Caso en Legales (/admin/legales):</strong> seguimiento jurídico paso a paso.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/11_admin_mantenimiento_tickets.png" alt="Tablero de mantenimiento y tickets" class="figure-img">
+              <figcaption><strong>Mantenimiento (/admin/mantenimiento):</strong> reclamos, presupuestos y proveedores.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/12_admin_crm_kanban.png" alt="Tablero CRM Kanban" class="figure-img">
+              <figcaption><strong>CRM Kanban (/admin/crm):</strong> consultas web ordenadas por etapa.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/13_admin_solicitudes_scoring.png" alt="Postulaciones y garantías de alquiler" class="figure-img">
+              <figcaption><strong>Postulaciones (/admin/solicitudes):</strong> evaluación de garantes e ingresos.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- 05 -->
+    <section id="finanzas" class="chapter" data-audience="admin">
+      <h2><span class="sec-num">05</span> Finanzas, Caja, Liquidaciones y AFIP / Libro IVA</h2>
+      <p class="section-lead">Circuito financiero completo en pesos y dólares con recibos PDF oficiales, puente directo a liquidaciones y facturación electrónica conectada a AFIP (ARCA).</p>
+
       <ul>
-        <li><strong>Roles internos en <code>/admin/usuarios</code>:</strong> además de <em>Administrador</em>, podés crear cuentas con rol <strong>Cobranzas / Administración</strong> (opera caja y cobros), <strong>Mantenimiento</strong> (atiende arreglos y proveedores) o <strong>Contable (Solo lectura)</strong> (consulta movimientos y descarga reportes sin modificar nada).</li>
-        <li><strong>Cómo cambiar de cuenta rápido:</strong> tocá el botón <strong>"Cerrar sesión"</strong> (barra superior derecha, pie del menú izquierdo o menú celular) para cerrar limpio e ir a <code>/login</code>.</li>
-        <li><strong>Pruebas en simultáneo:</strong> si querés mantener abierto el Admin en una pestaña y probar el Portal de Inquilino en otra sin cerrar sesión, abrí una <strong>ventana de incógnito</strong> para la sesión del cliente.</li>
+        <li><strong>Caja Operativa (<code>/admin/caja</code>):</strong> cobro multi-concepto (alquiler, expensas, sellado, informes), descuento automático de Seña al ingreso y botón directo para pre-cargar la liquidación al propietario.</li>
+        <li><strong>Liquidaciones (<code>/admin/liquidaciones</code>) y Cuenta Corriente:</strong> cálculo neto según la comisión del contrato, emisión individual o en lote y Estados de Cuenta en PDF A4 listos para imprimir.</li>
+        <li><strong>AFIP Homologación en vivo (<code>/admin/facturacion</code>):</strong> certificado digital cargado y autorizado contra los servidores reales de AFIP/ARCA en entorno de homologación (<code>isMock: false</code>) antes de pasar a factura productiva final.</li>
+        <li><strong>Libro de IVA Ventas (<code>/admin/libro-iva</code>):</strong> vista equivalente a Gexion con sello <code>✔ ARCA</code>, número de CAE, columnas por alícuota (<code>21%</code>, <code>10,5%</code>, <code>27%</code>, <code>No Gravado</code>, <code>Exento</code>), totales al pie y descarga CSV/Excel.</li>
       </ul>
-    </div>
 
-    <div class="page-break"></div>
-
-    <!-- Section 3: General Admin Dashboard -->
-    <h2 id="sec-3"><span class="sec-num">03</span> Panel Central, Menú Organizado, "+ Nuevo" y Resumen 360°</h2>
-    <p class="section-meta">Rutas en el sistema: <code>/admin</code> · <code>/admin/clientes/resumen</code></p>
-    <p>El menú lateral del Administrador está ordenado con <strong>Dashboard</strong> fijo arriba y <strong>5 submenús desplegables</strong> (<em>Alquileres &amp; Contratos</em>, <em>Finanzas &amp; Caja</em>, <em>Propiedades &amp; Clientes</em>, <em>Comercial &amp; Visitas</em> y <em>Mantenimiento &amp; Gestión</em>) con contadores de tareas pendientes y botón <strong>Expandir todo</strong>, manteniendo el logo encajado en la barra superior:</p>
-
-    <div class="feature-grid">
-      <div class="feature-card">
-        <span class="card-kicker">Barra de Herramientas</span>
-        <h3>Dólar en vivo, buscador Ctrl+K y Modo Oscuro</h3>
-        <p>Arriba ves la cotización del dólar, el buscador instantáneo <strong>Ctrl+K</strong> para saltar a cualquier inmueble o cliente y el ícono de luna para alternar Modo Oscuro.</p>
+      <div class="media-grid-2">
+        <figure class="doc-figure">
+          <img src="screenshots/05_admin_caja_principal.png" alt="Caja principal con movimientos" class="figure-img">
+          <figcaption><strong>Caja Operativa (/admin/caja):</strong> apertura, movimientos del día, recibos y cierre.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/15_admin_liquidaciones.png" alt="Panel de liquidaciones a propietarios" class="figure-img">
+          <figcaption><strong>Liquidaciones (/admin/liquidaciones):</strong> cálculo neto y emisión en lote.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/22_admin_libro_iva_gexion.png" alt="Libro de IVA Ventas formato Gexion" class="figure-img">
+          <figcaption><strong>Libro de IVA Ventas (/admin/libro-iva):</strong> columnas discriminadas, CAE y exportación CSV.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/16_admin_facturacion.png" alt="Módulo de facturación electrónica AFIP" class="figure-img">
+          <figcaption><strong>Facturación AFIP (/admin/facturacion):</strong> estado de servidores ARCA en vivo y comprobantes emitidos.</figcaption>
+        </figure>
       </div>
-      <div class="feature-card">
-        <span class="card-kicker">Atajo Operativo</span>
-        <h3>Menú rápido "+ Nuevo"</h3>
-        <p>Con un único signo <code>+</code> claro, te lleva directo a cobro de alquiler, facturas, concepto a cliente, movimiento de caja, nueva propiedad, cliente o contrato.</p>
-      </div>
-      <div class="feature-card">
-        <span class="card-kicker">Ficha Integral</span>
-        <h3>Resumen Cliente 360°</h3>
-        <p>En <code>/admin/clientes/resumen</code> buscás una persona por nombre, DNI o dirección y ves todo junto: saldo vencido, proyección a fin de mes, cupones y movimientos.</p>
-      </div>
-      <div class="feature-card">
-        <span class="card-kicker">Control Directivo</span>
-        <h3>Reporte Mensual PDF y Auditoría</h3>
-        <p>En <code>/admin/reportes</code> descargás el <strong>Reporte Ejecutivo Mensual (PDF)</strong> y en <code>/admin/auditoria</code> consultás quién realizó cada operación importante.</p>
-      </div>
-    </div>
 
-    <figure class="doc-figure">
-      <img class="figure-img" src="screenshots/00_admin_dashboard_general.png" alt="Panel de Administración Central Trebond con submenús colapsables, logo alineado y botón + Nuevo">
-      <figcaption><strong>Figura 3.1</strong> — Panel principal (<code>/admin</code>) con logo alineado en la barra superior, menú lateral organizado en 5 submenús desplegables y acceso único <em>"+ Nuevo"</em>.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/17_admin_resumen_cliente_360.png" alt="Resumen Cliente 360 grados con métricas de saldo y cuenta corriente">
-      <figcaption><strong>Figura 3.2</strong> — Resumen Cliente 360° (<code>/admin/clientes/resumen</code>) mostrando el perfil del cliente, saldo al día, proyección de cierre y tablas de comprobantes y cobros.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 4: Cash Register & Multi-Concept Rent Collection -->
-    <h2 id="sec-4"><span class="sec-num">04</span> Caja Diaria, Cajas Operativas y Cobro de Alquiler</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/caja</code></p>
-    <p>Se renovaron tanto la pantalla de Caja como la ventana de <strong>Cobrar Alquiler</strong> a partir de sus sugerencias:</p>
-
-    <h3>A. Cajas Operativas guardadas en el sistema</h3>
-    <p>Arriba en <code>/admin/caja</code> encontrás el selector <strong>Caja Operativa</strong> (por ejemplo <em>Caja 1 [Mi caja]</em>) junto al botón <strong>Administrar Cajas</strong>. Desde allí creás nuevas cajas, editás nombres o desactivás cajas sin uso: todo queda guardado permanentemente.</p>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/05_admin_caja_principal.png" alt="Pantalla principal de Caja y Bancos con Cajas Operativas y nuevo menú Finanzas expandido">
-      <figcaption><strong>Figura 4.1</strong> — Pantalla de Caja (<code>/admin/caja</code>) con selector de Cajas Operativas, botón <em>Administrar Cajas</em>, <em>Cierre de Caja</em>, <em>Cobrar Alquiler</em> y resumen diario.</figcaption>
-    </figure>
-
-    <h3>B. Mejoras en la ventana "Cobrar Alquiler"</h3>
-    <ul>
-      <li><strong>Mes y Año arriba de todo (Sección 1):</strong> elegís primero el período a cobrar (por ejemplo octubre, noviembre o enero) antes de pasar al desglose de importes.</li>
-      <li><strong>Precarga automática desde Cuenta Corriente:</strong> cualquier arreglo a favor o gasto pendiente cargado en Cuenta Corriente para ese mes aparece ya tildado con la marca <code>DESDE CTA. CTE.</code>.</li>
-      <li><strong>Comisión personalizada aplicada al instante:</strong> los <em>Gastos administrativos (%)</em> toman automáticamente el porcentaje pactado en ese contrato (o el global de la agencia).</li>
-      <li><strong>Conceptos manuales claros:</strong> al tocar <strong>"+ Agregar Concepto"</strong> escribís el título real (ej. <em>"Bonificación pintura"</em>) y alternás con el botón entre <code>+ Cargo</code> o <code>− A favor</code> sin escribir signos menos.</li>
-      <li><strong>Paso directo al Cierre de Caja:</strong> al confirmar el cobro, la misma ventana ofrece ir directo a realizar el arqueo y <strong>Cierre de Caja</strong>.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/18_admin_cobrar_alquiler_modal.png" alt="Modal de Cobro de Alquiler Multi-Concepto">
-      <figcaption><strong>Figura 4.2</strong> — Ventana <em>Cobrar Alquiler</em> con retenciones, avisos automáticos, porcentaje administrativo del contrato y concepto adicional con botón <em>+ Cargo / − A favor</em>.</figcaption>
-    </figure>
-
-    <div class="callout callout-mint">
-      <div class="callout-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-        Descuento automático de Seña / Reserva al cobrar el ingreso
-      </div>
-      Si el inquilino dejó una <strong>Seña o Reserva</strong> en <code>/admin/legajos</code> vinculada a esa propiedad o contrato, al abrir <strong>Cobrar Alquiler</strong> aparece automáticamente un cartel verde con el detalle del ingreso: <code>Alquiler + Honorarios + Sellado + Informes − Seña</code>. Tocando el botón <strong>"Aplicar Liquidación Ingreso (-Seña)"</strong> se cargan todos los ítems, se descuenta la seña y la reserva queda marcada como <em>Descontada al ingreso</em> para no aplicarla dos veces.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/29_admin_cobro_descuento_sena.png" alt="Cobrar Alquiler detectando seña activa y aplicando descuento automático al ingreso">
-      <figcaption><strong>Figura 4.3</strong> — Detección automática de seña activa dentro de <em>Cobrar Alquiler</em> con un clic para descontarla del total inicial de ingreso.</figcaption>
-    </figure>
-
-    <h3>C. Cierre de Caja y conteo físico de billetes</h3>
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">1</span> Balance Teórico + Arqueo por Billetes (ARS y U$S)</div>
-      Al tocar <strong>"Cierre de Caja"</strong> ves el balance exacto (<code>Saldo Inicial + Ingresos − Egresos = Saldo Teórico</code>) y podés alternar arriba entre <strong>Pesos ($ ARS)</strong> y <strong>Dólares (U$S)</strong>. Ingresás cuántos billetes reales tenés de cada denominación y el sistema calcula si la caja está cuadrada.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/05_admin_caja_cierre_modal.png" alt="Modal de Cierre de Caja y Arqueo por Billetes con selector ARS/USD">
-      <figcaption><strong>Figura 4.4</strong> — Ventana de Cierre de Caja (<code>/admin/caja</code>) con selector limpio ARS/USD y planilla de conteo físico comparada contra el saldo teórico.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 5: Checking Accounts -->
-    <h2 id="sec-5"><span class="sec-num">05</span> Cuentas Corrientes, Conceptos a Favor/Cargo y PDF</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/cuenta-corriente</code></p>
-    <p>Acá consultás la cuenta completa de cualquier <strong>Inquilino</strong> o <strong>Propietario</strong> y cargás movimientos puntuales para el mes que necesites:</p>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">1</span> Acceso directo "+ Nuevo &rarr; Concepto a cliente"</div>
-      Cargás un movimiento desde cualquier pantalla usando <strong>+ Nuevo &rarr; Concepto a cliente</strong> (abre directamente el formulario listo) o haciendo clic en <strong>"+ Cargo Manual"</strong> en <code>/admin/cuenta-corriente</code>.
-    </div>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">2</span> Elegir entre "En contra / Cargo" o "A favor / Crédito (Descuento)"</div>
-      <ul>
-        <li><strong>En contra / Cargo (Débito):</strong> importes que el cliente debe abonar (expensa extraordinaria, reparación a su cargo o ajuste).</li>
-        <li><strong>A favor / Crédito (Descuento):</strong> importes a descontar o reconocer (por ejemplo una bonificación o arreglo adelantado por el inquilino).</li>
-      </ul>
-    </div>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">3</span> Fecha exacta (incluso futura) y mes de cobro</div>
-      Elegís la <strong>fecha real que corresponda</strong> (incluso de meses siguientes, sin corrimientos automáticos) y tildás <strong>"Pre-cargar en cobro"</strong> indicando mes y año para que aparezca automáticamente al cobrar ese alquiler. Si falta un campo obligatorio, muestra el aviso en rojo antes de guardar.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/06_admin_cuenta_corriente.png" alt="Ventana Registrar Concepto o Cargo Manual en Cuenta Corriente">
-      <figcaption><strong>Figura 5.1</strong> — Ventana rápida <em>"Concepto a cliente"</em>: permite elegir Inquilino o Propietario, En contra o A favor, fecha exacta y período de precarga.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/08_comprobante_pdf.png" alt="Comprobante PDF Estado de Cuenta Corriente Trebond">
-      <figcaption><strong>Figura 5.2</strong> — Comprobante oficial de Estado de Cuenta en PDF con membrete Trebond y descripciones claras listas para compartir por WhatsApp.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 6: Owner Settlements -->
-    <h2 id="sec-6"><span class="sec-num">06</span> Liquidaciones a Propietarios (Individual y en Lote)</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/liquidaciones</code></p>
-    <p>Calcula y emite la rendición mensual que Trebond transfiere al propietario de cada inmueble:</p>
-
-    <div class="callout">
-      <div class="callout-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
-        Liquidación al Dueño vs. Facturación AFIP (¿Cuál usar en cada caso?)
-      </div>
-      <strong>Liquidaciones de Propietarios</strong> es la cuenta interna para pagarle al dueño: <code>Alquiler cobrado − Honorarios de Trebond − Expensas/Gastos + Bonificaciones = Neto a transferir</code>.<br>
-      En cambio, <strong>Facturación AFIP</strong> (sección 11) se usa únicamente cuando necesitás emitir comprobantes fiscales con CAE (Factura A, B o C). Ambas pantallas incluyen arriba un acceso directo entre sí.
-    </div>
-
-    <ul>
-      <li><strong>Aplica la comisión pactada en el contrato:</strong> si el contrato tiene comisión personalizada (por ejemplo <code>8%</code> o <code>0%</code>), el formulario la toma solo con la leyenda <em>"Personalizada del contrato"</em>. Si no tiene excepción, aplica el porcentaje global.</li>
-      <li><strong>Puente directo Cobro al Inquilino &rarr; Pre-liquidación al Dueño:</strong> apenas asentás un alquiler en <strong>Cobrar Alquiler</strong> (<code>/admin/caja</code>), aparece el botón <strong>"Pre-liquidar a Propietario"</strong>; te abre <code>/admin/liquidaciones</code> con dueño, propiedad, período y monto bruto precargados para que revises honorarios/expensas y confirmes sin cargar datos dos veces.</li>
-      <li><strong>Emisión en Lote:</strong> con <strong>"Emisión en Lote"</strong> generás juntas las liquidaciones de varios contratos del mes respetando automáticamente el porcentaje de cada contrato.</li>
-      <li><strong>Privacidad frente al inquilino:</strong> el inquilino nunca ve la liquidación ni los honorarios acordados con el dueño; solo accede a su recibo de alquiler.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/15_admin_liquidaciones.png" alt="Tablero de Liquidaciones a Propietarios con banner informativo y nuevo sidebar">
-      <figcaption><strong>Figura 6.1</strong> — Tablero de Liquidaciones (<code>/admin/liquidaciones</code>) con el aviso superior que enlaza a Facturación AFIP, filtros por fecha, métricas y acceso a <em>Emisión en Lote</em>.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/15b_admin_liquidacion_comision_modal.png" alt="Modal Emitir Liquidación aplicando comisión personalizada del contrato">
-      <figcaption><strong>Figura 6.2</strong> — Al elegir el contrato, el modal detecta si tiene comisión personalizada (ej. <em>8% — Personalizada del contrato</em>) y calcula el neto automáticamente.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/33_admin_preliquidacion_puente_modal.png" alt="Modal Emitir Liquidación precargado automáticamente desde el puente de Cobrar Alquiler">
-      <figcaption><strong>Figura 6.3</strong> — Puente directo desde <em>Cobrar Alquiler</em>: el modal de liquidación se abre con el propietario, inmueble, mes, año y canon bruto ya completos para revisar y aprobar.</figcaption>
-    </figure>
-
-    <!-- Section 7: Property-Owner Linking -->
-    <h2 id="sec-7"><span class="sec-num">07</span> Propiedades (Fotos, Mapa, Venta/Alquiler y Dueños)</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/propiedades</code></p>
-    <p>Administrás todo el catálogo de unidades de la inmobiliaria (tanto <strong>Alquiler</strong> en ARS/USD como <strong>Venta</strong> en USD):</p>
-
-    <ul>
-      <li><strong>Subir, cambiar o borrar fotos (sincronizado con Web y Mapa):</strong> entrá a <code>/admin/propiedades</code> y tocá <strong>"Editar"</strong> en la unidad (o al crearla desde <strong>"+ Agregar Propiedad"</strong>). Todo cambio en las fotos impacta al instante en la web pública, el mapa interactivo y los portales.</li>
-      <li><strong>Vincular Propietario Titular:</strong> si un inmueble aún no tiene dueño asignado, podés vincular un cliente existente o crear uno nuevo en la misma ventana, tanto en alquiler como en venta.</li>
-      <li><strong>Autorizaciones de Comercialización:</strong> dentro del detalle de cada unidad (<code>/admin/propiedades/[id]</code>) registrás la autorización firmada por el propietario con su vigencia.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/07_admin_propiedades_vincular.png" alt="Vincular Propiedad a Propietario Titular">
-      <figcaption><strong>Figura 7.1</strong> — Ventana guiada para asignar una propiedad a su propietario existente o dar de alta uno nuevo en el acto.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/14_admin_catalogo_propiedades.png" alt="Catálogo Maestro de Propiedades en Admin">
-      <figcaption><strong>Figura 7.2</strong> — Inventario de Propiedades (<code>/admin/propiedades</code>) con propietario vinculado, estado de disponibilidad, sincronización de portales y accesos a Contrato y Editar.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/39_admin_propiedades_boton_legajo_vistas.png" alt="Listado actual de Propiedades mostrando contador de vistas y botón directo Legajo en cada unidad">
-      <figcaption><strong>Figura 7.3</strong> — Cada unidad muestra su contador real de <em>vistas</em> y el botón directo <strong>"Legajo"</strong> para abrir al instante su carpeta de documentos y autorizaciones.</figcaption>
-    </figure>
-
-    <h3>A. Cambios pedidos por el Propietario con aprobación previa de Trebond</h3>
-    <p class="section-meta">Rutas en el sistema: <code>/dashboard/owner/propiedades</code> (Dueño) &rarr; <code>/admin/property-approvals</code> (Trebond)</p>
-    <p>Si un propietario quiere ajustar el precio, subir fotos nuevas o cambiar la descripción de su propiedad ya publicada, toca <strong>"Modificar Publicación"</strong> desde su portal. El aviso en la web pública <strong>no cambia automáticamente</strong>: ingresa a <strong>Aprobaciones de Deptos</strong> con un comparador claro <em>Antes &rarr; Después</em> para que Trebond decida <strong>Aprobar</strong> o <strong>Rechazar</strong>.</p>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/31_owner_modificar_publicacion_modal.png" alt="Ventana Modificar Publicación en Portal del Propietario con aviso de revisión previa">
-      <figcaption><strong>Figura 7.4</strong> — Ventana <em>Modificar Publicación</em> en el Portal del Propietario avisando que todo cambio queda pendiente de aprobación de Trebond sin ocultar el aviso vigente.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/31b_admin_aprobacion_cambios_diff.png" alt="Bandeja Aprobaciones de Deptos mostrando edición pendiente con comparador Antes vs Después">
-      <figcaption><strong>Figura 7.5</strong> — Bandeja de <em>Aprobaciones de Deptos</em> (<code>/admin/property-approvals</code>) mostrando el detalle exacto del cambio propuesto antes de impactar en la web.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 7B: Legajos, 5 Modelos Editables y Señas -->
-    <h2 id="sec-7b"><span class="sec-num">07B</span> Carpeta de Legajos, 5 Modelos Editables (Word/PDF) y Reservas</h2>
-    <p class="section-meta">Rutas en el sistema: <code>/admin/legajos</code> · <code>/admin/config-agencia</code></p>
-    <p>Centraliza en un solo lugar toda la documentación de cada propiedad (tanto de <strong>Alquiler</strong> como de <strong>Venta</strong>), los 5 modelos oficiales listos para editar e imprimir, y las reservas con seña:</p>
-
-    <div class="feature-grid">
-      <div class="feature-card">
-        <span class="card-kicker">Solapa 1</span>
-        <h3>Legajos por Propiedad</h3>
-        <p>Reúne automáticamente escrituras, informes de dominio/inhibición, garantías, contratos firmados, actas de check-in, recibos de llaves, liberaciones y autorizaciones de venta, filtrables por inmueble u operación.</p>
-      </div>
-      <div class="feature-card">
-        <span class="card-kicker">Solapa 2 · Word y PDF</span>
-        <h3>Los 5 Modelos Oficiales Editables</h3>
-        <p>Elegís la propiedad o contrato para precargar datos y descargás en <strong>Word editable (<code>.docx</code>)</strong> o <strong><code>.pdf</code></strong>: <em>Contrato Locación 24m (IPC, 25 cláusulas)</em>, <em>Recibo de Seña</em>, <em>Recibo de Llaves</em>, <em>Liberación de Garantías</em> y <em>Autorización de Venta</em>.</p>
-      </div>
-    </div>
-
-    <div class="callout callout-mint">
-      <div class="callout-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
-        Membrete Trebond + Domicilio de oficina y Corredor configurables
-      </div>
-      Todos los documentos salen con el encabezado de <strong>Trebond Inmobiliaria</strong> y el correo oficial <code>administracion@trebond.com.ar</code>. En <code>/admin/config-agencia</code> (<em>"Datos Institucionales &amp; Corredor"</em>) podés guardar un domicilio de oficina, corredor y matrícula por defecto, y además editarlos puntualmente en cada modelo antes de generar el Word o PDF.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/26_admin_legajos_documentos.png" alt="Solapa Legajos por Propiedad filtrable por inmueble, alquiler o venta y tipo de documento">
-      <figcaption><strong>Figura 7B.1</strong> — Carpeta digital de <em>Legajos, Modelos y Reservas</em> (<code>/admin/legajos</code>) con filtros por propiedad, operación (Alquiler / Venta) y categoría documental.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/27_admin_modelos_word_pdf.png" alt="Generador de los 5 Modelos Oficiales editables en Word docx y PDF con domicilio y corredor editables">
-      <figcaption><strong>Figura 7B.2</strong> — Generador de los 5 modelos oficiales en Word (<code>.docx</code>) o <code>.pdf</code> con precarga desde propiedad/contrato y edición libre de oficina, corredor y cláusulas.</figcaption>
-    </figure>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">Solapa 3</span> Reservas y Señas (con devolución 100% o descuento al ingreso)</div>
-      Registrá las reservas recibidas vinculadas a una propiedad (generando su <em>Recibo de Seña</em>) y controlá el <strong>Saldo Neto al Ingreso</strong>. Si el postulante finalmente ingresa al contrato, la seña se descuenta con un clic en <em>Cobrar Alquiler</em>; si no se concreta, podés registrar la devolución o anulación.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/36_admin_legajos_reservas_sena.png" alt="Solapa Reservas y Señas en Legajos mostrando señas activas, saldo neto al ingreso y acciones">
-      <figcaption><strong>Figura 7B.3</strong> — Solapa <em>Reservas y Señas</em> (<code>/admin/legajos</code>) con conteo de señas activas, saldo pendiente al ingresar y estado de aplicación.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/37_admin_config_institucional_corredor.png" alt="Configuración Agencia con Datos Institucionales y Corredor para modelos legales">
-      <figcaption><strong>Figura 7B.4</strong> — Tarjeta <em>Datos Institucionales &amp; Corredor</em> en <code>/admin/config-agencia</code> para fijar por defecto nombre, email, domicilio de oficina, corredor y matrícula COCIR.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 7C: Complete Sales Workflow -->
-    <h2 id="sec-7c"><span class="sec-num">07C</span> Circuito Completo de Ventas (Paso a Paso "de Librito")</h2>
-    <p class="section-meta">Rutas en el sistema: <code>/dashboard/owner/autorizaciones</code> · <code>/admin/legajos</code> · <code>/admin/propiedades</code> · <code>/admin/crm</code></p>
-    <p>Para operar una <strong>Venta</strong> de punta a punta de forma ordenada y transparente frente al propietario vendedor:</p>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">1</span> Autorización de Venta + Alertas de Vencimiento</div>
-      Emití el modelo editable <strong>Autorización de Venta Exclusiva</strong> desde <code>/admin/legajos</code> (Solapa 2) en Word o PDF, y cargá su vigencia digital en el detalle del inmueble o en el Portal del Propietario (<code>/dashboard/owner/autorizaciones</code>). Cuando esté próxima a vencer, el sistema te avisa automáticamente y permite renovarla en 1 clic.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/32_owner_autorizaciones_venta_alquiler.png" alt="Pantalla de Autorizaciones de Alquiler y Venta con plazo en días y renovación automática">
-      <figcaption><strong>Figura 7C.1</strong> — Gestión de <em>Autorizaciones de Alquiler y Venta</em> con plazo de vigencia, renovación y firma digital.</figcaption>
-    </figure>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">2</span> Carpeta Documental de Venta (Escritura e Informes)</div>
-      En <code>/admin/legajos</code> (filtrando operación <em>Venta</em>) subís y guardás la escritura, plano, informe de dominio, informe de inhibición y cualquier comprobante previo para tener todo listo al recibir un comprador.
-    </div>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">3</span> Publicación en Web/Portales y Contador de Visitas en Vivo</div>
-      Cargás la unidad en USD en <code>/admin/propiedades</code> y la publicás en la web, mapa interactivo y portales. Desde <strong>Portafolio</strong> (<code>/dashboard/owner/propiedades</code>), el dueño ve exactamente <strong>cuántas visitas recibió su publicación</strong> y cómo evoluciona el interés comercial.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/30_owner_portafolio_contador_vistas.png" alt="Portal del Propietario mostrando tarjetas de propiedades con contador real de vistas y botón Modificar Publicación">
-      <figcaption><strong>Figura 7C.2</strong> — Vista del Propietario en <code>/dashboard/owner/propiedades</code>: muestra el contador real de <em>vistas</em> por unidad y el botón <em>Modificar Publicación</em> (moderado por Trebond).</figcaption>
-    </figure>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">4</span> Seguimiento de Consultas y Visitas en CRM</div>
-      Toda consulta de compradores ingresa al tablero <strong>CRM</strong> (<code>/admin/crm</code>) y se coordina con agenda de visitas en <code>/admin/turnos</code> hasta cerrar la seña/boleto.
-    </div>
-
-    <div class="page-break"></div>
-
-    <!-- Section 8: Contracts & Custom Commissions -->
-    <h2 id="sec-8"><span class="sec-num">08</span> Contratos, Comisiones Personalizadas, Check-in e IPC/ICL</h2>
-    <p class="section-meta">Rutas en el sistema: <code>/admin/contratos</code> · <code>/admin/indexacion</code></p>
-    <p>Desde <code>/admin/contratos</code> o desde <strong>+ Nuevo &rarr; Contrato</strong> gestionás todo el ciclo contractual:</p>
-
-    <h3>A. Comisión personalizada por contrato</h3>
-    <div class="callout callout-mint">
-      <div class="callout-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-        Porcentaje distinto según propietario o inquilino
-      </div>
-      Por defecto, todo contrato toma el porcentaje general configurado en <code>/admin/config-agencia</code> (10% propietario y 2% inquilino). En el bloque <strong>"Comisiones Personalizadas"</strong> al crear, editar o renovar podés:
-      <ul style="margin-bottom: 0;">
-        <li><strong>Dejar el campo vacío:</strong> hereda automáticamente el porcentaje global de agencia.</li>
-        <li><strong>Escribir un porcentaje puntual</strong> (ej. <code>8</code> propietario o <code>3,5</code> gastos adm. inquilino): aplica ese porcentaje exclusivo al cobrar y liquidar ese contrato.</li>
-        <li><strong>Escribir <code>0</code>:</strong> exime de comisión al propietario o de gastos administrativos al inquilino únicamente en ese contrato.</li>
-      </ul>
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/10b_admin_contrato_comisiones.png" alt="Configuración de Comisiones Personalizadas dentro del Contrato">
-      <figcaption><strong>Figura 8.1</strong> — Campos opcionales <em>"Comisión Propietario (%)"</em> y <em>"Gastos Adm. Inquilino (%)"</em> en la confección, edición o renovación de un contrato.</figcaption>
-    </figure>
-
-    <h3>B. Firma Presencial (con PDF), Firma Digital, Renovaciones y Check-in</h3>
-    <ul>
-      <li><strong>Confección Presencial o Digital:</strong> si firmaron en oficina, elegís <em>Firma Presencial</em> y podés adjuntar el PDF escaneado (hasta 10 MB) para que ambas partes lo descarguen desde su portal. Si elegís <em>Firma Digital</em>, se habilita la firma con OTP y biometría.</li>
-      <li><strong>Renovación rápida ("Renovar"):</strong> sobre cualquier contrato vigente iniciás la renovación con propietario, inmueble y comisiones ya precargadas.</li>
-      <li><strong>Actas de Check-in / Check-out (Inventario):</strong> documentan el estado del inmueble y llaves entregadas con fotos y descarga en PDF.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/10_admin_contratos.png" alt="Listado operativo de contratos en Trebond">
-      <figcaption><strong>Figura 8.2</strong> — Listado de Contratos (<code>/admin/contratos</code>) con avance temporal, fechas de indexación IPC/ICL, botón directo <em>"$ Cobrar"</em> y nuevo menú lateral.</figcaption>
-    </figure>
-
-    <h3>C. Ajuste por Inflación (ICL / IPC)</h3>
-    <p>En <code>/admin/indexacion</code> simulás y ejecutás aumentos locativos con la serie oficial histórica de <strong>IPC (INDEC)</strong> e <strong>ICL (BCRA)</strong>, actualizando el canon y notificando a las partes.</p>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/19_admin_indexacion_icl_ipc.png" alt="Módulo de Indexación IPC e ICL">
-      <figcaption><strong>Figura 8.3</strong> — Módulo de Indexación (<code>/admin/indexacion</code>) con explicación clara de las escalas oficiales IPC/ICL, valores vigentes y simulador histórico.</figcaption>
-    </figure>
-
-    <h3>D. Cierre Integral de Contrato, Recibo de Llaves y Aviso al Propietario</h3>
-    <p>Al terminar o rescindir una locación desde el detalle del contrato (<strong>"Cierre / Recibo de Llaves"</strong> en <code>/admin/contratos</code>) o desde <code>/admin/depositos</code>, una única ventana resuelve todo el cierre:</p>
-    <ul>
-      <li><strong>1. Recibo de Llaves e Inventario Saliente:</strong> registra fecha exacta de devolución, cantidad de juegos entregados, servicios pendientes (EPE/Gas/Agua), expensas y revisión final (archivado en el Legajo para bajar en Word o PDF).</li>
-      <li><strong>2. Liquidación de Depósito y Liberación de Garantías:</strong> si hay depósito custodiado podés devolverlo total o parcialmente (con retención y egreso en Caja); además emite automáticamente el acta de <em>Liberación de Garantías</em>.</li>
-      <li><strong>3. Mail automático al Propietario + Nueva Autorización:</strong> envía notificación y correo al dueño confirmando la recepción de llaves y avisándole claramente que <strong>desde esa fecha los servicios, impuestos y expensas vuelven a estar a su cargo</strong>, dejando opcionalmente lista una nueva autorización de alquiler o venta.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/28_admin_cierre_contrato_llaves.png" alt="Modal de Cierre Integral de Contrato con Recibo de Llaves, Depósito y Aviso al Propietario">
-      <figcaption><strong>Figura 8.4</strong> — Ventana <em>Cierre Integral de Contrato y Recibo de Llaves</em> con los 3 pasos integrados en una sola operación.</figcaption>
-    </figure>
-
-    <!-- Section 8B: Fire Insurance & Manual Legal Escalation -->
-    <h2 id="sec-8b"><span class="sec-num">08B</span> Seguros de Incendio y Mora (+2 Meses · Legales)</h2>
-    <p class="section-meta">Rutas en el sistema: <code>/admin/seguros</code> · <code>/admin/legales</code></p>
-
-    <h3>A. Seguros de Incendio endosados al Propietario</h3>
-    <p>Desde <code>/admin/seguros</code> controlás todas las pólizas de incendio exigidas por contrato con endoso a favor del propietario:</p>
-    <ul>
-      <li><strong>Detección automática de contratos sin póliza:</strong> arriba ves los contratos vigentes que todavía no tienen seguro cargado y un clic te abre el alta ya precargada con dirección, propietario e inquilino.</li>
-      <li><strong>Datos listos para la aseguradora:</strong> registrás compañía, N° de póliza, vigencia, suma asegurada (tasación), cuota mensual y confirmás el endoso al dueño.</li>
-      <li><strong>Envío por mail y exportación:</strong> podés bajar la nómina completa en Excel/CSV o enviarla directamente por correo a tu aseguradora, y mandar recordatorio al inquilino si está próxima a vencer.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/23_admin_seguros_incendio.png" alt="Tablero de Seguros de Incendio con contratos pendientes de póliza y exportación a aseguradora">
-      <figcaption><strong>Figura 8B.1</strong> — Control de Seguros de Incendio (<code>/admin/seguros</code>) con contratos activos pendientes, estado de endoso y exportación para la aseguradora.</figcaption>
-    </figure>
-
-    <h3>B. Mora (+2 Meses) con Aviso Automático y Activación Manual en Legales</h3>
-    <p>Tal como pidieron, el sistema revisa diariamente los pagos vencidos y te envía una <strong>notificación automática</strong> cuando un contrato acumula <strong>2 o más meses impagos</strong>, pero <strong>nunca pasa el caso a Legales por su cuenta</strong>: Sofía o Andrés evalúan la situación y activan el pase a Legales manualmente con el botón correspondiente (o mediante <em>"Notificar Mora (+2m)"</em>). Recién cuando ustedes lo activan:</p>
-    <ol>
-      <li>El caso queda registrado en la cartera de <code>/admin/legales</code> con su estado (<em>Intimación Pre-legal</em>, <em>En Legales</em>, <em>Plan de Pagos</em> o <em>Resuelto</em>) y los datos del estudio jurídico designado.</li>
-      <li>Al inquilino le aparece automáticamente en su portal (<code>/portal</code>) el <strong>cartel rojo de aviso legal</strong> con los meses adeudados y el contacto del estudio, que se oculta en cuanto pasan el caso a <em>Resuelto</em>.</li>
-    </ol>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/24_admin_legales_mora.png" alt="Módulo Legales y Mora con banner de activación manual y alertas de más de 2 meses">
-      <figcaption><strong>Figura 8B.2</strong> — Bandeja <code>/admin/legales</code> con aviso automático de mora (+2 meses) y activación siempre manual por parte de Trebond.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/34_admin_legales_caso_activo.png" alt="Cartera activa en Legales con estudio jurídico asignado, estado de mora y control de alerta en portal">
-      <figcaption><strong>Figura 8B.3</strong> — Seguimiento del caso activo en Legales con deuda estimada, estudio jurídico, estado procesal y estado del cartel en el portal del inquilino.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/35_portal_inquilino_cartel_rojo_legales.png" alt="Portal del Inquilino mostrando cartel rojo destacado cuando el contrato fue derivado a Legales">
-      <figcaption><strong>Figura 8B.4</strong> — Cartel rojo que ve el inquilino en <code>/portal</code> una vez que ustedes activan el pase a Legales, con el acceso directo a <em>Regularizar Pagos</em>.</figcaption>
-    </figure>
-
-    <!-- Section 9: Tenant Applications & Scoring -->
-    <h2 id="sec-9"><span class="sec-num">09</span> Postulaciones, Documentación y Aprobación</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/solicitudes</code></p>
-    <p>Mesa de entrada digital para evaluar interesados en alquilar una propiedad:</p>
-    <ul>
-      <li><strong>Múltiples archivos por postulante:</strong> suben DNI frente/dorso, recibos de sueldo y garantías desde un único legajo.</li>
-      <li><strong>Vista previa directa y aprobación en un paso:</strong> abrís cada PDF o imagen sin descargarlo, configurás método de firma y depósito al presionar <strong>Aprobar Solicitud</strong>, y el sistema te lleva directo a <code>/admin/contratos</code> para cerrar el contrato.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/13_admin_solicitudes_scoring.png" alt="Solicitudes de Alquiler con botones Aprobar Solicitud y Rechazar alineados en una línea">
-      <figcaption><strong>Figura 9.1</strong> — Solicitudes de Alquiler (<code>/admin/solicitudes</code>): legajo documental con vista previa y botones corregidos <em>"Aprobar Solicitud"</em> y <em>"Rechazar"</em> en una sola línea.</figcaption>
-    </figure>
-
-    <!-- Section 10: Maintenance & Providers -->
-    <h2 id="sec-10"><span class="sec-num">10</span> Mantenimiento, Proveedores y Servicios Mensuales</h2>
-    <p class="section-meta">Rutas en el sistema: <code>/admin/mantenimiento</code> · <code>/admin/proveedores</code> · <code>/admin/servicios-inquilinos</code></p>
-    <p>Centraliza los reclamos de arreglos y el control mensual de boletas (TGI, Aguas, API, luz, gas y expensas):</p>
-    <ol>
-      <li><strong>El inquilino carga el reclamo</strong> con descripción y fotos desde su celular.</li>
-      <li><strong>Asignás un gremio o proveedor</strong> desde el directorio (<code>/admin/proveedores</code>) cargando presupuesto estimado en ARS o USD.</li>
-      <li><strong>Al resolver el ticket,</strong> podés imputar automáticamente el costo final en la cuenta correspondiente.</li>
-    </ol>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/11_admin_mantenimiento_tickets.png" alt="Tablero de Tickets de Mantenimiento por columnas">
-      <figcaption><strong>Figura 10.1</strong> — Tablero de Incidentes (<code>/admin/mantenimiento</code>) con columnas Abiertos, En Progreso y Resueltos, proveedor asignado y costos estimados/finales.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 11: AFIP Invoicing -->
-    <h2 id="sec-11"><span class="sec-num">11</span> Facturación Electrónica ARCA / AFIP (CAE y QR)</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/facturacion</code></p>
-    <p>Conecta con AFIP para emitir facturas A, B y C oficiales con número de CAE y código QR descargables en PDF:</p>
-
-    <div class="feature-grid">
-      <div class="feature-card">
-        <span class="card-kicker">Opción 1</span>
-        <h3>Asociar a Pago Validado</h3>
-        <p>Toma automáticamente los datos de un cobro ya registrado en <strong>Caja</strong> o aprobado en <strong>Gestión de Pagos</strong> para emitir la factura fiscal oficial sin recargar importes.</p>
-      </div>
-      <div class="feature-card">
-        <span class="card-kicker">Opción 2</span>
-        <h3>Emisión Manual Directa</h3>
-        <p>Emite una factura puntual ingresando vos la condición fiscal del receptor (<em>Monotributista, Consumidor Final, Responsable Inscripto</em>), DNI o CUIT y monto.</p>
-      </div>
-    </div>
-
-    <div class="callout callout-warn">
-      <div class="callout-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
-        ¿Qué son los archivos .crt y .key en Configuración AFIP?
-      </div>
-      Son las <strong>credenciales digitales que genera AFIP/ARCA</strong> cuando habilitás el Web Service de Facturación Electrónica para tu CUIT (la llave privada <code>.key</code> y el certificado firmado <code>.crt</code>). Al cargarlos junto con tu Punto de Venta habilitado en producción, cada factura A, B o C se autoriza con CAE definitivo válido ante AFIP.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/16_admin_facturacion.png" alt="Módulo Facturación AFIP con cartel explicativo y tabla de comprobantes">
-      <figcaption><strong>Figura 11.1</strong> — Módulo Facturación AFIP (<code>/admin/facturacion</code>) con estado de conexión, filtros A/B/C, aviso que enlaza a Liquidaciones y comprobantes emitidos.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/20_admin_facturacion_modal.png" alt="Ventana Emitir Factura Electrónica AFIP">
-      <figcaption><strong>Figura 11.2</strong> — Elección entre Asociar a Pago Validado o Emisión Manual Directa para comprobantes Factura A, B o C.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/38_admin_facturacion_acceso_libro_iva.png" alt="Pantalla Facturación mostrando el bloque Reporte Contable Mensual con acceso directo al Libro de IVA Ventas completo">
-      <figcaption><strong>Figura 11.3</strong> — Desde la misma pantalla de <em>Facturación</em> podés exportar el mes o abrir con un clic <strong>"Ver Libro Completo &rarr;"</strong> (<code>/admin/libro-iva</code>).</figcaption>
-    </figure>
-
-    <h3>A. Libro de IVA Ventas completo (formato Gexion)</h3>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/libro-iva</code></p>
-    <p>Replicamos exactamente la estructura y columnas de su sistema anterior para trabajar cómodos con su estudio contable:</p>
-    <ul>
-      <li><strong>Filtros superiores:</strong> por rango de <em>Fecha de autorización</em>, <em>Punto de venta</em>, <em>Condición IVA</em> y estado electrónico autorizado.</li>
-      <li><strong>Sello ARCA + CAE y columnas por alícuota:</strong> muestra comprobante, badge <code>✔ ARCA</code>, CAE, cliente con CUIT/condición IVA, <strong>Gravado/IVA 21%</strong>, <strong>10,5%</strong>, <strong>27%</strong>, <strong>No Gravado</strong>, <strong>Exento</strong>, <strong>Percepción IVA</strong> y Total.</li>
-      <li><strong>Totales finales y descarga:</strong> al pie muestra las dos tablas resumen (Gravados + Exentos por un lado e IVAs por alícuota por el otro) y el botón para descargar en CSV/Excel con separador <code>;</code>.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/22_admin_libro_iva_gexion.png" alt="Libro de IVA Ventas formato Gexion con sello ARCA, columnas por alícuota y doble tabla de totales">
-      <figcaption><strong>Figura 11.4</strong> — Libro de IVA Ventas (<code>/admin/libro-iva</code>) con diseño replicado de Gexion, badges <em>✔ ARCA</em> y totales discriminados al pie.</figcaption>
-    </figure>
-
-    <!-- Section 12: Security Deposits -->
-    <h2 id="sec-12"><span class="sec-num">12</span> Depósitos en Garantía (ARS y USD)</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/depositos</code></p>
-    <p>Lleva el control seguro de los depósitos recibidos al iniciar cada contrato (en Pesos o en Dólares billete con registro opcional de serie) y permite documentar la restitución total o parcial al finalizar la locación.</p>
-
-    <!-- Section 13: CRM -->
-    <h2 id="sec-13"><span class="sec-num">13</span> Seguimiento Comercial de Clientes (CRM)</h2>
-    <p class="section-meta">Rutas en el sistema: <code>/admin/crm</code> · <code>/admin/crm/analytics</code></p>
-    <p>Tablero visual por columnas para seguir cada consulta desde que ingresa por la web, WhatsApp o portales hasta la visita y cierre, sin perder ningún interesado:</p>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/12_admin_crm_kanban.png" alt="Tablero CRM Kanban con filtros por origen e interés">
-      <figcaption><strong>Figura 13.1</strong> — Pipeline de Leads CRM (<code>/admin/crm</code>) organizado por etapa comercial, filtros por origen (Web, WhatsApp, ZonaProp) e interés.</figcaption>
-    </figure>
-
-    <!-- Section 14: Portales -->
-    <h2 id="sec-14"><span class="sec-num">14</span> Publicación en Portales (ZonaProp y Argenprop)</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/admin/propiedades</code></p>
-    <p>Desde el catálogo de propiedades activás o sincronizás la publicación hacia portales externos sin duplicar la carga de fotos, valores ni descripciones.</p>
-
-    <div class="page-break"></div>
-
-    <!-- Section 15: Biometric Digital Signature & OTP UX -->
-    <h2 id="sec-15"><span class="sec-num">15</span> Firma Digital Segura con Código OTP y Biometría (SafeSign)</h2>
-    <p class="section-meta">Ruta en el sistema: <code>/portal/contratos</code></p>
-    <p>Permite que tanto el <strong>Inquilino</strong> como el <strong>Propietario</strong> firmen el contrato en 4 pasos guiados desde el celular o la computadora con respaldo legal y certificado criptográfico:</p>
-
-    <div class="callout callout-warn">
-      <div class="callout-title">
-        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
-        Tres reglas clave para firmar con código OTP sin trabas
-      </div>
-      <ol style="margin-bottom: 0;">
-        <li><strong>Cada parte firma con su propia cuenta (nunca como Administrador):</strong> si abrís el enlace de firma conectado como Administrador, se muestra un <strong>aviso amarillo</strong> y se bloquean los botones de OTP para no emitir códigos a otra casilla por error. Para probar o firmar, iniciá sesión como el inquilino o propietario de ese contrato.</li>
-        <li><strong>Código OTP por correo real + respaldo instantáneo en la app:</strong> al solicitar el OTP, el código de 6 dígitos sale en vivo desde <code>administracion@trebond.com.ar</code> hacia la casilla del firmante. Si demora o entra en spam, siempre queda disponible como respaldo inmediato tocando <strong>"Obtener de Notificación"</strong> o desde la campanita arriba a la derecha.</li>
-        <li><strong>Contrato ya firmado = acceso directo al Certificado:</strong> una vez completada la firma, al volver a entrar al contrato el usuario ve directamente el <strong>Detalle y Certificado de Contrato</strong> listo para descargar en PDF.</li>
-      </ol>
-    </div>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">Paso 1</span> Lectura de términos y PDF adjunto</div>
-      El firmante revisa los datos del contrato, abre el PDF si la inmobiliaria adjuntó uno y marca la aceptación para continuar.
-    </div>
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">Paso 2</span> Código de verificación de 6 dígitos (OTP)</div>
-      Presiona <strong>"Solicitar Código OTP"</strong> e ingresa el código de 6 dígitos enviado a su correo electrónico desde <code>administracion@trebond.com.ar</code> (con respaldo instantáneo desde <strong>"Obtener de Notificación"</strong> o la campanita de la app).
-    </div>
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">Paso 3</span> Selfie en vivo + Foto del frente del DNI</div>
-      Saca o sube una selfie con buena iluminación (el sistema advierte si la cámara se ve en negro o tapada) y la foto nítida del frente del DNI.
-    </div>
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">Paso 4</span> Certificado Digital Trebond SafeSign</div>
-      Al aprobarse la validación facial, queda emitido el <strong>Certificado Digital</strong> con sello SHA-256 registrando por separado la firma de Inquilino y Propietario.
-    </div>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/09_validacion_biometrica.png" alt="Paso 3 Validación Biométrica Selfie y DNI">
-      <figcaption><strong>Figura 15.1</strong> — Paso 3 de la firma digital con soporte para cámara web, cámara de celular o subida de archivo.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/21_firma_certificado_digital.png" alt="Detalle y Certificado de Contrato Digital SafeSign">
-      <figcaption><strong>Figura 15.2</strong> — Vista directa del contrato firmado con estado por parte, hash SHA-256 y botón <em>"Imprimir / Guardar PDF"</em>.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 16: Client Portals & Cross Verification -->
-    <h2 id="sec-16"><span class="sec-num">16</span> Portal del Inquilino y Portal del Propietario (100% Datos Reales)</h2>
-    <p class="section-meta">Rutas en el sistema: <code>/portal</code> · <code>/dashboard/owner</code></p>
-    <p>Se eliminaron todos los números ficticios de las tarjetas iniciales. Toda cifra que ven tus clientes proviene en vivo de la base real del contrato:</p>
-
-    <ul>
-      <li><strong>Portal del Inquilino (<code>/portal</code>):</strong> muestra su contrato vigente real, valor mensual real, saldo de cuenta corriente, boletas/servicios pendientes del mes, últimas actividades y acceso a recibos y facturas descargables. Además, durante los <strong>primeros 10 días corridos desde el inicio del contrato</strong> muestra la tarjeta para informar observaciones de ingreso con fotos; pasado el día 10 el plazo cierra automáticamente.</li>
-      <li><strong>Portal del Propietario (<code>/dashboard/owner</code>):</strong> sigue el orden exacto que pidieron en el menú izquierdo: <strong>Portafolio &rarr; Liquidaciones &rarr; Agenda de Visitas &rarr; Servicios y Mantenimiento &rarr; Garantías / Depósitos</strong> (con Servicios y Mantenimiento reunidos con pestañas).</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/07_portal_desktop.png" alt="Portal del Inquilino en computadora con datos reales">
-      <figcaption><strong>Figura 16.1</strong> — Portal del Inquilino (<code>/portal</code>) con contrato vigente, canon mensual, saldo de cuenta corriente, servicios del mes y actividad reciente.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/25_portal_checkin_10_dias.png" alt="Portal del Inquilino mostrando tarjeta de ventana de 10 días corridos para Check-in inicial">
-      <figcaption><strong>Figura 16.2</strong> — Tarjeta de <em>Check-in Inicial</em> en el Portal del Inquilino con contador de 10 días corridos desde el inicio del contrato.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/16b_portal_propietario.png" alt="Portal del Propietario con nuevo orden de menú y datos reales">
-      <figcaption><strong>Figura 16.3</strong> — Portal del Propietario (<code>/dashboard/owner</code>) con el menú reordenado según su pedido, liquidaciones reales y contraste corregido en <em>"Solicitar Tasación"</em>.</figcaption>
-    </figure>
-
-    <!-- Section 17: Real Onboarding 3 Steps -->
-    <h2 id="sec-17"><span class="sec-num">17</span> Puesta en Marcha: Alta de un Alquiler Real en 3 Pasos</h2>
-    <p>Para cargar una operación de alquiler verdadera de punta a punta en menos de 3 minutos:</p>
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">1</span> Cargar la propiedad y vincular a su propietario</div>
-      En <code>/admin/propiedades</code> (o desde <strong>+ Nuevo &rarr; Propiedad</strong>), cargá la unidad con sus fotos reales y vinculale su propietario titular.
-    </div>
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">2</span> Registrar o aprobar al inquilino</div>
-      Desde <code>/admin/usuarios</code> (<em>"Agregar Usuario"</em> con rol Inquilino) o aprobando su postulación desde <code>/admin/solicitudes</code>.
-    </div>
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">3</span> Crear el contrato desde "+ Nuevo &rarr; Contrato"</div>
-      Elegí dueño, propiedad e inquilino, definí plazo e índice ICL/IPC y, si hace falta, cargá una comisión personalizada. Elegí <strong>Firma Presencial</strong> (podés adjuntar el PDF escaneado) o <strong>Firma Digital</strong>.
-    </div>
-
-    <!-- Section 18: Mobile-First Portals -->
-    <h2 id="sec-18"><span class="sec-num">18</span> Acceso desde Celulares (Todos los Roles, Mapa y Pagos)</h2>
-    <p>Toda la plataforma fue auditada en pantallas móviles reales (<code>360 px</code> y <code>390 px</code>) para <strong>Visitantes, Inquilinos, Propietarios, Vendedores y Compradores</strong>: sin desbordes horizontales, con barra inferior táctil, filtros simétricos y mapas centrados en Rosario:</p>
-
-    <figure class="doc-figure">
-      <img class="figure-img figure-img-mobile" loading="lazy" decoding="async" src="screenshots/07_portal_mobile.png" alt="Portal del Inquilino adaptado a celular (390 px)">
-      <figcaption><strong>Figura 18.1</strong> — Vista en smartphone (390 px) del Portal del Inquilino sin desbordes laterales, tarjetas claras y barra inferior de acceso directo.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img figure-img-mobile" loading="lazy" decoding="async" src="screenshots/44_portal_pagos_mobile_modal.png" alt="Modal Reportar Pago de Alquiler en celular con selector legible de contrato">
-      <figcaption><strong>Figura 18.2</strong> — Modal <em>Reportar Pago de Alquiler</em> en celular (<code>/portal/pagos</code>) con selector claro de propiedad, carga de comprobante y botones cómodos de 44 px.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img figure-img-mobile" loading="lazy" decoding="async" src="screenshots/43_mapa_mobile_rosario.png" alt="Mapa interactivo de propiedades en Rosario en vista móvil (390 px)">
-      <figcaption><strong>Figura 18.3</strong> — Mapa interactivo (<code>/mapa</code>) en smartphone: cabecera compacta, conmutador Mapa / Lista, 3 filtros alineados y encuadre automático sobre las propiedades de Rosario.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img figure-img-mobile" loading="lazy" decoding="async" src="screenshots/41_catalogo_mobile_propiedades.png" alt="Catálogo público de propiedades en celular (360 px) con filtros simétricos">
-      <figcaption><strong>Figura 18.4</strong> — Catálogo público (<code>/propiedades</code>) en celular compacto (360 px): buscador, barra de operación, moneda y filtros completamente alineados con acceso directo <em>Ver Mapa</em>.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 18B: Live Institutional Email & Automated Notifications -->
-    <h2 id="sec-18b"><span class="sec-num">18B</span> Correo Institucional <code>@trebond.com.ar</code>, Notificaciones y PDFs Adjuntos</h2>
-    <p class="section-meta">Infraestructura en vivo: Cloudflare Email Routing (entrante) · Resend HTTPS API con DKIM/SPF/DMARC (saliente)</p>
-    <p>El dominio oficial <strong><code>trebond.com.ar</code></strong> ya opera en producción tanto para recibir correos humanos como para los avisos automáticos de la plataforma, con diseño institucional Trebond (encabezado Azul Navy y detalle Menta) y comprobantes PDF adjuntos:</p>
-
-    <div class="table-responsive">
-      <table>
-        <thead>
-          <tr>
-            <th>Casilla oficial</th>
-            <th>Destino automático en Gmail</th>
-            <th>Uso diario</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><code>administracion@trebond.com.ar</code></td>
-            <td>Sofía Bondino y Andrés Trevisán (en simultáneo)</td>
-            <td>Remitente oficial del sistema, respuestas de clientes y alertas administrativas consolidadas.</td>
-          </tr>
-          <tr>
-            <td><code>contacto@trebond.com.ar</code></td>
-            <td>Sofía Bondino y Andrés Trevisán (en simultáneo)</td>
-            <td>Consultas comerciales públicas, web institucional y papelería.</td>
-          </tr>
-          <tr>
-            <td><code>sofia@trebond.com.ar</code></td>
-            <td>Gmail personal de Sofía</td>
-            <td>Contacto directo individual de Sofía Bondino.</td>
-          </tr>
-          <tr>
-            <td><code>andres@trebond.com.ar</code></td>
-            <td>Gmail personal de Andrés</td>
-            <td>Contacto directo individual de Andrés Trevisán.</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h3>Qué eventos envían correo y notificación automáticamente (sin duplicados)</h3>
-    <ul>
-      <li><strong>Contratos y Firma Digital:</strong> alta de contrato, envío de código OTP de 6 dígitos, aviso cuando firma la primera parte (notificando a la contraparte y a Administración) y confirmación cuando el contrato queda firmado y activo.</li>
-      <li><strong>Pagos, Caja y Liquidaciones (con PDF adjunto):</strong> al validar un pago o cobrar alquiler por Caja el inquilino recibe su <strong>Recibo Oficial PDF adjunto</strong>; al acreditar una liquidación el propietario recibe su <strong>Liquidación PDF adjunta</strong>.</li>
-      <li><strong>Check-in y Descargos:</strong> al compartir un acta por correo se adjunta el <strong>Acta PDF</strong>; cuando un inquilino registra un descargo dentro de los 10 días se avisa a Administración y al Propietario.</li>
-      <li><strong>Gestión Comercial y Operativa:</strong> nuevas consultas web (CRM), solicitudes y actualizaciones de tasaciones, alta/aprobación/rechazo de propiedades, autorizaciones de venta/alquiler, visitas/turnos, comprobantes de servicios, novedades/cierre de tickets de mantenimiento, cierre con llaves y alertas legales.</li>
-    </ul>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/40_email_institucional_trebond_pdf.png" alt="Correo institucional HTML de Trebond desde administracion@trebond.com.ar con comprobante PDF adjunto">
-      <figcaption><strong>Figura 18B.1</strong> — Modelo real del correo institucional enviado desde <code>administracion@trebond.com.ar</code> con identidad Trebond, verificación DKIM/SPF/DMARC, acceso al portal y PDF oficial adjunto.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 19: Public UX & Leadership -->
-    <h2 id="sec-19"><span class="sec-num">19</span> Web Pública: Catálogo, Nosotros, Tasaciones, Servicios y Guía</h2>
-    <p>Se limpió la comunicación pública y se optimizó el catálogo con mapa fijo para que refleje fielmente cómo trabaja <strong>Trebond Inmobiliaria</strong> hoy, sin textos engañosos ni recortes en tarjetas:</p>
-
-    <h3>A. "Nosotros": Sofía Bondino y Andrés Trevisán al frente de Trebond</h3>
-    <p class="section-meta">Ruta en el sistema: <code>/nosotros</code></p>
-    <p>Presenta el contacto rápido arriba de la página y destaca en <strong>"Quiénes dirigen Trebond"</strong> a sus co-fundadores <strong>Sofía Bondino</strong> (<em>Corredora Inmobiliaria Matriculada</em>) y <strong>Andrés Trevisán</strong> (<em>Dirección &amp; Gestión Inmobiliaria</em>), junto al área de <strong>Administración &amp; Respaldo Legal</strong>.</p>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/01_nosotros_page.png" alt="Sección Quiénes dirigen Trebond con Sofía Bondino y Andrés Trevisán">
-      <figcaption><strong>Figura 19.1</strong> — Página institucional <code>/nosotros</code> mostrando a Sofía Bondino, Andrés Trevisán y Administración &amp; Respaldo Legal.</figcaption>
-    </figure>
-
-    <h3>B. Tasaciones transparentes (sin "Tasación Algorítmica")</h3>
-    <p class="section-meta">Rutas en el sistema: <code>/tasaciones</code> · <code>/servicios</code></p>
-    <p>Se quitaron todas las referencias a "tasación algorítmica" o "estimación instantánea automática" en portada, <code>/tasaciones</code>, <code>/servicios</code> y <code>/guia</code>. Ahora explica con claridad que un <strong>corredor matriculado de Trebond evalúa el inmueble de manera presencial y comparativa</strong> (sin costo ni compromiso) y responde en menos de 24 horas hábiles.</p>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/19b_tasaciones_page.png" alt="Página pública de Tasaciones sin menciones algorítmicas">
-      <figcaption><strong>Figura 19.2</strong> — Solicitud de tasación (<code>/tasaciones</code>) con texto claro: evaluación presencial comparativa, sin algoritmos engañosos.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/03_servicios_page.png" alt="Página Servicios de Trebond actualizada">
-      <figcaption><strong>Figura 19.3</strong> — Página <code>/servicios</code> actualizada con Administración de Alquileres, Tasaciones Profesionales de Mercado y Curaduría Legal.</figcaption>
-    </figure>
-
-    <h3>C. Guía Inmobiliaria pública y barra contextual del equipo</h3>
-    <p class="section-meta">Ruta en el sistema: <code>/guia</code></p>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/04_guia_page.png" alt="Guía pública para Compradores y Propietarios">
-      <figcaption><strong>Figura 19.4</strong> — Guía pública (<code>/guia</code>) con recorridos separados para Compradores / Inversores y Propietarios / Vendedores.</figcaption>
-    </figure>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/02_header_admin_auth.png" alt="Barra superior adaptada para administrador con logo alineado">
-      <figcaption><strong>Figura 19.5</strong> — Barra superior al iniciar sesión como Administrador: logo recortado al ras, oculta botones de visitante y muestra acceso directo a Panel Admin.</figcaption>
-    </figure>
-
-    <h3>D. Catálogo público con mapa lateral fijo en escritorio</h3>
-    <p class="section-meta">Ruta en el sistema: <code>/propiedades</code></p>
-    <p>En pantallas de escritorio, las tarjetas muestran siempre precios, características (sin mostrar <code>0 m²</code>) y botones completos sin recortes, mientras el mapa lateral permanece fijo acompañando el recorrido.</p>
-
-    <figure class="doc-figure">
-      <img class="figure-img" loading="lazy" decoding="async" src="screenshots/42_catalogo_desktop_mapa_fijo.png" alt="Catálogo público de propiedades en escritorio con tarjetas completas y mapa lateral fijo">
-      <figcaption><strong>Figura 19.6</strong> — Vista escritorio de <code>/propiedades</code> al desplazarse: tarjetas completas con WhatsApp y <em>Ver Detalle</em> visibles y mapa lateral de Rosario fijo.</figcaption>
-    </figure>
-
-    <div class="page-break"></div>
-
-    <!-- Section 20: FAQ (Plain-Language Answers to PDF Observations) -->
-    <h2 id="faq"><span class="sec-num">20</span> Preguntas Frecuentes del Día a Día</h2>
-    <p>Respuestas directas a las consultas más comunes que surgieron al probar la plataforma (hacé clic en cada pregunta para abrir o cerrar):</p>
-
-    <div class="faq-list">
-      <details class="faq-item" open>
-        <summary>1. ¿Cómo le llega el código OTP al inquilino o propietario para firmar un contrato?</summary>
-        <div class="faq-body">
-          El código de 6 dígitos se envía <strong>directamente al correo electrónico del firmante</strong> desde <code>administracion@trebond.com.ar</code> (en formato HTML oficial Trebond) y también queda disponible como respaldo en la campanita de notificaciones internas. Si ves un aviso amarillo al abrir el enlace de firma, verificá que no hayas quedado logueado con la cuenta de Administrador: cerrá sesión e ingresá con la cuenta del firmante correspondiente.
+      <details class="drawer">
+        <summary>Ver flujos específicos de Cobro con Seña, Puente Pre-liquidación y Cuenta Corriente PDF (4 capturas)</summary>
+        <div class="drawer-body">
+          <div class="media-grid-2">
+            <figure class="doc-figure">
+              <img src="screenshots/29_admin_cobro_descuento_sena.png" alt="Cobro de alquiler con descuento automático de seña" class="figure-img">
+              <figcaption><strong>Descuento Automático de Seña:</strong> resta la reserva previa al cobrar el ingreso.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/33_admin_preliquidacion_puente_modal.png" alt="Puente directo desde cobro a pre-liquidación" class="figure-img">
+              <figcaption><strong>Puente a Pre-liquidación:</strong> al cobrar alquiler, deja lista la liquidación del dueño.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/06_admin_cuenta_corriente.png" alt="Cuenta corriente en el sistema" class="figure-img">
+              <figcaption><strong>Cuenta Corriente (/admin/cuenta-corriente):</strong> saldos claros y descarga PDF A4.</figcaption>
+            </figure>
+            <figure class="doc-figure">
+              <img src="screenshots/20_admin_facturacion_modal.png" alt="Modal de emisión de factura electrónica" class="figure-img">
+              <figcaption><strong>Emitir Comprobante AFIP:</strong> factura A/B/C asociada a honorarios o conceptos.</figcaption>
+            </figure>
+          </div>
         </div>
       </details>
+    </section>
 
-      <details class="faq-item">
-        <summary>2. ¿Cómo cargo un descuento a favor o un cargo extra para que aparezca solo al cobrar un mes específico?</summary>
-        <div class="faq-body">
-          Tenés dos caminos igual de simples:
-          <ul style="margin-bottom: 0;">
-            <li><strong>Por adelantado (recomendado):</strong> andá a <strong>+ Nuevo &rarr; Concepto a cliente</strong> (<code>/admin/cuenta-corriente?nuevoConcepto=1</code>), elegí el cliente, tocá <strong>A favor / Crédito (Descuento)</strong> o <strong>En contra / Cargo</strong>, tildá <em>"Pre-cargar en cobro"</em> y elegí mes y año. Al abrir <strong>Cobrar Alquiler</strong> en ese período aparece ya tildado.</li>
-            <li><strong>En el momento de cobrar:</strong> dentro de <strong>Cobrar Alquiler</strong> tocá <strong>"+ Agregar Concepto"</strong>, escribí el título que quieras y elegí con el botoncito si es <code>+ Cargo</code> o <code>− A favor</code>.</li>
-          </ul>
+    <!-- 06 -->
+    <section id="integraciones" class="chapter" data-audience="admin">
+      <h2><span class="sec-num">06</span> Correos @trebond.com.ar y Google Calendar</h2>
+      <p class="section-lead">Las comunicaciones externas y la agenda de visitas ya corren conectadas en vivo sobre la infraestructura oficial de Trebond.</p>
+
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Emails Oficiales (@trebond.com.ar)</h3>
+          <p>Envío saliente desde <code>administracion@trebond.com.ar</code> con diseño HTML Trebond y PDF adjunto (Recibo de pago, Liquidación y Acta de check-in). Los correos entrantes a <code>administracion@</code>, <code>contacto@</code>, <code>sofia@</code> y <code>andres@trebond.com.ar</code> se reenvían a Sofía y Andrés.</p>
         </div>
-      </details>
-
-      <details class="faq-item">
-        <summary>3. ¿Por qué Liquidaciones y Facturación AFIP son dos módulos separados?</summary>
-        <div class="faq-body">
-          Porque cumplen dos funciones distintas:
-          <ul style="margin-bottom: 0;">
-            <li><strong>Liquidaciones a Propietarios (<code>/admin/liquidaciones</code>):</strong> es la rendición interna para calcular cuánto transferirle al dueño (alquiler cobrado menos honorarios y expensas/arreglos).</li>
-            <li><strong>Facturación AFIP (<code>/admin/facturacion</code>):</strong> emite comprobantes fiscales legales ante ARCA/AFIP (A, B o C) con CAE y QR para tus clientes.</li>
-          </ul>
+        <div class="feature-card">
+          <h3>Google Calendar Compartido Conectado</h3>
+          <p>La cuenta compartida de Google Calendar de la agencia ya figura conectada en <code>/admin/config-agencia</code>. Cada visita aprobada crea automáticamente el evento en los calendarios de Sofía y Andrés e invita a interesado y propietario.</p>
         </div>
-      </details>
+      </div>
 
-      <details class="faq-item">
-        <summary>4. ¿Cómo hago si en un contrato puntual acordamos otra comisión (o no cobrar comisión)?</summary>
-        <div class="faq-body">
-          Al crear, editar o renovar ese contrato en <code>/admin/contratos</code>, bajá hasta <strong>"Comisiones Personalizadas"</strong> y cargá el porcentaje para <strong>Propietario (%)</strong> y/o <strong>Gastos Adm. Inquilino (%)</strong> (puede ser <code>0</code> para eximir). Tanto el cobro de alquiler como la liquidación al dueño tomarán automáticamente ese porcentaje en ese contrato, sin cambiar la regla general de la inmobiliaria.
-        </div>
-      </details>
+      <div class="media-grid-2">
+        <figure class="doc-figure">
+          <img src="screenshots/40_email_institucional_trebond_pdf.png" alt="Correo HTML institucional Trebond con PDF adjunto" class="figure-img">
+          <figcaption><strong>Correos @trebond.com.ar en Vivo:</strong> plantilla HTML institucional con adjunto PDF automático.</figcaption>
+        </figure>
+        <figure class="doc-figure">
+          <img src="screenshots/50_admin_google_calendar_conectado.png" alt="Google Calendar conectado en Configuración de Agencia" class="figure-img">
+          <figcaption><strong>Google Calendar Conectado (/admin/config-agencia):</strong> estado oficial <code>CONECTADO A GOOGLE CALENDAR</code>.</figcaption>
+        </figure>
+      </div>
+    </section>
 
-      <details class="faq-item">
-        <summary>5. ¿Dónde se suben, ordenan o eliminan las fotos de una propiedad para que se vean en la Web y el Mapa?</summary>
-        <div class="faq-body">
-          Entrá a <code>/admin/propiedades</code>, buscá la unidad y tocá <strong>"Editar"</strong> a la derecha de la fila. Desde esa ventana subís, cambiás o borrás las fotos: el mapa público (<code>/mapa</code>) y la ficha de la propiedad se actualizan al instante.
-        </div>
-      </details>
+    <!-- 07 -->
+    <section id="alta-rapida" class="chapter" data-audience="admin">
+      <h2><span class="sec-num">07</span> Alta de un Alquiler Real en 3 Pasos</h2>
+      <p class="section-lead">Lista rápida para cargar una propiedad real y operar en menos de 5 minutos.</p>
 
-      <details class="faq-item">
-        <summary>6. En Facturación AFIP, ¿qué diferencia hay entre "Asociar a pago validado" y "Emisión manual directa"?</summary>
-        <div class="faq-body">
-          <strong>"Asociar a pago validado"</strong> sirve cuando el inquilino ya abonó en Caja o Gestión de Pagos: elegís el cobro y precarga cliente e importe listos para facturar. <strong>"Emisión manual directa"</strong> permite hacer una factura suelta desde cero cargando CUIT/DNI y monto manualmente.
-        </div>
-      </details>
+      <div class="step-card">
+        <div class="step-title"><span class="step-number">1</span> Cargar Propiedad y Propietario</div>
+        Desde <strong>+ Nuevo &rarr; Propiedad</strong> o en <code>/admin/propiedades</code>, completá dirección, tipo, precio, fotos y asociá al dueño (o crealo en el momento).
+      </div>
+      <div class="step-card">
+        <div class="step-title"><span class="step-number">2</span> Crear Contrato y Generar Documentos</div>
+        En <code>/admin/contratos</code> creá el contrato con su ajuste IPC/ICL y comisiones. En <code>/admin/legajos</code> podés editar y descargar el Word o PDF oficial (Seña, Contrato 24m, etc.).
+      </div>
+      <div class="step-card">
+        <div class="step-title"><span class="step-number">3</span> Cobrar en Caja y Liquidar al Dueño</div>
+        En <code>/admin/caja</code> cobrá el ingreso (descontando Seña si corresponde), emití el Recibo PDF por mail y usá el botón directo para generar la Liquidación en <code>/admin/liquidaciones</code>.
+      </div>
+    </section>
 
-      <details class="faq-item">
-        <summary>7. ¿Qué pasa si al probar la firma digital la selfie se ve negra o falla la validación?</summary>
-        <div class="faq-body">
-          Si estás en una computadora sin cámara web o con permisos bloqueados, no envíes una captura en negro porque la biometría detecta que no hay rostro. Usá los botones <strong>"Subir Foto"</strong> y <strong>"Subir DNI"</strong> debajo del recuadro para adjuntar dos fotos nítidas y bien iluminadas.
-        </div>
-      </details>
+    <!-- 08 -->
+    <section id="faq" class="chapter" data-audience="all">
+      <h2><span class="sec-num">08</span> Preguntas Frecuentes</h2>
 
-      <details class="faq-item">
-        <summary>8. ¿Cómo cambio el domicilio de oficina o los datos del corredor que salen en los 5 modelos Word/PDF?</summary>
-        <div class="faq-body">
-          Podés guardarlos de forma fija en <strong>Configuración Agencia</strong> (<code>/admin/config-agencia</code>, tarjeta <em>"Datos Institucionales &amp; Corredor"</em>) para que salgan precargados siempre, y además editarlos libremente en cualquier momento dentro de <strong>Legajos &amp; Modelos</strong> o en el modal de cierre antes de descargar el archivo.
-        </div>
-      </details>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>¿Se pueden editar desde la app los modelos de contratos, señas y recibos?</summary>
+          <div class="faq-body">
+            <strong>Sí.</strong> En <code>/admin/legajos</code> podés editar todos los datos variables (partes, montos, domicilio, corredor, plazos y aclaraciones) y descargar el documento como <strong>Word editable (.docx)</strong> o <strong>PDF oficial</strong> para los 5 modelos: Contrato de Locación 24m IPC, Recibo de Seña, Recibo de Llaves, Liberación de Garantías y Autorización de Venta. Además, al crear un contrato digital en <code>/admin/contratos</code> también podés editar sus cláusulas.
+          </div>
+        </details>
 
-      <details class="faq-item">
-        <summary>9. ¿Cómo funciona la Seña para que no se cobre dos veces ni haya que restarla a mano?</summary>
-        <div class="faq-body">
-          Cuando cargás la reserva en <code>/admin/legajos</code> (solapa <em>Reservas y Señas</em>) con los importes iniciales de ingreso (alquiler, honorarios, sellado, informes), queda en estado <strong>Activa</strong>. Luego, al cobrar el primer ingreso del contrato en <strong>Cobrar Alquiler</strong>, aparece automáticamente el cartel verde con el botón <strong>"Aplicar Liquidación Ingreso (-Seña)"</strong>; al confirmar el cobro, la seña pasa sola a <em>Descontada al ingreso</em>.
-        </div>
-      </details>
+        <details class="faq-item">
+          <summary>¿Qué link le paso a un familiar o cliente para que vea la app sin loguearse?</summary>
+          <div class="faq-body">
+            Podés enviarles <a href="https://trebond-frontend.vercel.app" target="_blank" rel="noopener">trebond-frontend.vercel.app</a> para navegar el inicio y las propiedades, o <a href="https://trebond-frontend.vercel.app/dashboard/guest" target="_blank" rel="noopener">/dashboard/guest</a> para abrir directamente el Modo Invitado. Las demás rutas de panel (como <code>/dashboard/owner</code>, <code>/portal</code> o <code>/admin</code>) siguen requiriendo inicio de sesión.
+          </div>
+        </details>
 
-      <details class="faq-item">
-        <summary>10. Al cerrar un contrato con entrega de llaves, ¿le avisa al propietario que vuelven a su cargo servicios e impuestos?</summary>
-        <div class="faq-body">
-          Sí. Al confirmar el cierre desde <strong>Cierre / Recibo de Llaves</strong> (en <code>/admin/contratos</code> o <code>/admin/depositos</code>), si está tildada la casilla de aviso, el sistema le manda al propietario una notificación y correo indicando la fecha de devolución de llaves y que desde ese día servicios (EPE, Gas, Agua), impuestos (API, TGI) y expensas vuelven a estar a su cargo.
-        </div>
-      </details>
+        <details class="faq-item">
+          <summary>¿Dónde ven Sofía y Andrés las visitas agendadas?</summary>
+          <div class="faq-body">
+            Directamente en su aplicación de <strong>Google Calendar</strong> del celular y también dentro del módulo de Visitas en el panel <code>/admin</code>. Cada visita confirmada dispara invitación automática por calendario y correo.
+          </div>
+        </details>
 
-      <details class="faq-item">
-        <summary>11. ¿Cómo funciona hoy el correo @trebond.com.ar y qué resta para la salida 100% pública?</summary>
-        <div class="faq-body">
-          El correo <strong><code>@trebond.com.ar</code> ya está 100% activo en producción</strong> (Cloudflare Email Routing hacia los Gmails de Sofía y Andrés + envío automático vía Resend HTTPS API con DKIM/SPF/DMARC verificados, plantilla HTML Trebond y PDFs adjuntos). Para la salida pública final solo restan: cargar los certificados digitales reales de ARCA/AFIP (<code>.crt</code>, <code>.key</code>, CUIT y Punto de Venta) en <code>/admin/facturacion</code>, conectar el dominio web <code>trebond.com.ar</code> cuando decidan abrirlo al público (o con clave privada para pruebas) y vincular el Google Calendar real en <code>/admin/turnos/config</code>.
-        </div>
-      </details>
+        <details class="faq-item">
+          <summary>¿La facturación de AFIP está activa?</summary>
+          <div class="faq-body">
+            Actualmente está conectada en vivo contra los servidores oficiales de <strong>AFIP Homologación (testing/ARCA)</strong> con certificado digital real (no mock), para validar comprobantes y Libro de IVA Ventas sin emitir deuda fiscal real todavía. Cuando quieran pasar a facturas fiscales reales, se genera el certificado de Producción con clave fiscal y se actualiza la variable del entorno.
+          </div>
+        </details>
 
-      <details class="faq-item">
-        <summary>12. ¿Hay algo del documento que quedó separado para más adelante (Fase 2)?</summary>
-        <div class="faq-body">
-          Únicamente el <strong>bot de respuestas automáticas a consultas</strong> de Alquiler y Venta y la conexión directa por API/XML con <strong>ZonaProp / Argenprop</strong> (cuando cuenten con cuenta integradora). Hoy todas las consultas web ingresan al tablero <strong>CRM</strong> (<code>/admin/crm</code>) y disparan alerta automática por correo a <code>administracion@trebond.com.ar</code>.
-        </div>
-      </details>
+        <details class="faq-item">
+          <summary>¿Los correos a clientes salen desde @trebond.com.ar?</summary>
+          <div class="faq-body">
+            <strong>Sí.</strong> Salen desde <code>administracion@trebond.com.ar</code> con diseño institucional Trebond y adjuntan automáticamente el PDF correspondiente en Recibos de Caja, Liquidaciones a Propietarios y Actas de Check-in.
+          </div>
+        </details>
 
-      <details class="faq-item">
-        <summary>13. ¿Podemos generar y editar desde la app todos los documentos que necesitamos?</summary>
-        <div class="faq-body">
-          Sí. Desde <strong>Legajos &amp; Modelos</strong> (<code>/admin/legajos</code>, Solapa 2) generás los <strong>5 documentos legales principales</strong> (<em>Contrato de Locación 24m IPC</em>, <em>Recibo de Seña</em>, <em>Recibo de Llaves</em>, <em>Liberación de Garantías</em> y <em>Autorización de Venta Exclusiva</em>) precargados desde la propiedad o contrato, editando en pantalla todos sus campos (oficina, corredor, matrícula, partes, importes, inventario, fiadores, deducciones y condiciones) para bajarlos en <strong>PDF</strong> o en <strong>Word editable (<code>.docx</code>)</strong> si necesitás ajustar alguna cláusula puntual y volver a guardarlo en el legajo. Además, en <code>/admin/contratos</code> el texto de términos/cláusulas del contrato digital también se edita directamente en pantalla, y todos los recibos, estados de cuenta, liquidaciones y actas de check-in se generan automáticamente en PDF A4.
-        </div>
-      </details>
-    </div>
+        <details class="faq-item">
+          <summary>¿Cómo funciona el Check-in de 10 días y el pase a Legales?</summary>
+          <div class="faq-body">
+            Al iniciar un alquiler, el inquilino ve en <code>/portal</code> el contador de <strong>10 días corridos</strong> para dejar asentadas observaciones de inventario y fotos. Por otro lado, si un contrato supera los 2 meses de mora, el sistema envía una alerta diaria a administración y el pase a <strong>Legales</strong> se activa siempre de forma manual en <code>/admin/legales</code>.
+          </div>
+        </details>
 
-    <!-- Section 21: Quick 7-Minute Test Circuit -->
-    <h2 id="sec-20"><span class="sec-num">21</span> Circuito Rápido de Verificación en Vivo (7 Minutos)</h2>
-    <p>Si querés recorrer el circuito completo actualizado de punta a punta sobre la plataforma:</p>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">1</span> Navegación, contrato y comisión personalizada</div>
-      Iniciá sesión en <a href="https://trebond-frontend.vercel.app/login" target="_blank" rel="noopener">/login</a> con <code>admin@trebond.com</code> / <code>admin123</code>. Probá los 5 submenús colapsables del panel izquierdo, abrí <strong>+ Nuevo &rarr; Contrato</strong> y revisá los campos opcionales de <em>Comisiones Personalizadas</em>.
-    </div>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">2</span> Concepto a favor / cargo para un mes futuro</div>
-      Tocá <strong>+ Nuevo &rarr; Concepto a cliente</strong>, elegí a <strong>Carlos Inquilino</strong>, marcá <em>A favor / Crédito</em> y seleccioná un mes próximo con <em>"Pre-cargar en cobro"</em> tildado.
-    </div>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">3</span> Cobrar Alquiler y Cierre de Caja</div>
-      En <code>/admin/caja</code> elegí tu Caja Operativa, abrí <strong>"Cobrar Alquiler"</strong>, cambiá el mes arriba al período que cargaste recién para ver cómo se precarga automático el descuento, probá agregar un concepto con nombre propio y alternar <code>+ Cargo / − A favor</code>. Luego revisá el <strong>Cierre de Caja</strong>.
-    </div>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">4</span> Liquidación y Facturación AFIP</div>
-      Entrá a <code>/admin/liquidaciones</code> (y mirá cómo toma la comisión del contrato + <em>Emisión en Lote</em>) y pasá desde el botón directo superior a <code>/admin/facturacion</code>.
-    </div>
-
-    <div class="step-card">
-      <div class="step-title"><span class="step-number">5</span> Cerrar sesión y probar los portales de clientes</div>
-      Tocá <strong>"Cerrar sesión"</strong> e ingresá con <code>carlos@tenant.com</code> (Inquilino en <code>/portal</code>) y luego con <code>marcelo.rodriguez@owner.com</code> (Propietario en <code>/dashboard/owner</code>) para ver los datos reales, el nuevo menú y el certificado digital.
-    </div>
+        <details class="faq-item">
+          <summary>¿Cómo guardo esta guía como PDF para compartir?</summary>
+          <div class="faq-body">
+            Hacé clic en el botón <strong>Guardar PDF</strong> arriba a la derecha (o presioná <code>Ctrl+P</code> / <code>Cmd+P</code>) y elegí <em>Guardar como PDF</em>. Todos los bloques desplegables se expanden automáticamente al imprimir.
+          </div>
+        </details>
+      </div>
+    </section>
 
     <footer class="doc-footer">
-      <strong>Trebond Inmobiliaria</strong> &copy; 2026 — Rosario, Santa Fe · Dirección: Sofía Bondino &amp; Andrés Trevisán.<br>
-      Guía Operativa v4.4 publicada en <a href="https://franbondino.github.io/doc-trebond/" target="_blank" rel="noopener">https://franbondino.github.io/doc-trebond/</a>.
+      <strong>Trebond Inmobiliaria</strong> &copy; 2026 &mdash; Rosario, Santa Fe &middot; Sofía Bondino &amp; Andrés Trevisán.<br>
+      Guía Operativa v5.0 &middot; <a href="https://franbondino.github.io/doc-trebond/" target="_blank" rel="noopener">franbondino.github.io/doc-trebond</a>
     </footer>
 
   </main>
 
-  <!-- Native Dialog Lightbox -->
-  <dialog id="img-lightbox" closedby="any" aria-labelledby="lightbox-title">
+  <dialog id="img-lightbox" aria-labelledby="lightbox-title">
     <div class="lightbox-header">
-      <h2 id="lightbox-title">Vista ampliada de pantalla</h2>
+      <h2 id="lightbox-title">Vista ampliada</h2>
       <form method="dialog" style="margin: 0;">
         <button type="submit" class="btn btn-primary" autofocus>Cerrar</button>
       </form>
@@ -2199,32 +1450,58 @@
 
   <script>
     (function () {
-      // Fallback auto-hide top bar for browsers without CSS scroll-state container queries
-      if (!CSS.supports('container-type', 'scroll-state')) {
-        const bar = document.querySelector('.top-bar');
-        let lastY = window.scrollY;
-        window.addEventListener('scroll', function () {
-          const y = Math.max(0, Math.min(window.scrollY, document.documentElement.scrollHeight - window.innerHeight));
-          if (y === lastY) return;
-          bar && bar.classList.toggle('is-hidden', y > lastY && y > bar.offsetHeight);
-          lastY = y;
-        }, { passive: true });
-      }
+      // Auto-hide sticky top bar on scroll down
+      const bar = document.querySelector('.top-bar');
+      let lastY = window.scrollY;
+      window.addEventListener('scroll', function () {
+        const y = Math.max(0, window.scrollY);
+        if (Math.abs(y - lastY) < 8) return;
+        bar && bar.classList.toggle('is-hidden', y > lastY && y > bar.offsetHeight);
+        lastY = y;
+      }, { passive: true });
 
-      // Expand closed FAQ items temporarily during Print / Save as PDF
-      let previouslyClosedFaqs = [];
+      // Audience filter (Todo / Visitantes y Clientes / Solo Administración)
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const audienceTargets = document.querySelectorAll('[data-audience]');
+      const applyFilter = function (selected) {
+        filterButtons.forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-filter') === selected ? 'true' : 'false');
+        });
+        audienceTargets.forEach(function (el) {
+          const group = el.getAttribute('data-audience');
+          const visible = selected === 'all' || group === 'all' || group === selected;
+          el.hidden = !visible;
+        });
+      };
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyFilter(btn.getAttribute('data-filter') || 'all');
+        });
+      });
+      document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const targetId = (link.getAttribute('href') || '').slice(1);
+          const targetEl = targetId ? document.getElementById(targetId) : null;
+          if (targetEl && targetEl.hidden) {
+            applyFilter('all');
+          }
+        });
+      });
+
+      // Expand closed <details> temporarily during Print / Save as PDF
+      let previouslyClosed = [];
       window.addEventListener('beforeprint', function () {
-        previouslyClosedFaqs = Array.from(document.querySelectorAll('details.faq-item')).filter(function (el) {
+        previouslyClosed = Array.from(document.querySelectorAll('details')).filter(function (el) {
           return !el.open;
         });
-        previouslyClosedFaqs.forEach(function (el) { el.open = true; });
+        previouslyClosed.forEach(function (el) { el.open = true; });
       });
       window.addEventListener('afterprint', function () {
-        previouslyClosedFaqs.forEach(function (el) { el.open = false; });
-        previouslyClosedFaqs = [];
+        previouslyClosed.forEach(function (el) { el.open = false; });
+        previouslyClosed = [];
       });
 
-      // Lightbox on figure images
+      // Click-to-zoom Lightbox
       const dialog = document.getElementById('img-lightbox');
       const dialogImg = document.getElementById('lightbox-img');
       const dialogTitle = document.getElementById('lightbox-title');
@@ -2237,9 +1514,8 @@
         const fig = img.closest('.doc-figure');
         const figcaption = fig ? fig.querySelector('figcaption') : null;
         const figLabel = figcaption ? figcaption.querySelector('strong')?.textContent?.trim() : '';
-        const fullCap = figcaption ? figcaption.textContent?.trim() : '';
         dialogTitle.textContent = figLabel || img.alt || 'Vista ampliada';
-        dialogCaption.textContent = fullCap || '';
+        dialogCaption.textContent = figcaption ? figcaption.textContent.trim() : '';
         dialog.showModal();
       };
 
@@ -2256,23 +1532,16 @@
         });
       });
 
+      dialog.addEventListener('click', function (e) {
+        const rect = dialog.getBoundingClientRect();
+        const outside = e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom;
+        if (outside) dialog.close();
+      });
+
       dialog.addEventListener('close', function () {
-        dialog.returnValue = '';
         dialogImg.removeAttribute('src');
         dialogImg.alt = '';
       });
-
-      if (!('closedBy' in HTMLDialogElement.prototype)) {
-        const isOutside = function (e) {
-          const r = dialog.getBoundingClientRect();
-          return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
-        };
-        let pressedOutside = false;
-        dialog.addEventListener('pointerdown', function (e) { pressedOutside = isOutside(e); });
-        dialog.addEventListener('pointerup', function (e) {
-          if (pressedOutside && isOutside(e)) dialog.close();
-        });
-      }
     })();
   </script>
 
